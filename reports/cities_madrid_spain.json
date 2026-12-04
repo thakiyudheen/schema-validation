@@ -1,0 +1,1197 @@
+{
+  "input": "https://www.jobbatical.com/cities/madrid-spain",
+  "pageUrl": "https://www.jobbatical.com/cities/madrid-spain",
+  "pageType": "City page",
+  "checkedAt": "2026-12-04T07:43:29.826Z",
+  "httpStatus": 200,
+  "status": "pass",
+  "counts": {
+    "error": 0,
+    "warn": 0,
+    "info": 3
+  },
+  "whoSeesWhat": {
+    "bingAndLlmCrawlers": {
+      "reads": "raw HTML, no JavaScript",
+      "types": [
+        "BreadcrumbList",
+        "City",
+        "FAQPage",
+        "Organization",
+        "Person",
+        "Service",
+        "WebPage",
+        "WebSite"
+      ],
+      "allTypes": [
+        "Answer",
+        "BreadcrumbList",
+        "BusinessAudience",
+        "City",
+        "ContactPoint",
+        "Country",
+        "FAQPage",
+        "ImageObject",
+        "ListItem",
+        "Organization",
+        "Person",
+        "PostalAddress",
+        "Question",
+        "Service",
+        "Thing",
+        "WebPage",
+        "WebSite"
+      ],
+      "nodes": [
+        "Organization /#organization",
+        "Person /authors/karoli-hindriks#main-author",
+        "WebSite /#website",
+        "WebPage /cities/madrid-spain#webpage",
+        "Person /authors/pili-rodriguez-ruiz#main-author",
+        "City /cities/madrid-spain#city",
+        "Service /cities/madrid-spain#service",
+        "BreadcrumbList /cities/madrid-spain#breadcrumb",
+        "FAQPage /cities/madrid-spain#faq"
+      ]
+    },
+    "google": {
+      "reads": "rendered DOM after JavaScript",
+      "types": [
+        "BreadcrumbList",
+        "City",
+        "FAQPage",
+        "HowTo",
+        "Organization",
+        "Person",
+        "Service",
+        "WebPage",
+        "WebSite"
+      ],
+      "allTypes": [
+        "Answer",
+        "BreadcrumbList",
+        "BusinessAudience",
+        "City",
+        "ContactPoint",
+        "Country",
+        "FAQPage",
+        "HowTo",
+        "HowToStep",
+        "ImageObject",
+        "ListItem",
+        "Organization",
+        "Person",
+        "PostalAddress",
+        "Question",
+        "Service",
+        "Thing",
+        "WebPage",
+        "WebSite"
+      ],
+      "nodes": [
+        "Organization /#organization",
+        "Person /authors/karoli-hindriks#main-author",
+        "WebSite /#website",
+        "HowTo /cities/madrid-spain#howto",
+        "FAQPage /cities/madrid-spain#faq",
+        "WebPage /cities/madrid-spain#webpage",
+        "Person /authors/pili-rodriguez-ruiz#main-author",
+        "City /cities/madrid-spain#city",
+        "Service /cities/madrid-spain#service",
+        "BreadcrumbList /cities/madrid-spain#breadcrumb"
+      ]
+    },
+    "richResultsTest": {
+      "reads": "rendered DOM, reports Google rich result features only",
+      "features": [
+        {
+          "feature": "Breadcrumbs",
+          "count": 1,
+          "ids": [
+            "https://www.jobbatical.com/cities/madrid-spain#breadcrumb"
+          ]
+        },
+        {
+          "feature": "FAQ",
+          "count": 2,
+          "ids": [
+            "https://www.jobbatical.com/cities/madrid-spain#faq"
+          ],
+          "note": "Validated, but Google shows FAQ results only for well-known government and health sites"
+        },
+        {
+          "feature": "Organization",
+          "count": 1,
+          "ids": [
+            "https://www.jobbatical.com/#organization"
+          ]
+        }
+      ],
+      "notShown": [
+        "City",
+        "HowTo",
+        "Person",
+        "Service",
+        "WebPage",
+        "WebSite"
+      ],
+      "notes": [
+        "HowTo rich results were retired by Google in 2023: Rich Results Test ignores it, validator.schema.org still shows it"
+      ]
+    },
+    "schemaOrgValidator": {
+      "reads": "every item and type, no rich result rules",
+      "items": 10
+    }
+  },
+  "expected": [
+    {
+      "type": "Organization",
+      "id": "https://www.jobbatical.com/#organization",
+      "need": "source",
+      "optional": false,
+      "inSource": true,
+      "inRendered": true,
+      "status": "ok"
+    },
+    {
+      "type": "WebSite",
+      "id": "https://www.jobbatical.com/#website",
+      "need": "source",
+      "optional": false,
+      "inSource": true,
+      "inRendered": true,
+      "status": "ok"
+    },
+    {
+      "type": "WebPage",
+      "id": "https://www.jobbatical.com/cities/madrid-spain#webpage",
+      "need": "source",
+      "optional": false,
+      "inSource": true,
+      "inRendered": true,
+      "status": "ok"
+    },
+    {
+      "type": "City",
+      "id": "https://www.jobbatical.com/cities/madrid-spain#city",
+      "need": "source",
+      "optional": false,
+      "inSource": true,
+      "inRendered": true,
+      "status": "ok"
+    },
+    {
+      "type": "Service",
+      "id": "https://www.jobbatical.com/cities/madrid-spain#service",
+      "need": "source",
+      "optional": false,
+      "inSource": true,
+      "inRendered": true,
+      "status": "ok"
+    },
+    {
+      "type": "BreadcrumbList",
+      "id": "https://www.jobbatical.com/cities/madrid-spain#breadcrumb",
+      "need": "source",
+      "optional": false,
+      "inSource": true,
+      "inRendered": true,
+      "status": "ok"
+    },
+    {
+      "type": "HowTo",
+      "id": "https://www.jobbatical.com/cities/madrid-spain#howto",
+      "need": "rendered",
+      "optional": true,
+      "inSource": false,
+      "inRendered": true,
+      "status": "ok"
+    },
+    {
+      "type": "FAQPage",
+      "id": "https://www.jobbatical.com/cities/madrid-spain#faq",
+      "need": "source",
+      "optional": true,
+      "inSource": true,
+      "inRendered": true,
+      "status": "ok"
+    }
+  ],
+  "issues": [
+    {
+      "level": "info",
+      "code": "external-refs",
+      "message": "References to nodes defined on other pages: https://www.jobbatical.com/countries-we-relocate-to/spain#country, https://www.jobbatical.com/countries-we-relocate-to/spain#service",
+      "node": null
+    },
+    {
+      "level": "info",
+      "code": "js-only-nodes",
+      "message": "Added by JavaScript (Google only, not Bing/LLMs): HowTo /cities/madrid-spain#howto",
+      "node": null
+    },
+    {
+      "level": "info",
+      "code": "shadow-template",
+      "message": "1 block(s) sit inside <template shadowrootmode> (code component output). Google and validator.schema.org read them; confirm Bing in Webmaster Tools URL Inspection",
+      "node": null
+    }
+  ],
+  "nodes": [
+    {
+      "id": "https://www.jobbatical.com/#organization",
+      "types": [
+        "Organization"
+      ],
+      "inSource": true,
+      "inRendered": true,
+      "addedBy": "server",
+      "blocks": [
+        "0:head"
+      ],
+      "summary": {
+        "name": "Jobbatical",
+        "url": "https://www.jobbatical.com/",
+        "areaServed": [
+          "Australia",
+          "Austria",
+          "Belgium",
+          "Brazil",
+          "Bulgaria",
+          "Canada",
+          "Croatia",
+          "Czech Republic",
+          "Denmark",
+          "Egypt",
+          "Estonia",
+          "Finland",
+          "France",
+          "Germany",
+          "Greece",
+          "Hungary",
+          "India",
+          "Indonesia",
+          "Ireland",
+          "Israel",
+          "Italy",
+          "Japan",
+          "Latvia",
+          "Lithuania",
+          "Luxembourg",
+          "Malta",
+          "Mexico",
+          "Netherlands",
+          "New Zealand",
+          "Norway",
+          "Philippines",
+          "Poland",
+          "Portugal",
+          "Romania",
+          "Saudi Arabia",
+          "Singapore",
+          "Slovenia",
+          "South Africa",
+          "Spain",
+          "Sweden",
+          "Switzerland",
+          "Turkey",
+          "United Arab Emirates",
+          "United Kingdom",
+          "United States of America"
+        ]
+      },
+      "props": {
+        "name": "Jobbatical",
+        "legalName": "Jobbatical OÜ",
+        "url": "https://www.jobbatical.com/",
+        "logo": "https://cdn.prod.website-files.com/63d7d217c3ede67b816b3fd7/63d7d217c3ede640556b4035_Logo.svg",
+        "description": "Jobbatical is an expert visa and immigration services provider for businesses worldwide. Make global mobility simpler, reduce manual work, and ensure relocation compliance with customized support. Headquartered in Tallinn, Estonia.",
+        "foundingDate": "2014",
+        "founder": {
+          "@type": "Person",
+          "@id": "https://www.jobbatical.com/authors/karoli-hindriks#main-author",
+          "name": "Karoli Hindriks",
+          "url": "https://www.jobbatical.com/authors/karoli-hindriks",
+          "sameAs": [
+            "https://en.wikipedia.org/wiki/Karoli_Hindriks",
+            "https://www.linkedin.com/in/karolihindriks"
+          ]
+        },
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "contactType": "customer support",
+            "email": "info@jobbatical.com",
+            "availableLanguage": [
+              "en",
+              "et",
+              "de",
+              "fr",
+              "es",
+              "nl"
+            ]
+          }
+        ],
+        "sameAs": [
+          "https://www.facebook.com/jobbatical",
+          "https://x.com/jobbatical",
+          "https://www.linkedin.com/company/jobbatical/",
+          "https://www.youtube.com/channel/UCqNFC5fUvKrEiWwRZJ_td0Q",
+          "https://www.crunchbase.com/organization/jobbatical",
+          "https://www.trustpilot.com/review/jobbatical.com",
+          "https://www.g2.com/sellers/jobbatical",
+          "https://www.google.com/maps?cid=6013512515529688609"
+        ],
+        "address": [
+          {
+            "@type": "PostalAddress",
+            "streetAddress": "Narva str. 7B",
+            "addressLocality": "Tallinn",
+            "postalCode": "10117",
+            "addressCountry": "EE"
+          },
+          {
+            "@type": "PostalAddress",
+            "streetAddress": "Carrer de Muntaner, 239",
+            "addressLocality": "Barcelona",
+            "postalCode": "08021",
+            "addressCountry": "ES"
+          },
+          {
+            "@type": "PostalAddress",
+            "streetAddress": "65 London Wall",
+            "addressLocality": "London",
+            "postalCode": "EC2M 5TU",
+            "addressCountry": "GB"
+          },
+          {
+            "@type": "PostalAddress",
+            "streetAddress": "Rokin 92 5th floor Register 29",
+            "addressLocality": "Amsterdam",
+            "postalCode": "1012KZ",
+            "addressCountry": "NL"
+          },
+          {
+            "@type": "PostalAddress",
+            "streetAddress": "Karlsplatz 3",
+            "addressLocality": "München",
+            "postalCode": "80335",
+            "addressCountry": "DE"
+          }
+        ],
+        "areaServed": [
+          {
+            "@type": "Country",
+            "name": "Australia",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/australia"
+          },
+          {
+            "@type": "Country",
+            "name": "Austria",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/austria"
+          },
+          {
+            "@type": "Country",
+            "name": "Belgium",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/belgium"
+          },
+          {
+            "@type": "Country",
+            "name": "Brazil",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/brazil"
+          },
+          {
+            "@type": "Country",
+            "name": "Bulgaria",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/bulgaria"
+          },
+          {
+            "@type": "Country",
+            "name": "Canada",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/canada"
+          },
+          {
+            "@type": "Country",
+            "name": "Croatia",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/croatia"
+          },
+          {
+            "@type": "Country",
+            "name": "Czech Republic",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/czech-republic"
+          },
+          {
+            "@type": "Country",
+            "name": "Denmark",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/denmark"
+          },
+          {
+            "@type": "Country",
+            "name": "Egypt",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/egypt"
+          },
+          {
+            "@type": "Country",
+            "name": "Estonia",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/estonia"
+          },
+          {
+            "@type": "Country",
+            "name": "Finland",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/finland"
+          },
+          {
+            "@type": "Country",
+            "name": "France",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/france"
+          },
+          {
+            "@type": "Country",
+            "name": "Germany",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/germany"
+          },
+          {
+            "@type": "Country",
+            "name": "Greece",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/greece"
+          },
+          {
+            "@type": "Country",
+            "name": "Hungary",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/hungary"
+          },
+          {
+            "@type": "Country",
+            "name": "India",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/india"
+          },
+          {
+            "@type": "Country",
+            "name": "Indonesia",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/indonesia"
+          },
+          {
+            "@type": "Country",
+            "name": "Ireland",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/ireland"
+          },
+          {
+            "@type": "Country",
+            "name": "Israel",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/israel"
+          },
+          {
+            "@type": "Country",
+            "name": "Italy",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/italy"
+          },
+          {
+            "@type": "Country",
+            "name": "Japan",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/japan"
+          },
+          {
+            "@type": "Country",
+            "name": "Latvia",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/latvia"
+          },
+          {
+            "@type": "Country",
+            "name": "Lithuania",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/lithuania"
+          },
+          {
+            "@type": "Country",
+            "name": "Luxembourg",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/luxembourg"
+          },
+          {
+            "@type": "Country",
+            "name": "Malta",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/malta"
+          },
+          {
+            "@type": "Country",
+            "name": "Mexico",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/mexico"
+          },
+          {
+            "@type": "Country",
+            "name": "Netherlands",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/netherlands"
+          },
+          {
+            "@type": "Country",
+            "name": "New Zealand",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/new-zealand"
+          },
+          {
+            "@type": "Country",
+            "name": "Norway",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/norway"
+          },
+          {
+            "@type": "Country",
+            "name": "Philippines",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/philippines"
+          },
+          {
+            "@type": "Country",
+            "name": "Poland",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/poland"
+          },
+          {
+            "@type": "Country",
+            "name": "Portugal",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/portugal"
+          },
+          {
+            "@type": "Country",
+            "name": "Romania",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/romania"
+          },
+          {
+            "@type": "Country",
+            "name": "Saudi Arabia",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/saudi-arabia"
+          },
+          {
+            "@type": "Country",
+            "name": "Singapore",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/singapore"
+          },
+          {
+            "@type": "Country",
+            "name": "Slovenia",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/slovenia"
+          },
+          {
+            "@type": "Country",
+            "name": "South Africa",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/south-africa"
+          },
+          {
+            "@type": "Country",
+            "name": "Spain",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/spain"
+          },
+          {
+            "@type": "Country",
+            "name": "Sweden",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/sweden"
+          },
+          {
+            "@type": "Country",
+            "name": "Switzerland",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/switzerland"
+          },
+          {
+            "@type": "Country",
+            "name": "Turkey",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/turkey"
+          },
+          {
+            "@type": "Country",
+            "name": "United Arab Emirates",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/united-arab-emirates"
+          },
+          {
+            "@type": "Country",
+            "name": "United Kingdom",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/united-kingdom"
+          },
+          {
+            "@type": "Country",
+            "name": "United States of America",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/united-states-of-america"
+          }
+        ],
+        "knowsAbout": [
+          {
+            "@type": "Thing",
+            "name": "Immigration law",
+            "sameAs": "https://en.wikipedia.org/wiki/Immigration_law"
+          },
+          {
+            "@type": "Thing",
+            "name": "Travel visa",
+            "sameAs": "https://en.wikipedia.org/wiki/Travel_visa"
+          },
+          {
+            "@type": "Thing",
+            "name": "Work permit",
+            "sameAs": "https://en.wikipedia.org/wiki/Work_permit"
+          },
+          {
+            "@type": "Thing",
+            "name": "EU Blue Card",
+            "sameAs": "https://en.wikipedia.org/wiki/Blue_Card_(European_Union)"
+          },
+          {
+            "@type": "Thing",
+            "name": "Relocation service",
+            "sameAs": "https://en.wikipedia.org/wiki/Relocation_service"
+          },
+          {
+            "@type": "Thing",
+            "name": "Expatriate",
+            "sameAs": "https://en.wikipedia.org/wiki/Expatriate"
+          },
+          "Visa and Immigration Support",
+          "immigration consultants",
+          "immigration consultancy",
+          "global mobility immigration",
+          "relocation services",
+          "immigration advisory service",
+          "immigration consulting firm",
+          "experts immigration consultancy",
+          "Apoyo para visas e inmigración",
+          "Consultores de inmigración",
+          "Consultoría de inmigración",
+          "Movilidad internacional en inmigración",
+          "Servicios de reubicación",
+          "Asesoría en inmigración",
+          "Consultoría especializada en inmigración",
+          "Assistance visa et immigration",
+          "Consultants en immigration",
+          "Cabinet de conseil en immigration",
+          "Immigration et mobilité internationale",
+          "Services de relocalisation",
+          "Service de conseil en immigration",
+          "Experts en conseil en immigration",
+          "Visa- und Einwanderungsunterstützung",
+          "Einwanderungsberater",
+          "Einwanderungsberatung",
+          "Globale Mobilitätseinwanderung",
+          "Umzugsdienste",
+          "Einwanderungsberatungsfirma",
+          "Experten für Einwanderungsberatung",
+          "Apoio para Vistos e Imigração",
+          "consultores de imigração",
+          "consultoria em imigração",
+          "imigração de mobilidade global",
+          "serviços de recolocação",
+          "serviço de consultoria em matéria de imigração",
+          "empresa de consultoria em imigração",
+          "consultoria especializada em imigração"
+        ],
+        "award": [
+          "EY Estonia Entrepreneur of the Year 2024, finalist",
+          "Europe's 10 Most Exciting Technology SMEs, 2018",
+          "Relocate Awards 2018, finalist, Best Technological Innovation - Corporate Support"
+        ],
+        "memberOf": {
+          "@type": "Organization",
+          "name": "EURA (European Relocation Association)",
+          "url": "https://www.eura-relocation.com/"
+        }
+      }
+    },
+    {
+      "id": "https://www.jobbatical.com/authors/karoli-hindriks#main-author",
+      "types": [
+        "Person"
+      ],
+      "inSource": true,
+      "inRendered": true,
+      "addedBy": "server",
+      "blocks": [
+        "0:head (nested)"
+      ],
+      "summary": {
+        "name": "Karoli Hindriks",
+        "url": "https://www.jobbatical.com/authors/karoli-hindriks"
+      },
+      "props": {
+        "name": "Karoli Hindriks",
+        "url": "https://www.jobbatical.com/authors/karoli-hindriks",
+        "sameAs": [
+          "https://en.wikipedia.org/wiki/Karoli_Hindriks",
+          "https://www.linkedin.com/in/karolihindriks"
+        ]
+      }
+    },
+    {
+      "id": "https://www.jobbatical.com/#website",
+      "types": [
+        "WebSite"
+      ],
+      "inSource": true,
+      "inRendered": true,
+      "addedBy": "server",
+      "blocks": [
+        "0:head"
+      ],
+      "summary": {
+        "name": "Jobbatical",
+        "url": "https://www.jobbatical.com/",
+        "publisher": "https://www.jobbatical.com/#organization"
+      },
+      "props": {
+        "url": "https://www.jobbatical.com/",
+        "name": "Jobbatical",
+        "alternateName": "Jobbatical OÜ",
+        "inLanguage": [
+          "en",
+          "es",
+          "de",
+          "fr"
+        ],
+        "publisher": {
+          "@id": "https://www.jobbatical.com/#organization"
+        }
+      }
+    },
+    {
+      "id": "https://www.jobbatical.com/cities/madrid-spain#howto",
+      "types": [
+        "HowTo"
+      ],
+      "inSource": false,
+      "inRendered": true,
+      "addedBy": "javascript",
+      "blocks": [
+        "1:head"
+      ],
+      "summary": {
+        "name": "How the Madrid immigration process works and where it slows down",
+        "isPartOf": "https://www.jobbatical.com/cities/madrid-spain#webpage",
+        "about": "https://www.jobbatical.com/cities/madrid-spain#city"
+      },
+      "props": {
+        "name": "How the Madrid immigration process works and where it slows down",
+        "about": {
+          "@id": "https://www.jobbatical.com/cities/madrid-spain#city"
+        },
+        "isPartOf": {
+          "@id": "https://www.jobbatical.com/cities/madrid-spain#webpage"
+        },
+        "step": [
+          {
+            "@type": "HowToStep",
+            "position": 1,
+            "name": "Sign a lease that qualifies for the padrón",
+            "text": "Madrid City Council accepts a rental contract of at least six months, a property deed or written authorisation from the owner. A short serviced-flat booking will usually not be enough to register. Local wait: 1 to 3 weeks.",
+            "url": "https://www.jobbatical.com/cities/madrid-spain#process"
+          },
+          {
+            "@type": "HowToStep",
+            "position": 2,
+            "name": "Register on the Madrid padrón",
+            "text": "Your employee books a cita previa at an Oficina de Atención a la Ciudadanía and can leave the appointment with a padrón certificate. That certificate is needed for the TIE and, later, the health card. Local wait: 5 to 15 days.",
+            "url": "https://www.jobbatical.com/cities/madrid-spain#process"
+          },
+          {
+            "@type": "HowToStep",
+            "position": 3,
+            "name": "Book and attend TIE fingerprints",
+            "text": "The appointment is booked in the ICP system under province \"Madrid\" at whichever police office has capacity. The receipt your employee receives shows the lote number needed for collection. Local wait: 6 to 12 weeks.",
+            "url": "https://www.jobbatical.com/cities/madrid-spain#process"
+          },
+          {
+            "@type": "HowToStep",
+            "position": 4,
+            "name": "Collect the TIE card",
+            "text": "When the lote appears on the published lists, your employee books a second appointment to collect the card from the same office, for example Avenida de los Poblados in Aluche. Local wait: 3 to 6 weeks.",
+            "url": "https://www.jobbatical.com/cities/madrid-spain#process"
+          },
+          {
+            "@type": "HowToStep",
+            "position": 5,
+            "name": "Register for Comunidad de Madrid healthcare",
+            "text": "With the TIE, a recent padrón certificate and Social Security proof, your employee applies for the Tarjeta Sanitaria Individual at the centro de salud assigned to their address. Local wait: 1 to 2 weeks.",
+            "url": "https://www.jobbatical.com/cities/madrid-spain#process"
+          }
+        ],
+        "description": "Fingerprint appointments when applying for TIE or during TIE Renewals are the main Madrid bottleneck. Slots open across Policía Nacional offices throughout the Comunidad de Madrid, so an employee living in Chamberí may be booked in Alcalá de Henares. Card collection, and then the public health card, can only follow that appointment."
+      }
+    },
+    {
+      "id": "https://www.jobbatical.com/cities/madrid-spain#faq",
+      "types": [
+        "FAQPage"
+      ],
+      "inSource": true,
+      "inRendered": true,
+      "addedBy": "server + javascript",
+      "blocks": [
+        "1:head",
+        "2:body"
+      ],
+      "summary": {
+        "url": "https://www.jobbatical.com/cities/madrid-spain",
+        "isPartOf": "https://www.jobbatical.com/cities/madrid-spain#webpage",
+        "mainEntity": [
+          "Do I need an immigration lawyer to relocate an employee to Madrid?",
+          "How long does it take to relocate an employee to Madrid?",
+          "How do TIE fingerprint appointments work in Madrid?",
+          "How does an employee register on the padrón in Madrid?",
+          "Can an employee register on the Madrid padrón with a short-term rental?",
+          "When can an employee in Madrid use public healthcare?",
+          "How is income tax calculated for employees living in Madrid?",
+          "Where does an employee collect the TIE card in Madrid?"
+        ],
+        "questions": 8
+      },
+      "props": {
+        "url": "https://www.jobbatical.com/cities/madrid-spain",
+        "inLanguage": "en",
+        "isPartOf": {
+          "@id": "https://www.jobbatical.com/cities/madrid-spain#webpage"
+        },
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Do I need an immigration lawyer to relocate an employee to Madrid?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Most companies relocating an employee to Madrid do not need a lawyer for a standard move, because the delays are appointments: TIE fingerprints with the Policía Nacional, the padrón with Madrid City Council and TIE collection. A lawyer earns their fee when the Oficina de Extranjería de Madrid refuses a file and you need a recurso de reposición or a court appeal in Madrid."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How long does it take to relocate an employee to Madrid?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Relocating an employee to Madrid takes about 10 to 16 weeks from job offer to TIE in hand, as of September 2026. The Madrid part of that time depends on three waits: a padrón appointment, a TIE fingerprint slot and card collection after the lote is published."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do TIE fingerprint appointments work in Madrid?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "TIE fingerprint appointments in Madrid are booked online in the government ICP cita previa system under province \"Madrid\". Slots can be at any participating Policía Nacional office in the Comunidad de Madrid, including Avenida de los Poblados in Aluche and stations outside the capital. The receipt given at the appointment shows the lote number used for card collection."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does an employee register on the padrón in Madrid?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "To register on the padrón in Madrid, your employee books a cita previa at an Oficina de Atención a la Ciudadanía online, by phone on 010 or by chat. They bring a passport or TIE and a lease of at least six months, a deed or owner authorisation. A padrón certificate can be issued at the end of the appointment."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can an employee register on the Madrid padrón with a short-term rental?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Usually not. Madrid City Council asks for a rental contract lasting at least six months, and treats tourist contracts and non-habitual residences as exceptions that need extra checks. An employee in a one month furnished flat in Madrid should plan to register once a longer lease is signed, or get written authorisation from the property owner."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "When can an employee in Madrid use public healthcare?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "An employee in Madrid can get the Tarjeta Sanitaria Individual once they have a TIE, a padrón certificate issued in the last 90 days and proof of Social Security status. They apply at the Comunidad de Madrid centro de salud assigned to their address, or online with a digital certificate. The card is collected in person at that centro de salud."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How is income tax calculated for employees living in Madrid?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Employees resident in the Comunidad de Madrid pay the state IRPF scale plus Madrid's regional scale, which for 2026 runs from 8.5% to 20.5%. New Madrid residents who lived outside Spain for five years can also claim a 20% deduction on qualifying investments held for six years. Individual results depend on the employee's situation, so confirm with a tax adviser."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Where does an employee collect the TIE card in Madrid?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In Madrid, the TIE card is collected at the same police office where the fingerprints were taken, such as Avenida de los Poblados in Aluche. Your employee waits until their lote number appears on the published lists, then books a collection appointment and brings the fingerprint receipt and passport."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "https://www.jobbatical.com/cities/madrid-spain#webpage",
+      "types": [
+        "WebPage"
+      ],
+      "inSource": true,
+      "inRendered": true,
+      "addedBy": "server + javascript",
+      "blocks": [
+        "1:head",
+        "3:shadow-root"
+      ],
+      "summary": {
+        "name": "Corporate Immigration in Madrid: Work Visas & TIE | Jobbatical",
+        "headline": "Relocating employees to Madrid: local steps for HR teams",
+        "url": "https://www.jobbatical.com/cities/madrid-spain",
+        "datePublished": "2026-09-28T00:00:00Z",
+        "dateModified": "2026-12-03T00:00:00Z",
+        "author": "https://www.jobbatical.com/authors/pili-rodriguez-ruiz#main-author",
+        "reviewedBy": "https://www.jobbatical.com/authors/pili-rodriguez-ruiz#main-author",
+        "publisher": "https://www.jobbatical.com/#organization",
+        "isPartOf": "https://www.jobbatical.com/#website",
+        "mainEntity": "https://www.jobbatical.com/cities/madrid-spain#service",
+        "about": "https://www.jobbatical.com/cities/madrid-spain#city",
+        "breadcrumb": "https://www.jobbatical.com/cities/madrid-spain#breadcrumb"
+      },
+      "props": {
+        "hasPart": [
+          {
+            "@id": "https://www.jobbatical.com/cities/madrid-spain#howto"
+          },
+          {
+            "@id": "https://www.jobbatical.com/cities/madrid-spain#faq"
+          }
+        ],
+        "url": "https://www.jobbatical.com/cities/madrid-spain",
+        "name": "Corporate Immigration in Madrid: Work Visas & TIE | Jobbatical",
+        "headline": "Relocating employees to Madrid: local steps for HR teams",
+        "description": "Corporate immigration in Madrid for HR: work visas, padrón and TIE handled end to end, plus how to choose a lawyer, gestoría or relocation platform.",
+        "inLanguage": "en",
+        "isPartOf": {
+          "@id": "https://www.jobbatical.com/#website"
+        },
+        "publisher": {
+          "@id": "https://www.jobbatical.com/#organization"
+        },
+        "about": {
+          "@id": "https://www.jobbatical.com/cities/madrid-spain#city"
+        },
+        "mainEntity": {
+          "@id": "https://www.jobbatical.com/cities/madrid-spain#service"
+        },
+        "breadcrumb": {
+          "@id": "https://www.jobbatical.com/cities/madrid-spain#breadcrumb"
+        },
+        "primaryImageOfPage": {
+          "@type": "ImageObject",
+          "url": "https://cdn.prod.website-files.com/63d7d217c3ede6e7696b3fc1/6abcd7dc11b9ec13138556d6_6aba71afa8d781fe9845e398_spain-madrid.avif"
+        },
+        "datePublished": "2026-09-28T00:00:00Z",
+        "dateModified": "2026-12-03T00:00:00Z",
+        "keywords": "corporate immigration lawyer Madrid, corporate immigration gestoría Madrid, abogados extranjería para empresas Madrid, gestoría extranjería empresas Madrid, process employee work visa Madrid, tramitar visado trabajo empleados Madrid, international mobility services Madrid, servicios de movilidad internacional empresas, work permit outsourcing Spain, outsourcing visados de trabajo España, Madrid employee relocation, immigration lawyer Madrid, Madrid immigration services for companies, Madrid work permit, Madrid TIE appointment, Madrid padrón",
+        "author": {
+          "@id": "https://www.jobbatical.com/authors/pili-rodriguez-ruiz#main-author"
+        },
+        "reviewedBy": {
+          "@type": "Person",
+          "@id": "https://www.jobbatical.com/authors/pili-rodriguez-ruiz#main-author",
+          "name": "Pili Rodríguez Ruiz",
+          "url": "https://www.jobbatical.com/authors/pili-rodriguez-ruiz",
+          "image": "https://cdn.prod.website-files.com/63d7d217c3ede6e7696b3fc1/69d350f21b90e62c61640f9a_pili-authors.avif",
+          "jobTitle": "Immigration Expert",
+          "worksFor": {
+            "@id": "https://www.jobbatical.com/#organization"
+          }
+        },
+        "lastReviewed": "2026-12-03T00:00:00Z"
+      }
+    },
+    {
+      "id": "https://www.jobbatical.com/authors/pili-rodriguez-ruiz#main-author",
+      "types": [
+        "Person"
+      ],
+      "inSource": true,
+      "inRendered": true,
+      "addedBy": "server",
+      "blocks": [
+        "3:shadow-root (nested)"
+      ],
+      "summary": {
+        "name": "Pili Rodríguez Ruiz",
+        "url": "https://www.jobbatical.com/authors/pili-rodriguez-ruiz"
+      },
+      "props": {
+        "name": "Pili Rodríguez Ruiz",
+        "url": "https://www.jobbatical.com/authors/pili-rodriguez-ruiz",
+        "image": "https://cdn.prod.website-files.com/63d7d217c3ede6e7696b3fc1/69d350f21b90e62c61640f9a_pili-authors.avif",
+        "jobTitle": "Immigration Expert",
+        "worksFor": {
+          "@id": "https://www.jobbatical.com/#organization"
+        }
+      }
+    },
+    {
+      "id": "https://www.jobbatical.com/cities/madrid-spain#city",
+      "types": [
+        "City"
+      ],
+      "inSource": true,
+      "inRendered": true,
+      "addedBy": "server",
+      "blocks": [
+        "3:shadow-root"
+      ],
+      "summary": {
+        "name": "Madrid",
+        "containedInPlace": "https://www.jobbatical.com/countries-we-relocate-to/spain#country"
+      },
+      "props": {
+        "name": "Madrid",
+        "containedInPlace": {
+          "@id": "https://www.jobbatical.com/countries-we-relocate-to/spain#country"
+        }
+      }
+    },
+    {
+      "id": "https://www.jobbatical.com/cities/madrid-spain#service",
+      "types": [
+        "Service"
+      ],
+      "inSource": true,
+      "inRendered": true,
+      "addedBy": "server",
+      "blocks": [
+        "3:shadow-root"
+      ],
+      "summary": {
+        "name": "Employee relocation to Madrid",
+        "url": "https://www.jobbatical.com/cities/madrid-spain",
+        "provider": "https://www.jobbatical.com/#organization",
+        "areaServed": "https://www.jobbatical.com/cities/madrid-spain#city",
+        "isRelatedTo": "https://www.jobbatical.com/countries-we-relocate-to/spain#service"
+      },
+      "props": {
+        "name": "Employee relocation to Madrid",
+        "serviceType": "Employee relocation and immigration support",
+        "description": "Corporate immigration in Madrid for HR: work visas, padrón and TIE handled end to end, plus how to choose a lawyer, gestoría or relocation platform.",
+        "url": "https://www.jobbatical.com/cities/madrid-spain",
+        "image": "https://cdn.prod.website-files.com/63d7d217c3ede6e7696b3fc1/6abcd7dc11b9ec13138556d6_6aba71afa8d781fe9845e398_spain-madrid.avif",
+        "provider": {
+          "@id": "https://www.jobbatical.com/#organization"
+        },
+        "areaServed": {
+          "@id": "https://www.jobbatical.com/cities/madrid-spain#city"
+        },
+        "audience": {
+          "@type": "BusinessAudience",
+          "audienceType": "HR and global mobility teams"
+        },
+        "isRelatedTo": {
+          "@id": "https://www.jobbatical.com/countries-we-relocate-to/spain#service"
+        }
+      }
+    },
+    {
+      "id": "https://www.jobbatical.com/cities/madrid-spain#breadcrumb",
+      "types": [
+        "BreadcrumbList"
+      ],
+      "inSource": true,
+      "inRendered": true,
+      "addedBy": "server",
+      "blocks": [
+        "3:shadow-root"
+      ],
+      "summary": {
+        "items": 4
+      },
+      "props": {
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://www.jobbatical.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Countries we relocate to",
+            "item": "https://www.jobbatical.com/countries-we-relocate-to"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Spain",
+            "item": "https://www.jobbatical.com/countries-we-relocate-to/spain"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Madrid",
+            "item": "https://www.jobbatical.com/cities/madrid-spain"
+          }
+        ]
+      }
+    }
+  ],
+  "anonymousNodes": [],
+  "blocks": {
+    "source": [
+      {
+        "index": 0,
+        "location": "head",
+        "parseError": null,
+        "types": [
+          "Organization",
+          "WebSite"
+        ]
+      },
+      {
+        "index": 1,
+        "location": "shadow-template",
+        "parseError": null,
+        "types": [
+          "WebPage",
+          "City",
+          "Service",
+          "BreadcrumbList"
+        ]
+      },
+      {
+        "index": 2,
+        "location": "body",
+        "parseError": null,
+        "types": [
+          "FAQPage"
+        ]
+      }
+    ],
+    "rendered": [
+      {
+        "index": 0,
+        "location": "head",
+        "addedBy": "server",
+        "parseError": null,
+        "types": [
+          "Organization",
+          "WebSite"
+        ]
+      },
+      {
+        "index": 1,
+        "location": "head",
+        "addedBy": "javascript",
+        "parseError": null,
+        "types": [
+          "HowTo",
+          "FAQPage",
+          "WebPage"
+        ]
+      },
+      {
+        "index": 2,
+        "location": "body",
+        "addedBy": "server",
+        "parseError": null,
+        "types": [
+          "FAQPage"
+        ]
+      },
+      {
+        "index": 3,
+        "location": "shadow-root",
+        "addedBy": "server",
+        "parseError": null,
+        "types": [
+          "WebPage",
+          "City",
+          "Service",
+          "BreadcrumbList"
+        ]
+      }
+    ]
+  }
+}

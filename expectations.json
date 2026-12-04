@@ -1,0 +1,1269 @@
+{
+  "_help": "Expected schema per page type. id: '#x' = page URL + #x, '/#x' = origin + /#x. in: 'source' = must be in the raw HTML (Bing, LLM crawlers, Google); 'rendered' = may be added by JavaScript (Google only). optional: reported but never an error when absent.",
+  "origin": "https://www.jobbatical.com",
+  "sitewide": [
+    {
+      "type": "Organization",
+      "id": "/#organization",
+      "in": "source"
+    },
+    {
+      "type": "WebSite",
+      "id": "/#website",
+      "in": "source"
+    }
+  ],
+  "pageTypes": [
+    {
+      "name": "Homepage",
+      "match": "^/?$",
+      "nodes": [
+        {
+          "type": "WebPage",
+          "id": "/#webpage",
+          "in": "source"
+        },
+        {
+          "type": "FAQPage",
+          "id": "/#faq",
+          "in": "source"
+        },
+        {
+          "type": "ItemList",
+          "id": "/#countries",
+          "in": "source"
+        }
+      ]
+    },
+    {
+      "name": "Blog post",
+      "match": "^/blog/[^/]+$",
+      "nodes": [
+        {
+          "type": "WebPage",
+          "id": "#webpage",
+          "in": "source"
+        },
+        {
+          "type": "BlogPosting",
+          "id": "#article",
+          "in": "source"
+        },
+        {
+          "type": "BreadcrumbList",
+          "id": "#breadcrumb",
+          "in": "source"
+        },
+        {
+          "type": "VideoObject",
+          "id": "#video",
+          "in": "source",
+          "optional": true
+        },
+        {
+          "type": "FAQPage",
+          "id": "#faq",
+          "in": "source",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "name": "Immigration use case",
+      "match": "^/immigration/[^/]+$",
+      "nodes": [
+        {
+          "type": "WebPage",
+          "id": "#webpage",
+          "in": "source"
+        },
+        {
+          "type": "Article",
+          "id": "#article",
+          "in": "source"
+        },
+        {
+          "type": "BreadcrumbList",
+          "id": "#breadcrumb",
+          "in": "source"
+        },
+        {
+          "type": "FAQPage",
+          "id": "#faq",
+          "in": "source",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "name": "Country page",
+      "match": "^/countries-we-relocate-to/[^/]+$",
+      "nodes": [
+        {
+          "type": "WebPage",
+          "id": "#webpage",
+          "in": "source"
+        },
+        {
+          "type": "Country",
+          "id": "#country",
+          "in": "source"
+        },
+        {
+          "type": "Service",
+          "id": "#service",
+          "in": "source"
+        },
+        {
+          "type": "BreadcrumbList",
+          "id": "#breadcrumb",
+          "in": "source"
+        },
+        {
+          "type": "FAQPage",
+          "id": "#faq",
+          "in": "rendered",
+          "optional": true
+        },
+        {
+          "type": "Product",
+          "id": "#product",
+          "in": "rendered",
+          "optional": true
+        },
+        {
+          "type": "ItemList",
+          "id": "#experts",
+          "in": "rendered",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "name": "Service page",
+      "match": "^/services/[^/]+$",
+      "nodes": [
+        {
+          "type": "WebPage",
+          "id": "#webpage",
+          "in": "source"
+        },
+        {
+          "type": "Service",
+          "id": "#service",
+          "in": "source"
+        },
+        {
+          "type": "BreadcrumbList",
+          "id": "#breadcrumb",
+          "in": "source"
+        },
+        {
+          "type": "FAQPage",
+          "id": "#faq",
+          "in": "rendered",
+          "optional": true
+        },
+        {
+          "type": "Product",
+          "id": "#product",
+          "in": "rendered",
+          "optional": true
+        },
+        {
+          "type": "ItemList",
+          "id": "#experts",
+          "in": "rendered",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "name": "Platform hub",
+      "match": "^/platform$",
+      "nodes": [
+        {
+          "type": "WebPage",
+          "id": "#webpage",
+          "in": "source"
+        },
+        {
+          "type": "SoftwareApplication",
+          "id": "#software",
+          "in": "source"
+        },
+        {
+          "type": "BreadcrumbList",
+          "id": "#breadcrumb",
+          "in": "source"
+        },
+        {
+          "type": "FAQPage",
+          "id": "#faq",
+          "in": "source"
+        },
+        {
+          "type": "HowTo",
+          "id": "#how-it-works",
+          "in": "source"
+        },
+        {
+          "type": "ItemList",
+          "id": "#modules",
+          "in": "source"
+        }
+      ]
+    },
+    {
+      "name": "Platform module page",
+      "match": "^/platform/[^/]+$",
+      "nodes": [
+        {
+          "type": "WebPage",
+          "id": "#webpage",
+          "in": "source"
+        },
+        {
+          "type": "Service",
+          "id": "#service",
+          "in": "source"
+        },
+        {
+          "type": "BreadcrumbList",
+          "id": "#breadcrumb",
+          "in": "source"
+        },
+        {
+          "type": "FAQPage",
+          "id": "#faq",
+          "in": "rendered",
+          "optional": true
+        },
+        {
+          "type": "Product",
+          "id": "#product",
+          "in": "rendered",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "name": "Compare hub",
+      "match": "^/compare$",
+      "nodes": [
+        {
+          "type": "CollectionPage",
+          "id": "#webpage",
+          "in": "source"
+        },
+        {
+          "type": "BreadcrumbList",
+          "id": "#breadcrumb",
+          "in": "source"
+        },
+        {
+          "type": "FAQPage",
+          "id": "#faq",
+          "in": "source"
+        },
+        {
+          "type": "ItemList",
+          "id": "#comparisons",
+          "in": "rendered"
+        }
+      ]
+    },
+    {
+      "name": "Comparison page",
+      "match": "^/compare/[^/]+$",
+      "nodes": [
+        {
+          "type": "WebPage",
+          "id": "#webpage",
+          "in": "source"
+        },
+        {
+          "type": "Organization",
+          "id": "#competitor",
+          "in": "source"
+        },
+        {
+          "type": "BreadcrumbList",
+          "id": "#breadcrumb",
+          "in": "source"
+        },
+        {
+          "type": "FAQPage",
+          "id": "#faq",
+          "in": "rendered",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "name": "City page",
+      "match": "^/cities/[^/]+$",
+      "nodes": [
+        {
+          "type": "WebPage",
+          "id": "#webpage",
+          "in": "source"
+        },
+        {
+          "type": "City",
+          "id": "#city",
+          "in": "source"
+        },
+        {
+          "type": "Service",
+          "id": "#service",
+          "in": "source"
+        },
+        {
+          "type": "BreadcrumbList",
+          "id": "#breadcrumb",
+          "in": "source"
+        },
+        {
+          "type": "HowTo",
+          "id": "#howto",
+          "in": "rendered",
+          "optional": true
+        },
+        {
+          "type": "FAQPage",
+          "id": "#faq",
+          "in": "source",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "name": "Pricing",
+      "match": "^/pricing$",
+      "nodes": [
+        {
+          "type": "WebPage",
+          "id": "#webpage",
+          "in": "source"
+        },
+        {
+          "type": "Service",
+          "id": "#service",
+          "in": "source"
+        },
+        {
+          "type": "BreadcrumbList",
+          "id": "#breadcrumb",
+          "in": "source"
+        },
+        {
+          "type": "FAQPage",
+          "id": "#faq",
+          "in": "source"
+        },
+        {
+          "type": "OfferCatalog",
+          "id": "#pricing-catalog",
+          "in": "rendered"
+        }
+      ]
+    },
+    {
+      "name": "Business visas hub",
+      "match": "^/business-visas$",
+      "nodes": [
+        {
+          "type": "WebPage",
+          "id": "#webpage",
+          "in": "source"
+        },
+        {
+          "type": "Service",
+          "id": "#service",
+          "in": "source"
+        },
+        {
+          "type": "BreadcrumbList",
+          "id": "#breadcrumb",
+          "in": "source"
+        },
+        {
+          "type": "FAQPage",
+          "id": "#faq",
+          "in": "source"
+        }
+      ]
+    },
+    {
+      "name": "Immigration law services",
+      "match": "^/immigration-law-services$",
+      "nodes": [
+        {
+          "type": "WebPage",
+          "id": "#webpage",
+          "in": "source"
+        },
+        {
+          "type": "Service",
+          "id": "#service",
+          "in": "source"
+        },
+        {
+          "type": "BreadcrumbList",
+          "id": "#breadcrumb",
+          "in": "source"
+        },
+        {
+          "type": "FAQPage",
+          "id": "#faq",
+          "in": "source"
+        }
+      ]
+    },
+    {
+      "name": "About page",
+      "match": "^/about-jobbatical$",
+      "nodes": [
+        {
+          "type": "AboutPage",
+          "id": "#webpage",
+          "in": "source"
+        },
+        {
+          "type": "Person",
+          "id": "/authors/karoli-hindriks#main-author",
+          "in": "source"
+        },
+        {
+          "type": "VideoObject",
+          "id": "#ted-talk",
+          "in": "source"
+        },
+        {
+          "type": "BreadcrumbList",
+          "id": "#breadcrumb",
+          "in": "source"
+        },
+        {
+          "type": "FAQPage",
+          "id": "#faq",
+          "in": "source"
+        }
+      ]
+    },
+    {
+      "name": "Global mobility services",
+      "match": "^/global-mobility-services$",
+      "nodes": [
+        {
+          "type": "WebPage",
+          "id": "#webpage",
+          "in": "source"
+        },
+        {
+          "type": "Service",
+          "id": "#service",
+          "in": "source"
+        },
+        {
+          "type": "BreadcrumbList",
+          "id": "#breadcrumb",
+          "in": "source"
+        },
+        {
+          "type": "FAQPage",
+          "id": "#faq",
+          "in": "source"
+        }
+      ]
+    },
+    {
+      "name": "Platform update log",
+      "match": "^/platform-update-log$",
+      "nodes": [
+        {
+          "type": "CollectionPage",
+          "id": "#webpage",
+          "in": "source"
+        },
+        {
+          "type": "BreadcrumbList",
+          "id": "#breadcrumb",
+          "in": "source"
+        }
+      ]
+    },
+    {
+      "name": "Platform pricing",
+      "match": "^/pricing-platform$",
+      "nodes": [
+        {
+          "type": "WebPage",
+          "id": "#webpage",
+          "in": "source"
+        },
+        {
+          "type": "OfferCatalog",
+          "id": "#plans",
+          "in": "source"
+        },
+        {
+          "type": "BreadcrumbList",
+          "id": "#breadcrumb",
+          "in": "source"
+        }
+      ]
+    },
+    {
+      "name": "Blog hub",
+      "match": "^/blog$",
+      "nodes": [
+        {
+          "type": "CollectionPage",
+          "id": "#webpage",
+          "in": "source"
+        },
+        {
+          "type": "BreadcrumbList",
+          "id": "#breadcrumb",
+          "in": "source"
+        },
+        {
+          "type": "ItemList",
+          "id": "#posts",
+          "in": "rendered"
+        }
+      ]
+    },
+    {
+      "name": "Blog countries",
+      "match": "^/blogs/country/[^/]+$",
+      "nodes": [
+        {
+          "type": "CollectionPage",
+          "id": "#webpage",
+          "in": "source"
+        },
+        {
+          "type": "BreadcrumbList",
+          "id": "#breadcrumb",
+          "in": "source"
+        }
+      ]
+    },
+    {
+      "name": "Countries hub",
+      "match": "^/countries-we-relocate-to$",
+      "nodes": [
+        {
+          "type": "CollectionPage",
+          "id": "#webpage",
+          "in": "source"
+        },
+        {
+          "type": "ItemList",
+          "id": "#countries",
+          "in": "source"
+        },
+        {
+          "type": "Service",
+          "id": "#service",
+          "in": "source"
+        },
+        {
+          "type": "ItemList",
+          "id": "#routes",
+          "in": "source"
+        },
+        {
+          "type": "BreadcrumbList",
+          "id": "#breadcrumb",
+          "in": "source"
+        }
+      ]
+    },
+    {
+      "name": "Authors hub",
+      "match": "^/authors$",
+      "nodes": [
+        {
+          "type": "CollectionPage",
+          "id": "#webpage",
+          "in": "source"
+        },
+        {
+          "type": "BreadcrumbList",
+          "id": "#breadcrumb",
+          "in": "source"
+        },
+        {
+          "type": "ItemList",
+          "id": "#authors",
+          "in": "rendered"
+        }
+      ]
+    },
+    {
+      "name": "Author page",
+      "match": "^/authors/[^/]+$",
+      "nodes": [
+        {
+          "type": "ProfilePage",
+          "id": "#webpage",
+          "in": "source"
+        },
+        {
+          "type": "Person",
+          "id": "#main-author",
+          "in": "source"
+        },
+        {
+          "type": "BreadcrumbList",
+          "id": "#breadcrumb",
+          "in": "source"
+        }
+      ]
+    },
+    {
+      "name": "Partnerships and integrations",
+      "match": "^/partnerships-and-integrations$",
+      "nodes": [
+        {
+          "type": "CollectionPage",
+          "id": "#webpage",
+          "in": "source"
+        },
+        {
+          "type": "BreadcrumbList",
+          "id": "#breadcrumb",
+          "in": "source"
+        },
+        {
+          "type": "ItemList",
+          "id": "#partners",
+          "in": "rendered"
+        }
+      ]
+    },
+    {
+      "name": "Partner page",
+      "match": "^/partnerships-and-integrations/[^/]+$",
+      "nodes": [
+        {
+          "type": "WebPage",
+          "id": "#webpage",
+          "in": "source"
+        },
+        {
+          "type": "Organization",
+          "id": "#partner",
+          "in": "source"
+        },
+        {
+          "type": "BreadcrumbList",
+          "id": "#breadcrumb",
+          "in": "source"
+        }
+      ]
+    },
+    {
+      "name": "Solution page",
+      "match": "^/solutions/[^/]+$",
+      "nodes": [
+        {
+          "type": "WebPage",
+          "id": "#webpage",
+          "in": "source"
+        },
+        {
+          "type": "Service",
+          "id": "#service",
+          "in": "source"
+        },
+        {
+          "type": "BreadcrumbList",
+          "id": "#breadcrumb",
+          "in": "source"
+        },
+        {
+          "type": "FAQPage",
+          "id": "#faq",
+          "in": "source",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "name": "Solutions hub",
+      "match": "^/solutions/?$",
+      "nodes": [
+        {
+          "type": "CollectionPage",
+          "id": "#webpage",
+          "in": "source"
+        },
+        {
+          "type": "Service",
+          "id": "#service",
+          "in": "source"
+        },
+        {
+          "type": "BreadcrumbList",
+          "id": "#breadcrumb",
+          "in": "source"
+        }
+      ]
+    },
+    {
+      "name": "Business visa page",
+      "match": "^/business-visas/[^/]+$",
+      "nodes": [
+        {
+          "type": "WebPage",
+          "id": "#webpage",
+          "in": "source"
+        },
+        {
+          "type": "Service",
+          "id": "#service",
+          "in": "source"
+        },
+        {
+          "type": "BreadcrumbList",
+          "id": "#breadcrumb",
+          "in": "source"
+        },
+        {
+          "type": "FAQPage",
+          "id": "#faq",
+          "in": "source"
+        }
+      ]
+    },
+    {
+      "name": "Calculator page",
+      "match": "^/calculators/[^/]+$",
+      "nodes": [
+        {
+          "type": "WebPage",
+          "id": "#webpage",
+          "in": "source"
+        },
+        {
+          "type": "WebApplication",
+          "id": "#webapp",
+          "in": "source"
+        },
+        {
+          "type": "BreadcrumbList",
+          "id": "#breadcrumb",
+          "in": "source"
+        },
+        {
+          "type": "FAQPage",
+          "id": "#faq",
+          "in": "source",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "name": "Calculators hub",
+      "match": "^/calculators/?$",
+      "nodes": [
+        {
+          "type": "CollectionPage",
+          "id": "#webpage",
+          "in": "source"
+        },
+        {
+          "type": "BreadcrumbList",
+          "id": "#breadcrumb",
+          "in": "source"
+        },
+        {
+          "type": "FAQPage",
+          "id": "#faq",
+          "in": "source"
+        },
+        {
+          "type": "ItemList",
+          "id": "#calculators",
+          "in": "rendered"
+        }
+      ]
+    },
+    {
+      "name": "Case study page",
+      "match": "^/case-study/[^/]+$",
+      "nodes": [
+        {
+          "type": "WebPage",
+          "id": "#webpage",
+          "in": "source"
+        },
+        {
+          "type": "Article",
+          "id": "#article",
+          "in": "source"
+        },
+        {
+          "type": "BreadcrumbList",
+          "id": "#breadcrumb",
+          "in": "source"
+        },
+        {
+          "type": "Organization",
+          "id": "#client",
+          "in": "source",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "name": "City guide page",
+      "match": "^/city-guides/[^/]+$",
+      "nodes": [
+        {
+          "type": "WebPage",
+          "id": "#webpage",
+          "in": "source"
+        },
+        {
+          "type": "DigitalDocument",
+          "id": "#guide",
+          "in": "source"
+        },
+        {
+          "type": "BreadcrumbList",
+          "id": "#breadcrumb",
+          "in": "source"
+        }
+      ]
+    },
+    {
+      "name": "eBook page",
+      "match": "^/ebooks/[^/]+$",
+      "nodes": [
+        {
+          "type": "WebPage",
+          "id": "#webpage",
+          "in": "source"
+        },
+        {
+          "type": "DigitalDocument",
+          "id": "#ebook",
+          "in": "source"
+        },
+        {
+          "type": "BreadcrumbList",
+          "id": "#breadcrumb",
+          "in": "source"
+        }
+      ]
+    },
+    {
+      "name": "FAQ question page",
+      "match": "^/faq/[^/]+$",
+      "nodes": [
+        {
+          "type": "WebPage",
+          "id": "#webpage",
+          "in": "source"
+        },
+        {
+          "type": "BreadcrumbList",
+          "id": "#breadcrumb",
+          "in": "source"
+        }
+      ]
+    },
+    {
+      "name": "FAQ category page",
+      "match": "^/faq-categories/[^/]+$",
+      "nodes": [
+        {
+          "type": "CollectionPage",
+          "id": "#webpage",
+          "in": "source"
+        },
+        {
+          "type": "BreadcrumbList",
+          "id": "#breadcrumb",
+          "in": "source"
+        }
+      ]
+    },
+    {
+      "name": "FAQ country page",
+      "match": "^/faq-country/[^/]+$",
+      "nodes": [
+        {
+          "type": "CollectionPage",
+          "id": "#webpage",
+          "in": "source"
+        },
+        {
+          "type": "BreadcrumbList",
+          "id": "#breadcrumb",
+          "in": "source"
+        }
+      ]
+    },
+    {
+      "name": "Employee relocation path page",
+      "match": "^/employee-relocation-from/[^/]+$",
+      "nodes": [
+        {
+          "type": "WebPage",
+          "id": "#webpage",
+          "in": "source"
+        },
+        {
+          "type": "Service",
+          "id": "#service",
+          "in": "source"
+        },
+        {
+          "type": "BreadcrumbList",
+          "id": "#breadcrumb",
+          "in": "source"
+        },
+        {
+          "type": "FAQPage",
+          "id": "#faq",
+          "in": "source",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "name": "Case study hub",
+      "match": "^/case-study/?$",
+      "nodes": [
+        {
+          "type": "CollectionPage",
+          "id": "#webpage",
+          "in": "source"
+        },
+        {
+          "type": "BreadcrumbList",
+          "id": "#breadcrumb",
+          "in": "source"
+        },
+        {
+          "type": "ItemList",
+          "id": "#case-studies",
+          "in": "rendered"
+        }
+      ]
+    },
+    {
+      "name": "City guides hub",
+      "match": "^/jobbatical-city-guides/?$",
+      "nodes": [
+        {
+          "type": "CollectionPage",
+          "id": "#webpage",
+          "in": "source"
+        },
+        {
+          "type": "BreadcrumbList",
+          "id": "#breadcrumb",
+          "in": "source"
+        },
+        {
+          "type": "ItemList",
+          "id": "#city-guides",
+          "in": "rendered"
+        }
+      ]
+    },
+    {
+      "name": "Resource library",
+      "match": "^/jobbatical-resource-library/?$",
+      "nodes": [
+        {
+          "type": "CollectionPage",
+          "id": "#webpage",
+          "in": "source"
+        },
+        {
+          "type": "BreadcrumbList",
+          "id": "#breadcrumb",
+          "in": "source"
+        },
+        {
+          "type": "ItemList",
+          "id": "#resources",
+          "in": "rendered"
+        }
+      ]
+    },
+    {
+      "name": "FAQ hub",
+      "match": "^/faq/?$",
+      "nodes": [
+        {
+          "type": "CollectionPage",
+          "id": "#webpage",
+          "in": "source"
+        },
+        {
+          "type": "BreadcrumbList",
+          "id": "#breadcrumb",
+          "in": "source"
+        },
+        {
+          "type": "ItemList",
+          "id": "#faq-countries",
+          "in": "rendered"
+        }
+      ]
+    },
+    {
+      "name": "Platform update page",
+      "match": "^/platform-updates/[^/]+$",
+      "nodes": [
+        {
+          "type": "WebPage",
+          "id": "#webpage",
+          "in": "source"
+        },
+        {
+          "type": "TechArticle",
+          "id": "#article",
+          "in": "source"
+        },
+        {
+          "type": "BreadcrumbList",
+          "id": "#breadcrumb",
+          "in": "source"
+        }
+      ]
+    },
+    {
+      "name": "Contact Us",
+      "match": "^/contact-us/?$",
+      "nodes": [
+        {
+          "type": "ContactPage",
+          "id": "#webpage",
+          "in": "source"
+        },
+        {
+          "type": "BreadcrumbList",
+          "id": "#breadcrumb",
+          "in": "source"
+        },
+        {
+          "type": "ItemList",
+          "id": "#offices",
+          "in": "source"
+        }
+      ]
+    },
+    {
+      "name": "Book a Demo",
+      "match": "^/book-a-demo/?$",
+      "nodes": [
+        {
+          "type": "ContactPage",
+          "id": "#webpage",
+          "in": "source"
+        },
+        {
+          "type": "BreadcrumbList",
+          "id": "#breadcrumb",
+          "in": "source"
+        }
+      ]
+    },
+    {
+      "name": "Service for individuals page",
+      "match": "^/services-individuals/[^/]+$",
+      "nodes": [
+        {
+          "type": "WebPage",
+          "id": "#webpage",
+          "in": "source"
+        },
+        {
+          "type": "Service",
+          "id": "#service",
+          "in": "source"
+        },
+        {
+          "type": "BreadcrumbList",
+          "id": "#breadcrumb",
+          "in": "source"
+        },
+        {
+          "type": "FAQPage",
+          "id": "#faq",
+          "in": "rendered",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "name": "Immigration use case category",
+      "match": "^/immigration-category/[^/]+$",
+      "nodes": [
+        {
+          "type": "CollectionPage",
+          "id": "#webpage",
+          "in": "source"
+        },
+        {
+          "type": "BreadcrumbList",
+          "id": "#breadcrumb",
+          "in": "source"
+        }
+      ]
+    },
+    {
+      "name": "Immigration use cases hub",
+      "match": "^/immigration/?$",
+      "nodes": [
+        {
+          "type": "CollectionPage",
+          "id": "#webpage",
+          "in": "source"
+        },
+        {
+          "type": "BreadcrumbList",
+          "id": "#breadcrumb",
+          "in": "source"
+        },
+        {
+          "type": "ItemList",
+          "id": "#use-cases",
+          "in": "rendered"
+        }
+      ]
+    },
+    {
+      "name": "Employee relocation paths hub",
+      "match": "^/employee-relocation-paths/?$",
+      "nodes": [
+        {
+          "type": "CollectionPage",
+          "id": "#webpage",
+          "in": "source"
+        },
+        {
+          "type": "BreadcrumbList",
+          "id": "#breadcrumb",
+          "in": "source"
+        },
+        {
+          "type": "ItemList",
+          "id": "#paths-germany",
+          "in": "rendered"
+        }
+      ]
+    },
+    {
+      "name": "Services for individuals hub",
+      "match": "^/services-individuals/?$",
+      "nodes": [
+        {
+          "type": "CollectionPage",
+          "id": "#webpage",
+          "in": "source"
+        },
+        {
+          "type": "BreadcrumbList",
+          "id": "#breadcrumb",
+          "in": "source"
+        },
+        {
+          "type": "ItemList",
+          "id": "#services",
+          "in": "rendered"
+        }
+      ]
+    },
+    {
+      "name": "Reviews",
+      "match": "^/reviews/?$",
+      "nodes": [
+        {
+          "type": "WebPage",
+          "id": "#webpage",
+          "in": "source"
+        },
+        {
+          "type": "BreadcrumbList",
+          "id": "#breadcrumb",
+          "in": "source"
+        }
+      ]
+    },
+    {
+      "name": "Our Team",
+      "match": "^/our-team/?$",
+      "nodes": [
+        {
+          "type": "WebPage",
+          "id": "#webpage",
+          "in": "source"
+        },
+        {
+          "type": "ItemList",
+          "id": "#founding-team",
+          "in": "source"
+        },
+        {
+          "type": "Person",
+          "id": "/authors/karoli-hindriks#main-author",
+          "in": "source"
+        },
+        {
+          "type": "BreadcrumbList",
+          "id": "#breadcrumb",
+          "in": "source"
+        }
+      ]
+    },
+    {
+      "name": "Press",
+      "match": "^/press/?$",
+      "nodes": [
+        {
+          "type": "CollectionPage",
+          "id": "#webpage",
+          "in": "source"
+        },
+        {
+          "type": "BreadcrumbList",
+          "id": "#breadcrumb",
+          "in": "source"
+        },
+        {
+          "type": "ItemList",
+          "id": "#press-mentions",
+          "in": "rendered"
+        }
+      ]
+    },
+    {
+      "name": "Careers",
+      "match": "^/jobs-and-careers/?$",
+      "nodes": [
+        {
+          "type": "WebPage",
+          "id": "#webpage",
+          "in": "source"
+        },
+        {
+          "type": "BreadcrumbList",
+          "id": "#breadcrumb",
+          "in": "source"
+        }
+      ]
+    }
+  ]
+}

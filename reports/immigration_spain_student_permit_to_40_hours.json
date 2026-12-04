@@ -1,0 +1,1064 @@
+{
+  "input": "https://www.jobbatical.com/immigration/spain-student-permit-to-40-hours",
+  "pageUrl": "https://www.jobbatical.com/immigration/spain-student-permit-to-40-hours",
+  "pageType": "Immigration use case",
+  "checkedAt": "2026-12-04T07:43:35.359Z",
+  "httpStatus": 200,
+  "status": "pass",
+  "counts": {
+    "error": 0,
+    "warn": 0,
+    "info": 1
+  },
+  "whoSeesWhat": {
+    "bingAndLlmCrawlers": {
+      "reads": "raw HTML, no JavaScript",
+      "types": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "Person",
+        "WebPage",
+        "WebSite"
+      ],
+      "allTypes": [
+        "Answer",
+        "Article",
+        "BreadcrumbList",
+        "ContactPoint",
+        "Country",
+        "FAQPage",
+        "ImageObject",
+        "ListItem",
+        "Organization",
+        "Person",
+        "Place",
+        "PostalAddress",
+        "Question",
+        "Thing",
+        "WebPage",
+        "WebSite"
+      ],
+      "nodes": [
+        "Organization /#organization",
+        "Person /authors/karoli-hindriks#main-author",
+        "WebSite /#website",
+        "WebPage /immigration/spain-student-permit-to-40-hours#webpage",
+        "Person /authors/amaia-zamora#main-author",
+        "Article /immigration/spain-student-permit-to-40-hours#article",
+        "Person /authors/pili-rodriguez-ruiz#main-author",
+        "BreadcrumbList /immigration/spain-student-permit-to-40-hours#breadcrumb",
+        "FAQPage /immigration/spain-student-permit-to-40-hours#faq"
+      ]
+    },
+    "google": {
+      "reads": "rendered DOM after JavaScript",
+      "types": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "Person",
+        "WebPage",
+        "WebSite"
+      ],
+      "allTypes": [
+        "Answer",
+        "Article",
+        "BreadcrumbList",
+        "ContactPoint",
+        "Country",
+        "FAQPage",
+        "ImageObject",
+        "ListItem",
+        "Organization",
+        "Person",
+        "Place",
+        "PostalAddress",
+        "Question",
+        "Thing",
+        "WebPage",
+        "WebSite"
+      ],
+      "nodes": [
+        "Organization /#organization",
+        "Person /authors/karoli-hindriks#main-author",
+        "WebSite /#website",
+        "FAQPage /immigration/spain-student-permit-to-40-hours#faq",
+        "WebPage /immigration/spain-student-permit-to-40-hours#webpage",
+        "Person /authors/amaia-zamora#main-author",
+        "Article /immigration/spain-student-permit-to-40-hours#article",
+        "Person /authors/pili-rodriguez-ruiz#main-author",
+        "BreadcrumbList /immigration/spain-student-permit-to-40-hours#breadcrumb"
+      ]
+    },
+    "richResultsTest": {
+      "reads": "rendered DOM, reports Google rich result features only",
+      "features": [
+        {
+          "feature": "Article",
+          "count": 1,
+          "ids": [
+            "https://www.jobbatical.com/immigration/spain-student-permit-to-40-hours#article"
+          ]
+        },
+        {
+          "feature": "Breadcrumbs",
+          "count": 1,
+          "ids": [
+            "https://www.jobbatical.com/immigration/spain-student-permit-to-40-hours#breadcrumb"
+          ]
+        },
+        {
+          "feature": "FAQ",
+          "count": 1,
+          "ids": [
+            "https://www.jobbatical.com/immigration/spain-student-permit-to-40-hours#faq"
+          ],
+          "note": "Validated, but Google shows FAQ results only for well-known government and health sites"
+        },
+        {
+          "feature": "Organization",
+          "count": 1,
+          "ids": [
+            "https://www.jobbatical.com/#organization"
+          ]
+        }
+      ],
+      "notShown": [
+        "Person",
+        "WebPage",
+        "WebSite"
+      ],
+      "notes": []
+    },
+    "schemaOrgValidator": {
+      "reads": "every item and type, no rich result rules",
+      "items": 9
+    }
+  },
+  "expected": [
+    {
+      "type": "Organization",
+      "id": "https://www.jobbatical.com/#organization",
+      "need": "source",
+      "optional": false,
+      "inSource": true,
+      "inRendered": true,
+      "status": "ok"
+    },
+    {
+      "type": "WebSite",
+      "id": "https://www.jobbatical.com/#website",
+      "need": "source",
+      "optional": false,
+      "inSource": true,
+      "inRendered": true,
+      "status": "ok"
+    },
+    {
+      "type": "WebPage",
+      "id": "https://www.jobbatical.com/immigration/spain-student-permit-to-40-hours#webpage",
+      "need": "source",
+      "optional": false,
+      "inSource": true,
+      "inRendered": true,
+      "status": "ok"
+    },
+    {
+      "type": "Article",
+      "id": "https://www.jobbatical.com/immigration/spain-student-permit-to-40-hours#article",
+      "need": "source",
+      "optional": false,
+      "inSource": true,
+      "inRendered": true,
+      "status": "ok"
+    },
+    {
+      "type": "BreadcrumbList",
+      "id": "https://www.jobbatical.com/immigration/spain-student-permit-to-40-hours#breadcrumb",
+      "need": "source",
+      "optional": false,
+      "inSource": true,
+      "inRendered": true,
+      "status": "ok"
+    },
+    {
+      "type": "FAQPage",
+      "id": "https://www.jobbatical.com/immigration/spain-student-permit-to-40-hours#faq",
+      "need": "source",
+      "optional": true,
+      "inSource": true,
+      "inRendered": true,
+      "status": "ok"
+    }
+  ],
+  "issues": [
+    {
+      "level": "info",
+      "code": "shadow-template",
+      "message": "1 block(s) sit inside <template shadowrootmode> (code component output). Google and validator.schema.org read them; confirm Bing in Webmaster Tools URL Inspection",
+      "node": null
+    }
+  ],
+  "nodes": [
+    {
+      "id": "https://www.jobbatical.com/#organization",
+      "types": [
+        "Organization"
+      ],
+      "inSource": true,
+      "inRendered": true,
+      "addedBy": "server",
+      "blocks": [
+        "0:head"
+      ],
+      "summary": {
+        "name": "Jobbatical",
+        "url": "https://www.jobbatical.com/",
+        "areaServed": [
+          "Australia",
+          "Austria",
+          "Belgium",
+          "Brazil",
+          "Bulgaria",
+          "Canada",
+          "Croatia",
+          "Czech Republic",
+          "Denmark",
+          "Egypt",
+          "Estonia",
+          "Finland",
+          "France",
+          "Germany",
+          "Greece",
+          "Hungary",
+          "India",
+          "Indonesia",
+          "Ireland",
+          "Israel",
+          "Italy",
+          "Japan",
+          "Latvia",
+          "Lithuania",
+          "Luxembourg",
+          "Malta",
+          "Mexico",
+          "Netherlands",
+          "New Zealand",
+          "Norway",
+          "Philippines",
+          "Poland",
+          "Portugal",
+          "Romania",
+          "Saudi Arabia",
+          "Singapore",
+          "Slovenia",
+          "South Africa",
+          "Spain",
+          "Sweden",
+          "Switzerland",
+          "Turkey",
+          "United Arab Emirates",
+          "United Kingdom",
+          "United States of America"
+        ]
+      },
+      "props": {
+        "name": "Jobbatical",
+        "legalName": "Jobbatical OÜ",
+        "url": "https://www.jobbatical.com/",
+        "logo": "https://cdn.prod.website-files.com/63d7d217c3ede67b816b3fd7/63d7d217c3ede640556b4035_Logo.svg",
+        "description": "Jobbatical is an expert visa and immigration services provider for businesses worldwide. Make global mobility simpler, reduce manual work, and ensure relocation compliance with customized support. Headquartered in Tallinn, Estonia.",
+        "foundingDate": "2014",
+        "founder": {
+          "@type": "Person",
+          "@id": "https://www.jobbatical.com/authors/karoli-hindriks#main-author",
+          "name": "Karoli Hindriks",
+          "url": "https://www.jobbatical.com/authors/karoli-hindriks",
+          "sameAs": [
+            "https://en.wikipedia.org/wiki/Karoli_Hindriks",
+            "https://www.linkedin.com/in/karolihindriks"
+          ]
+        },
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "contactType": "customer support",
+            "email": "info@jobbatical.com",
+            "availableLanguage": [
+              "en",
+              "et",
+              "de",
+              "fr",
+              "es",
+              "nl"
+            ]
+          }
+        ],
+        "sameAs": [
+          "https://www.facebook.com/jobbatical",
+          "https://x.com/jobbatical",
+          "https://www.linkedin.com/company/jobbatical/",
+          "https://www.youtube.com/channel/UCqNFC5fUvKrEiWwRZJ_td0Q",
+          "https://www.crunchbase.com/organization/jobbatical",
+          "https://www.trustpilot.com/review/jobbatical.com",
+          "https://www.g2.com/sellers/jobbatical",
+          "https://www.google.com/maps?cid=6013512515529688609"
+        ],
+        "address": [
+          {
+            "@type": "PostalAddress",
+            "streetAddress": "Narva str. 7B",
+            "addressLocality": "Tallinn",
+            "postalCode": "10117",
+            "addressCountry": "EE"
+          },
+          {
+            "@type": "PostalAddress",
+            "streetAddress": "Carrer de Muntaner, 239",
+            "addressLocality": "Barcelona",
+            "postalCode": "08021",
+            "addressCountry": "ES"
+          },
+          {
+            "@type": "PostalAddress",
+            "streetAddress": "65 London Wall",
+            "addressLocality": "London",
+            "postalCode": "EC2M 5TU",
+            "addressCountry": "GB"
+          },
+          {
+            "@type": "PostalAddress",
+            "streetAddress": "Rokin 92 5th floor Register 29",
+            "addressLocality": "Amsterdam",
+            "postalCode": "1012KZ",
+            "addressCountry": "NL"
+          },
+          {
+            "@type": "PostalAddress",
+            "streetAddress": "Karlsplatz 3",
+            "addressLocality": "München",
+            "postalCode": "80335",
+            "addressCountry": "DE"
+          }
+        ],
+        "areaServed": [
+          {
+            "@type": "Country",
+            "name": "Australia",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/australia"
+          },
+          {
+            "@type": "Country",
+            "name": "Austria",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/austria"
+          },
+          {
+            "@type": "Country",
+            "name": "Belgium",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/belgium"
+          },
+          {
+            "@type": "Country",
+            "name": "Brazil",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/brazil"
+          },
+          {
+            "@type": "Country",
+            "name": "Bulgaria",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/bulgaria"
+          },
+          {
+            "@type": "Country",
+            "name": "Canada",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/canada"
+          },
+          {
+            "@type": "Country",
+            "name": "Croatia",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/croatia"
+          },
+          {
+            "@type": "Country",
+            "name": "Czech Republic",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/czech-republic"
+          },
+          {
+            "@type": "Country",
+            "name": "Denmark",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/denmark"
+          },
+          {
+            "@type": "Country",
+            "name": "Egypt",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/egypt"
+          },
+          {
+            "@type": "Country",
+            "name": "Estonia",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/estonia"
+          },
+          {
+            "@type": "Country",
+            "name": "Finland",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/finland"
+          },
+          {
+            "@type": "Country",
+            "name": "France",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/france"
+          },
+          {
+            "@type": "Country",
+            "name": "Germany",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/germany"
+          },
+          {
+            "@type": "Country",
+            "name": "Greece",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/greece"
+          },
+          {
+            "@type": "Country",
+            "name": "Hungary",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/hungary"
+          },
+          {
+            "@type": "Country",
+            "name": "India",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/india"
+          },
+          {
+            "@type": "Country",
+            "name": "Indonesia",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/indonesia"
+          },
+          {
+            "@type": "Country",
+            "name": "Ireland",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/ireland"
+          },
+          {
+            "@type": "Country",
+            "name": "Israel",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/israel"
+          },
+          {
+            "@type": "Country",
+            "name": "Italy",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/italy"
+          },
+          {
+            "@type": "Country",
+            "name": "Japan",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/japan"
+          },
+          {
+            "@type": "Country",
+            "name": "Latvia",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/latvia"
+          },
+          {
+            "@type": "Country",
+            "name": "Lithuania",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/lithuania"
+          },
+          {
+            "@type": "Country",
+            "name": "Luxembourg",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/luxembourg"
+          },
+          {
+            "@type": "Country",
+            "name": "Malta",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/malta"
+          },
+          {
+            "@type": "Country",
+            "name": "Mexico",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/mexico"
+          },
+          {
+            "@type": "Country",
+            "name": "Netherlands",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/netherlands"
+          },
+          {
+            "@type": "Country",
+            "name": "New Zealand",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/new-zealand"
+          },
+          {
+            "@type": "Country",
+            "name": "Norway",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/norway"
+          },
+          {
+            "@type": "Country",
+            "name": "Philippines",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/philippines"
+          },
+          {
+            "@type": "Country",
+            "name": "Poland",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/poland"
+          },
+          {
+            "@type": "Country",
+            "name": "Portugal",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/portugal"
+          },
+          {
+            "@type": "Country",
+            "name": "Romania",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/romania"
+          },
+          {
+            "@type": "Country",
+            "name": "Saudi Arabia",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/saudi-arabia"
+          },
+          {
+            "@type": "Country",
+            "name": "Singapore",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/singapore"
+          },
+          {
+            "@type": "Country",
+            "name": "Slovenia",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/slovenia"
+          },
+          {
+            "@type": "Country",
+            "name": "South Africa",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/south-africa"
+          },
+          {
+            "@type": "Country",
+            "name": "Spain",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/spain"
+          },
+          {
+            "@type": "Country",
+            "name": "Sweden",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/sweden"
+          },
+          {
+            "@type": "Country",
+            "name": "Switzerland",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/switzerland"
+          },
+          {
+            "@type": "Country",
+            "name": "Turkey",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/turkey"
+          },
+          {
+            "@type": "Country",
+            "name": "United Arab Emirates",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/united-arab-emirates"
+          },
+          {
+            "@type": "Country",
+            "name": "United Kingdom",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/united-kingdom"
+          },
+          {
+            "@type": "Country",
+            "name": "United States of America",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/united-states-of-america"
+          }
+        ],
+        "knowsAbout": [
+          {
+            "@type": "Thing",
+            "name": "Immigration law",
+            "sameAs": "https://en.wikipedia.org/wiki/Immigration_law"
+          },
+          {
+            "@type": "Thing",
+            "name": "Travel visa",
+            "sameAs": "https://en.wikipedia.org/wiki/Travel_visa"
+          },
+          {
+            "@type": "Thing",
+            "name": "Work permit",
+            "sameAs": "https://en.wikipedia.org/wiki/Work_permit"
+          },
+          {
+            "@type": "Thing",
+            "name": "EU Blue Card",
+            "sameAs": "https://en.wikipedia.org/wiki/Blue_Card_(European_Union)"
+          },
+          {
+            "@type": "Thing",
+            "name": "Relocation service",
+            "sameAs": "https://en.wikipedia.org/wiki/Relocation_service"
+          },
+          {
+            "@type": "Thing",
+            "name": "Expatriate",
+            "sameAs": "https://en.wikipedia.org/wiki/Expatriate"
+          },
+          "Visa and Immigration Support",
+          "immigration consultants",
+          "immigration consultancy",
+          "global mobility immigration",
+          "relocation services",
+          "immigration advisory service",
+          "immigration consulting firm",
+          "experts immigration consultancy",
+          "Apoyo para visas e inmigración",
+          "Consultores de inmigración",
+          "Consultoría de inmigración",
+          "Movilidad internacional en inmigración",
+          "Servicios de reubicación",
+          "Asesoría en inmigración",
+          "Consultoría especializada en inmigración",
+          "Assistance visa et immigration",
+          "Consultants en immigration",
+          "Cabinet de conseil en immigration",
+          "Immigration et mobilité internationale",
+          "Services de relocalisation",
+          "Service de conseil en immigration",
+          "Experts en conseil en immigration",
+          "Visa- und Einwanderungsunterstützung",
+          "Einwanderungsberater",
+          "Einwanderungsberatung",
+          "Globale Mobilitätseinwanderung",
+          "Umzugsdienste",
+          "Einwanderungsberatungsfirma",
+          "Experten für Einwanderungsberatung",
+          "Apoio para Vistos e Imigração",
+          "consultores de imigração",
+          "consultoria em imigração",
+          "imigração de mobilidade global",
+          "serviços de recolocação",
+          "serviço de consultoria em matéria de imigração",
+          "empresa de consultoria em imigração",
+          "consultoria especializada em imigração"
+        ],
+        "award": [
+          "EY Estonia Entrepreneur of the Year 2024, finalist",
+          "Europe's 10 Most Exciting Technology SMEs, 2018",
+          "Relocate Awards 2018, finalist, Best Technological Innovation - Corporate Support"
+        ],
+        "memberOf": {
+          "@type": "Organization",
+          "name": "EURA (European Relocation Association)",
+          "url": "https://www.eura-relocation.com/"
+        }
+      }
+    },
+    {
+      "id": "https://www.jobbatical.com/authors/karoli-hindriks#main-author",
+      "types": [
+        "Person"
+      ],
+      "inSource": true,
+      "inRendered": true,
+      "addedBy": "server",
+      "blocks": [
+        "0:head (nested)"
+      ],
+      "summary": {
+        "name": "Karoli Hindriks",
+        "url": "https://www.jobbatical.com/authors/karoli-hindriks"
+      },
+      "props": {
+        "name": "Karoli Hindriks",
+        "url": "https://www.jobbatical.com/authors/karoli-hindriks",
+        "sameAs": [
+          "https://en.wikipedia.org/wiki/Karoli_Hindriks",
+          "https://www.linkedin.com/in/karolihindriks"
+        ]
+      }
+    },
+    {
+      "id": "https://www.jobbatical.com/#website",
+      "types": [
+        "WebSite"
+      ],
+      "inSource": true,
+      "inRendered": true,
+      "addedBy": "server",
+      "blocks": [
+        "0:head",
+        "2:shadow-root (nested)"
+      ],
+      "summary": {
+        "name": "Jobbatical",
+        "url": "https://www.jobbatical.com/",
+        "publisher": "https://www.jobbatical.com/#organization"
+      },
+      "props": {
+        "url": "https://www.jobbatical.com/",
+        "name": "Jobbatical",
+        "alternateName": "Jobbatical OÜ",
+        "inLanguage": [
+          "en",
+          "es",
+          "de",
+          "fr"
+        ],
+        "publisher": {
+          "@id": "https://www.jobbatical.com/#organization"
+        }
+      }
+    },
+    {
+      "id": "https://www.jobbatical.com/immigration/spain-student-permit-to-40-hours#faq",
+      "types": [
+        "FAQPage"
+      ],
+      "inSource": true,
+      "inRendered": true,
+      "addedBy": "server",
+      "blocks": [
+        "1:body"
+      ],
+      "summary": {
+        "url": "https://www.jobbatical.com/immigration/spain-student-permit-to-40-hours",
+        "isPartOf": "https://www.jobbatical.com/immigration/spain-student-permit-to-40-hours#webpage",
+        "mainEntity": [
+          "What proof does payroll need before switching the employee to 40 hours?",
+          "Does a Moroccan employee need a criminal record certificate from Morocco?",
+          "What if the employee studied in Spain on a government scholarship?",
+          "The business needs full-time hours now but the employee graduates in a few months. What are our options?",
+          "The employee already worked several 40-hour weeks before anyone checked. What should we do?",
+          "Does it matter which province we file the modification in?",
+          "Once the permit is granted, can we move the employee to another office or change their role?"
+        ],
+        "questions": 7
+      },
+      "props": {
+        "url": "https://www.jobbatical.com/immigration/spain-student-permit-to-40-hours",
+        "isPartOf": {
+          "@id": "https://www.jobbatical.com/immigration/spain-student-permit-to-40-hours#webpage"
+        },
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What proof does payroll need before switching the employee to 40 hours?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The admission-to-processing notification from Extranjería, which should state the provisional residence and work authorisation for full-time employment and reference the employee's NIE. Keep it alongside the contract novation and the Social Security filing. A bare submission or fee receipt without that wording does not evidence the right to work full time."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does a Moroccan employee need a criminal record certificate from Morocco?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Usually yes, apostilled and translated by a sworn translator, covering countries of residence over the previous five years. Practice varies: some offices accept the Spanish certificate alone where the employee has been resident throughout their studies. Order the Moroccan document early, since issuance and legalisation rarely move quickly."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What if the employee studied in Spain on a government scholarship?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Article 190 excludes anyone funded by a Spanish or home-country scholarship under development cooperation or humanitarian aid programmes. The point is evidenced by a certificate from the origin-country authority or, where that cannot be obtained, a responsible declaration. An inaccurate or incomplete declaration is grounds for refusal."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "The business needs full-time hours now but the employee graduates in a few months. What are our options?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nothing can be filed under Article 190 until the qualification or certificate actually exists. The realistic choices are to wait, or to file a Law 14/2013 permit at UGE-CE where the employee already holds an earlier degree or comparable experience. Plan the commitment around the certificate issue date, not the graduation ceremony."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "The employee already worked several 40-hour weeks before anyone checked. What should we do?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Return them to 30 hours immediately, correct the Social Security record from that date forward rather than backdating anything, and document internally when the error was found and fixed. A corrected and documented record is treated very differently at renewal or on inspection than one that looks concealed."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does it matter which province we file the modification in?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. The file goes to the Extranjería office of the province where the work is performed, and offices differ in how quickly they issue the admission document that unlocks full-time work. Where an employee could credibly be based in more than one province, that choice moves the start date. Confirm local practice first."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Once the permit is granted, can we move the employee to another office or change their role?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Generally yes. Because this route does not pass through the national employment situation test, the authorisation issued is not tied to one occupation or region, unlike permits granted after a labour market test. Internal transfers and role changes are therefore simpler, though a change of employer remains a separate filing."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "https://www.jobbatical.com/immigration/spain-student-permit-to-40-hours#webpage",
+      "types": [
+        "WebPage"
+      ],
+      "inSource": true,
+      "inRendered": true,
+      "addedBy": "server",
+      "blocks": [
+        "2:shadow-root"
+      ],
+      "summary": {
+        "name": "Spain: 30 to 40 Hours Full-Time Permit | Jobbatical",
+        "url": "https://www.jobbatical.com/immigration/spain-student-permit-to-40-hours",
+        "datePublished": "2026-09-01T00:00:00Z",
+        "dateModified": "2026-09-01T00:00:00Z",
+        "reviewedBy": "https://www.jobbatical.com/authors/amaia-zamora#main-author",
+        "publisher": "https://www.jobbatical.com/#organization",
+        "isPartOf": "https://www.jobbatical.com/#website",
+        "mainEntity": "https://www.jobbatical.com/immigration/spain-student-permit-to-40-hours#article",
+        "breadcrumb": "https://www.jobbatical.com/immigration/spain-student-permit-to-40-hours#breadcrumb"
+      },
+      "props": {
+        "url": "https://www.jobbatical.com/immigration/spain-student-permit-to-40-hours",
+        "name": "Spain: 30 to 40 Hours Full-Time Permit | Jobbatical",
+        "description": "Spain caps student permit work at 30 hours. See how employers move an employee to 40 hours, when payroll can switch, and the timing risks HR must plan for.",
+        "inLanguage": "en",
+        "isPartOf": {
+          "@type": "WebSite",
+          "@id": "https://www.jobbatical.com/#website",
+          "url": "https://www.jobbatical.com/",
+          "name": "Jobbatical",
+          "publisher": {
+            "@id": "https://www.jobbatical.com/#organization"
+          }
+        },
+        "publisher": {
+          "@id": "https://www.jobbatical.com/#organization"
+        },
+        "reviewedBy": {
+          "@type": "Person",
+          "@id": "https://www.jobbatical.com/authors/amaia-zamora#main-author",
+          "name": "Amaia Zamora",
+          "url": "https://www.jobbatical.com/authors/amaia-zamora",
+          "image": "https://cdn.prod.website-files.com/63d7d217c3ede6e7696b3fc1/69e90b3a017a0d106177b295_amaia.avif"
+        },
+        "breadcrumb": {
+          "@id": "https://www.jobbatical.com/immigration/spain-student-permit-to-40-hours#breadcrumb"
+        },
+        "mainEntity": {
+          "@id": "https://www.jobbatical.com/immigration/spain-student-permit-to-40-hours#article"
+        },
+        "primaryImageOfPage": {
+          "@type": "ImageObject",
+          "url": "https://cdn.prod.website-files.com/63d7d217c3ede6e7696b3fc1/6a9b9418c9dc49942b8afc54_Moving%20a%2030-Hour%20Employee%20in%20Spain%20to%20a%20Full-Time%20Work%20Permit.avif"
+        },
+        "datePublished": "2026-09-01T00:00:00Z",
+        "dateModified": "2026-09-01T00:00:00Z"
+      }
+    },
+    {
+      "id": "https://www.jobbatical.com/authors/amaia-zamora#main-author",
+      "types": [
+        "Person"
+      ],
+      "inSource": true,
+      "inRendered": true,
+      "addedBy": "server",
+      "blocks": [
+        "2:shadow-root (nested)"
+      ],
+      "summary": {
+        "name": "Amaia Zamora",
+        "url": "https://www.jobbatical.com/authors/amaia-zamora"
+      },
+      "props": {
+        "name": "Amaia Zamora",
+        "url": "https://www.jobbatical.com/authors/amaia-zamora",
+        "image": "https://cdn.prod.website-files.com/63d7d217c3ede6e7696b3fc1/69e90b3a017a0d106177b295_amaia.avif"
+      }
+    },
+    {
+      "id": "https://www.jobbatical.com/immigration/spain-student-permit-to-40-hours#article",
+      "types": [
+        "Article"
+      ],
+      "inSource": true,
+      "inRendered": true,
+      "addedBy": "server",
+      "blocks": [
+        "2:shadow-root"
+      ],
+      "summary": {
+        "headline": "Moving a 30-Hour Employee in Spain to a Full-Time Work Permit",
+        "url": "https://www.jobbatical.com/immigration/spain-student-permit-to-40-hours",
+        "datePublished": "2026-09-01T00:00:00Z",
+        "dateModified": "2026-09-01T00:00:00Z",
+        "author": "https://www.jobbatical.com/authors/pili-rodriguez-ruiz#main-author",
+        "publisher": "https://www.jobbatical.com/#organization",
+        "isPartOf": "https://www.jobbatical.com/immigration/spain-student-permit-to-40-hours#webpage",
+        "about": "Spain"
+      },
+      "props": {
+        "headline": "Moving a 30-Hour Employee in Spain to a Full-Time Work Permit",
+        "alternativeHeadline": "Our employee in Spain is limited to 30 hours a week. Can we extend their work permit to 40 hours?",
+        "url": "https://www.jobbatical.com/immigration/spain-student-permit-to-40-hours",
+        "mainEntityOfPage": {
+          "@id": "https://www.jobbatical.com/immigration/spain-student-permit-to-40-hours#webpage"
+        },
+        "isPartOf": {
+          "@id": "https://www.jobbatical.com/immigration/spain-student-permit-to-40-hours#webpage"
+        },
+        "inLanguage": "en",
+        "author": {
+          "@type": "Person",
+          "@id": "https://www.jobbatical.com/authors/pili-rodriguez-ruiz#main-author",
+          "name": "Pili Rodríguez Ruiz",
+          "url": "https://www.jobbatical.com/authors/pili-rodriguez-ruiz",
+          "image": "https://cdn.prod.website-files.com/63d7d217c3ede6e7696b3fc1/69d350f21b90e62c61640f9a_pili-authors.avif"
+        },
+        "publisher": {
+          "@id": "https://www.jobbatical.com/#organization"
+        },
+        "description": "Explains how employers convert an employee capped at 30 hours a week in Spain to full-time work authorisation, and exactly when the 40-hour contract and payroll change can take effect without creating a compliance record.",
+        "image": "https://cdn.prod.website-files.com/63d7d217c3ede6e7696b3fc1/6a9b9418c9dc49942b8afc54_Moving%20a%2030-Hour%20Employee%20in%20Spain%20to%20a%20Full-Time%20Work%20Permit.avif",
+        "datePublished": "2026-09-01T00:00:00Z",
+        "dateModified": "2026-09-01T00:00:00Z",
+        "keywords": "Spain student permit 30 to 40 hours; increase work permit hours Spain; Spain student to work permit modification; modificacion estancia por estudios residencia y trabajo; Article 190 RD 1155/2024; Spain full-time work authorisation student; Spain 30 hour work limit employer; provisional work authorisation Spain admission to processing; Spain Highly Qualified Professional permit UGE-CE; Moroccan employee work permit Spain; Spain student permit payroll timing; Spain permit modification timeline 2026; Extranjería modification processing time; student permit vs HQP Spain; Spain work permit compliance risk hours; modificación de estancia por estudios a cuenta ajena; modificación estancia por estudios a cuenta ajena; convert student permit to work permit Spain; Spain student visa to work permit",
+        "about": {
+          "@type": "Place",
+          "name": "Spain"
+        }
+      }
+    },
+    {
+      "id": "https://www.jobbatical.com/authors/pili-rodriguez-ruiz#main-author",
+      "types": [
+        "Person"
+      ],
+      "inSource": true,
+      "inRendered": true,
+      "addedBy": "server",
+      "blocks": [
+        "2:shadow-root (nested)"
+      ],
+      "summary": {
+        "name": "Pili Rodríguez Ruiz",
+        "url": "https://www.jobbatical.com/authors/pili-rodriguez-ruiz"
+      },
+      "props": {
+        "name": "Pili Rodríguez Ruiz",
+        "url": "https://www.jobbatical.com/authors/pili-rodriguez-ruiz",
+        "image": "https://cdn.prod.website-files.com/63d7d217c3ede6e7696b3fc1/69d350f21b90e62c61640f9a_pili-authors.avif"
+      }
+    },
+    {
+      "id": "https://www.jobbatical.com/immigration/spain-student-permit-to-40-hours#breadcrumb",
+      "types": [
+        "BreadcrumbList"
+      ],
+      "inSource": true,
+      "inRendered": true,
+      "addedBy": "server",
+      "blocks": [
+        "2:shadow-root"
+      ],
+      "summary": {
+        "items": 4
+      },
+      "props": {
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://www.jobbatical.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Immigration Use Cases",
+            "item": "https://www.jobbatical.com/immigration"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Spain Work Visas",
+            "item": "https://www.jobbatical.com/immigration-category/spain-work-visas"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Moving a 30-Hour Employee in Spain to a Full-Time Work Permit",
+            "item": "https://www.jobbatical.com/immigration/spain-student-permit-to-40-hours"
+          }
+        ]
+      }
+    }
+  ],
+  "anonymousNodes": [],
+  "blocks": {
+    "source": [
+      {
+        "index": 0,
+        "location": "head",
+        "parseError": null,
+        "types": [
+          "Organization",
+          "WebSite"
+        ]
+      },
+      {
+        "index": 1,
+        "location": "shadow-template",
+        "parseError": null,
+        "types": [
+          "WebPage",
+          "Article",
+          "BreadcrumbList"
+        ]
+      },
+      {
+        "index": 2,
+        "location": "body",
+        "parseError": null,
+        "types": [
+          "FAQPage"
+        ]
+      }
+    ],
+    "rendered": [
+      {
+        "index": 0,
+        "location": "head",
+        "addedBy": "server",
+        "parseError": null,
+        "types": [
+          "Organization",
+          "WebSite"
+        ]
+      },
+      {
+        "index": 1,
+        "location": "body",
+        "addedBy": "server",
+        "parseError": null,
+        "types": [
+          "FAQPage"
+        ]
+      },
+      {
+        "index": 2,
+        "location": "shadow-root",
+        "addedBy": "server",
+        "parseError": null,
+        "types": [
+          "WebPage",
+          "Article",
+          "BreadcrumbList"
+        ]
+      }
+    ]
+  }
+}

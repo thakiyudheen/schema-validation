@@ -1,0 +1,189 @@
+[
+  {
+    "input": "https://www.jobbatical.com/blog/estonia-skilled-foreign-professionals-exemption",
+    "pageUrl": "https://www.jobbatical.com/blog/estonia-skilled-foreign-professionals-exemption",
+    "pageType": "Blog post",
+    "status": "pass",
+    "counts": {
+      "error": 0,
+      "warn": 0,
+      "info": 1
+    }
+  },
+  {
+    "input": "https://www.jobbatical.com/cities/madrid-spain",
+    "pageUrl": "https://www.jobbatical.com/cities/madrid-spain",
+    "pageType": "City page",
+    "status": "pass",
+    "counts": {
+      "error": 0,
+      "warn": 0,
+      "info": 3
+    }
+  },
+  {
+    "input": "https://www.jobbatical.com/immigration/germany-chancenkarte-conversion-eu-blue-card",
+    "pageUrl": "https://www.jobbatical.com/immigration/germany-chancenkarte-conversion-eu-blue-card",
+    "pageType": "Immigration use case",
+    "status": "pass",
+    "counts": {
+      "error": 0,
+      "warn": 0,
+      "info": 1
+    }
+  },
+  {
+    "input": "https://www.jobbatical.com/immigration/spain-student-permit-to-40-hours",
+    "pageUrl": "https://www.jobbatical.com/immigration/spain-student-permit-to-40-hours",
+    "pageType": "Immigration use case",
+    "status": "pass",
+    "counts": {
+      "error": 0,
+      "warn": 0,
+      "info": 1
+    }
+  },
+  {
+    "input": "https://www.jobbatical.com/countries-we-relocate-to/spain",
+    "pageUrl": "https://www.jobbatical.com/countries-we-relocate-to/spain",
+    "pageType": "Country page",
+    "status": "pass",
+    "counts": {
+      "error": 0,
+      "warn": 0,
+      "info": 2
+    }
+  },
+  {
+    "input": "https://www.jobbatical.com/countries-we-relocate-to/malta",
+    "pageUrl": "https://www.jobbatical.com/countries-we-relocate-to/malta",
+    "pageType": "Country page",
+    "status": "pass",
+    "counts": {
+      "error": 0,
+      "warn": 0,
+      "info": 1
+    }
+  },
+  {
+    "input": "https://www.jobbatical.com/services/germany-eu-blue-card",
+    "pageUrl": "https://www.jobbatical.com/services/germany-eu-blue-card",
+    "pageType": "Service page",
+    "status": "warn",
+    "counts": {
+      "error": 0,
+      "warn": 2,
+      "info": 2
+    }
+  },
+  {
+    "input": "https://www.jobbatical.com/services/estonia-digital-nomad-visa",
+    "pageUrl": "https://www.jobbatical.com/services/estonia-digital-nomad-visa",
+    "pageType": "Service page",
+    "status": "pass",
+    "counts": {
+      "error": 0,
+      "warn": 0,
+      "info": 2
+    }
+  },
+  {
+    "input": "https://www.jobbatical.com/platform/real-time-visa-permit-case-tracking-immigration",
+    "pageUrl": "https://www.jobbatical.com/platform/real-time-visa-permit-case-tracking-immigration",
+    "pageType": "Platform module page",
+    "status": "warn",
+    "counts": {
+      "error": 0,
+      "warn": 1,
+      "info": 3
+    }
+  },
+  {
+    "input": "https://www.jobbatical.com/solutions/visa-and-immigration-solutions-for-compliance-managers",
+    "pageUrl": "https://www.jobbatical.com/solutions/visa-and-immigration-solutions-for-compliance-managers",
+    "pageType": "Solution page",
+    "status": "fail",
+    "counts": {
+      "error": 3,
+      "warn": 0,
+      "info": 0
+    }
+  },
+  {
+    "input": "https://www.jobbatical.com/solutions/immigration-support-talent-acquisition-manager",
+    "pageUrl": "https://www.jobbatical.com/solutions/immigration-support-talent-acquisition-manager",
+    "pageType": "Solution page",
+    "status": "fail",
+    "counts": {
+      "error": 3,
+      "warn": 0,
+      "info": 0
+    }
+  },
+  {
+    "input": "https://www.jobbatical.com/solutions/visa-immigration-global-mobility-managers",
+    "pageUrl": "https://www.jobbatical.com/solutions/visa-immigration-global-mobility-managers",
+    "pageType": "Solution page",
+    "status": "fail",
+    "counts": {
+      "error": 3,
+      "warn": 0,
+      "info": 0
+    }
+  },
+  {
+    "input": "https://www.jobbatical.com/solutions/visa-immigration-hr-teams",
+    "pageUrl": "https://www.jobbatical.com/solutions/visa-immigration-hr-teams",
+    "pageType": "Solution page",
+    "status": "fail",
+    "counts": {
+      "error": 3,
+      "warn": 0,
+      "info": 0
+    }
+  },
+  {
+    "input": "https://www.jobbatical.com/solutions/eor-immigration-partnership",
+    "pageUrl": "https://www.jobbatical.com/solutions/eor-immigration-partnership",
+    "pageType": "Solution page",
+    "status": "fail",
+    "counts": {
+      "error": 3,
+      "warn": 1,
+      "info": 0
+    }
+  },
+  {
+    "input": "https://www.jobbatical.com/solutions/small-businesses-start-ups",
+    "pageUrl": "https://www.jobbatical.com/solutions/small-businesses-start-ups",
+    "pageType": "Solution page",
+    "status": "fail",
+    "counts": {
+      "error": 3,
+      "warn": 0,
+      "info": 0
+    }
+  },
+  {
+    "input": "https://www.jobbatical.com/solutions/mid-size-companies",
+    "pageUrl": "https://www.jobbatical.com/solutions/mid-size-companies",
+    "pageType": "Solution page",
+    "status": "fail",
+    "counts": {
+      "error": 3,
+      "warn": 0,
+      "info": 0
+    }
+  },
+  {
+    "input": "https://www.jobbatical.com/solutions/enterprises",
+    "pageUrl": "https://www.jobbatical.com/solutions/enterprises",
+    "pageType": "Solution page",
+    "status": "fail",
+    "counts": {
+      "error": 3,
+      "warn": 0,
+      "info": 0
+    }
+  }
+]

@@ -1,0 +1,1836 @@
+{
+  "input": "https://www.jobbatical.com/services/germany-eu-blue-card",
+  "pageUrl": "https://www.jobbatical.com/services/germany-eu-blue-card",
+  "pageType": "Service page",
+  "checkedAt": "2026-12-04T07:43:40.749Z",
+  "httpStatus": 200,
+  "status": "warn",
+  "counts": {
+    "error": 0,
+    "warn": 2,
+    "info": 2
+  },
+  "whoSeesWhat": {
+    "bingAndLlmCrawlers": {
+      "reads": "raw HTML, no JavaScript",
+      "types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "Person",
+        "Service",
+        "WebPage",
+        "WebSite"
+      ],
+      "allTypes": [
+        "Answer",
+        "Audience",
+        "BreadcrumbList",
+        "Certification",
+        "CommunicateAction",
+        "ContactPoint",
+        "Country",
+        "DefinedTerm",
+        "EntryPoint",
+        "FAQPage",
+        "ImageObject",
+        "ListItem",
+        "Offer",
+        "OfferCatalog",
+        "Organization",
+        "Person",
+        "PostalAddress",
+        "PriceSpecification",
+        "Question",
+        "Service",
+        "Thing",
+        "WebPage",
+        "WebSite"
+      ],
+      "nodes": [
+        "Organization /#organization",
+        "Person /authors/karoli-hindriks#main-author",
+        "WebSite /#website",
+        "WebPage /services/germany-eu-blue-card#webpage",
+        "Person /authors/carolin-urich#main-author",
+        "Service /services/germany-eu-blue-card#service",
+        "BreadcrumbList /services/germany-eu-blue-card#breadcrumb",
+        "FAQPage /services/germany-eu-blue-card#faq"
+      ]
+    },
+    "google": {
+      "reads": "rendered DOM after JavaScript",
+      "types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "ItemList",
+        "Organization",
+        "Person",
+        "Product",
+        "Review",
+        "Service",
+        "WebPage",
+        "WebSite"
+      ],
+      "allTypes": [
+        "AggregateRating",
+        "Answer",
+        "Audience",
+        "BreadcrumbList",
+        "Certification",
+        "CommunicateAction",
+        "ContactPoint",
+        "Country",
+        "DefinedTerm",
+        "EntryPoint",
+        "FAQPage",
+        "ImageObject",
+        "ItemList",
+        "ListItem",
+        "Offer",
+        "OfferCatalog",
+        "Organization",
+        "Person",
+        "PostalAddress",
+        "PriceSpecification",
+        "Product",
+        "Question",
+        "Rating",
+        "Review",
+        "Service",
+        "Thing",
+        "WebPage",
+        "WebSite"
+      ],
+      "nodes": [
+        "Organization /#organization",
+        "Person /authors/karoli-hindriks#main-author",
+        "WebSite /#website",
+        "FAQPage /services/germany-eu-blue-card#faq",
+        "ItemList /services/germany-eu-blue-card#experts",
+        "Person /authors/georgiy-serdiukov#main-author",
+        "Person /authors/margalida#main-author",
+        "Person /authors/carolin-urich#main-author",
+        "Person /authors/kritika-mirchandani#main-author",
+        "Person /authors/vrinda-sachdev#main-author",
+        "Product /services/germany-eu-blue-card#product",
+        "Review /reviews#review-anas-zeyad",
+        "Review /reviews#review-oleksiy-h",
+        "Review /reviews#review-mahsan-ghasemi",
+        "Review /reviews#review-imported-item-175",
+        "Review /reviews#review-imported-item-141",
+        "Review /reviews#review-imported-item-126",
+        "WebPage /services/germany-eu-blue-card#webpage",
+        "Service /services/germany-eu-blue-card#service",
+        "BreadcrumbList /services/germany-eu-blue-card#breadcrumb"
+      ]
+    },
+    "richResultsTest": {
+      "reads": "rendered DOM, reports Google rich result features only",
+      "features": [
+        {
+          "feature": "Breadcrumbs",
+          "count": 1,
+          "ids": [
+            "https://www.jobbatical.com/services/germany-eu-blue-card#breadcrumb"
+          ]
+        },
+        {
+          "feature": "FAQ",
+          "count": 2,
+          "ids": [
+            "https://www.jobbatical.com/services/germany-eu-blue-card#faq"
+          ],
+          "note": "Validated, but Google shows FAQ results only for well-known government and health sites"
+        },
+        {
+          "feature": "Product snippets / Review snippets",
+          "count": 1,
+          "ids": [
+            "https://www.jobbatical.com/services/germany-eu-blue-card#product"
+          ]
+        },
+        {
+          "feature": "Organization",
+          "count": 1,
+          "ids": [
+            "https://www.jobbatical.com/#organization"
+          ]
+        }
+      ],
+      "notShown": [
+        "ItemList",
+        "Person",
+        "Review",
+        "Service",
+        "WebPage",
+        "WebSite"
+      ],
+      "notes": []
+    },
+    "schemaOrgValidator": {
+      "reads": "every item and type, no rich result rules",
+      "items": 20
+    }
+  },
+  "expected": [
+    {
+      "type": "Organization",
+      "id": "https://www.jobbatical.com/#organization",
+      "need": "source",
+      "optional": false,
+      "inSource": true,
+      "inRendered": true,
+      "status": "ok"
+    },
+    {
+      "type": "WebSite",
+      "id": "https://www.jobbatical.com/#website",
+      "need": "source",
+      "optional": false,
+      "inSource": true,
+      "inRendered": true,
+      "status": "ok"
+    },
+    {
+      "type": "WebPage",
+      "id": "https://www.jobbatical.com/services/germany-eu-blue-card#webpage",
+      "need": "source",
+      "optional": false,
+      "inSource": true,
+      "inRendered": true,
+      "status": "ok"
+    },
+    {
+      "type": "Service",
+      "id": "https://www.jobbatical.com/services/germany-eu-blue-card#service",
+      "need": "source",
+      "optional": false,
+      "inSource": true,
+      "inRendered": true,
+      "status": "ok"
+    },
+    {
+      "type": "BreadcrumbList",
+      "id": "https://www.jobbatical.com/services/germany-eu-blue-card#breadcrumb",
+      "need": "source",
+      "optional": false,
+      "inSource": true,
+      "inRendered": true,
+      "status": "ok"
+    },
+    {
+      "type": "FAQPage",
+      "id": "https://www.jobbatical.com/services/germany-eu-blue-card#faq",
+      "need": "rendered",
+      "optional": true,
+      "inSource": true,
+      "inRendered": true,
+      "status": "ok"
+    },
+    {
+      "type": "Product",
+      "id": "https://www.jobbatical.com/services/germany-eu-blue-card#product",
+      "need": "rendered",
+      "optional": true,
+      "inSource": false,
+      "inRendered": true,
+      "status": "ok"
+    },
+    {
+      "type": "ItemList",
+      "id": "https://www.jobbatical.com/services/germany-eu-blue-card#experts",
+      "need": "rendered",
+      "optional": true,
+      "inSource": false,
+      "inRendered": true,
+      "status": "ok"
+    }
+  ],
+  "issues": [
+    {
+      "level": "warn",
+      "code": "id-conflict",
+      "message": "https://www.jobbatical.com/services/germany-eu-blue-card#faq is defined more than once with different values for: mainEntity",
+      "node": "https://www.jobbatical.com/services/germany-eu-blue-card#faq"
+    },
+    {
+      "level": "warn",
+      "code": "id-conflict",
+      "message": "https://www.jobbatical.com/authors/carolin-urich#main-author is defined more than once with different values for: worksFor",
+      "node": "https://www.jobbatical.com/authors/carolin-urich#main-author"
+    },
+    {
+      "level": "info",
+      "code": "js-only-nodes",
+      "message": "Added by JavaScript (Google only, not Bing/LLMs): ItemList /services/germany-eu-blue-card#experts; Person /authors/georgiy-serdiukov#main-author; Person /authors/margalida#main-author; Person /authors/kritika-mirchandani#main-author; Person /authors/vrinda-sachdev#main-author; Product /services/germany-eu-blue-card#product; Review /reviews#review-anas-zeyad; Review /reviews#review-oleksiy-h; Review /reviews#review-mahsan-ghasemi; Review /reviews#review-imported-item-175; Review /reviews#review-imported-item-141; Review /reviews#review-imported-item-126",
+      "node": null
+    },
+    {
+      "level": "info",
+      "code": "shadow-template",
+      "message": "1 block(s) sit inside <template shadowrootmode> (code component output). Google and validator.schema.org read them; confirm Bing in Webmaster Tools URL Inspection",
+      "node": null
+    }
+  ],
+  "nodes": [
+    {
+      "id": "https://www.jobbatical.com/#organization",
+      "types": [
+        "Organization"
+      ],
+      "inSource": true,
+      "inRendered": true,
+      "addedBy": "server",
+      "blocks": [
+        "0:head"
+      ],
+      "summary": {
+        "name": "Jobbatical",
+        "url": "https://www.jobbatical.com/",
+        "areaServed": [
+          "Australia",
+          "Austria",
+          "Belgium",
+          "Brazil",
+          "Bulgaria",
+          "Canada",
+          "Croatia",
+          "Czech Republic",
+          "Denmark",
+          "Egypt",
+          "Estonia",
+          "Finland",
+          "France",
+          "Germany",
+          "Greece",
+          "Hungary",
+          "India",
+          "Indonesia",
+          "Ireland",
+          "Israel",
+          "Italy",
+          "Japan",
+          "Latvia",
+          "Lithuania",
+          "Luxembourg",
+          "Malta",
+          "Mexico",
+          "Netherlands",
+          "New Zealand",
+          "Norway",
+          "Philippines",
+          "Poland",
+          "Portugal",
+          "Romania",
+          "Saudi Arabia",
+          "Singapore",
+          "Slovenia",
+          "South Africa",
+          "Spain",
+          "Sweden",
+          "Switzerland",
+          "Turkey",
+          "United Arab Emirates",
+          "United Kingdom",
+          "United States of America"
+        ]
+      },
+      "props": {
+        "name": "Jobbatical",
+        "legalName": "Jobbatical OÜ",
+        "url": "https://www.jobbatical.com/",
+        "logo": "https://cdn.prod.website-files.com/63d7d217c3ede67b816b3fd7/63d7d217c3ede640556b4035_Logo.svg",
+        "description": "Jobbatical is an expert visa and immigration services provider for businesses worldwide. Make global mobility simpler, reduce manual work, and ensure relocation compliance with customized support. Headquartered in Tallinn, Estonia.",
+        "foundingDate": "2014",
+        "founder": {
+          "@type": "Person",
+          "@id": "https://www.jobbatical.com/authors/karoli-hindriks#main-author",
+          "name": "Karoli Hindriks",
+          "url": "https://www.jobbatical.com/authors/karoli-hindriks",
+          "sameAs": [
+            "https://en.wikipedia.org/wiki/Karoli_Hindriks",
+            "https://www.linkedin.com/in/karolihindriks"
+          ]
+        },
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "contactType": "customer support",
+            "email": "info@jobbatical.com",
+            "availableLanguage": [
+              "en",
+              "et",
+              "de",
+              "fr",
+              "es",
+              "nl"
+            ]
+          }
+        ],
+        "sameAs": [
+          "https://www.facebook.com/jobbatical",
+          "https://x.com/jobbatical",
+          "https://www.linkedin.com/company/jobbatical/",
+          "https://www.youtube.com/channel/UCqNFC5fUvKrEiWwRZJ_td0Q",
+          "https://www.crunchbase.com/organization/jobbatical",
+          "https://www.trustpilot.com/review/jobbatical.com",
+          "https://www.g2.com/sellers/jobbatical",
+          "https://www.google.com/maps?cid=6013512515529688609"
+        ],
+        "address": [
+          {
+            "@type": "PostalAddress",
+            "streetAddress": "Narva str. 7B",
+            "addressLocality": "Tallinn",
+            "postalCode": "10117",
+            "addressCountry": "EE"
+          },
+          {
+            "@type": "PostalAddress",
+            "streetAddress": "Carrer de Muntaner, 239",
+            "addressLocality": "Barcelona",
+            "postalCode": "08021",
+            "addressCountry": "ES"
+          },
+          {
+            "@type": "PostalAddress",
+            "streetAddress": "65 London Wall",
+            "addressLocality": "London",
+            "postalCode": "EC2M 5TU",
+            "addressCountry": "GB"
+          },
+          {
+            "@type": "PostalAddress",
+            "streetAddress": "Rokin 92 5th floor Register 29",
+            "addressLocality": "Amsterdam",
+            "postalCode": "1012KZ",
+            "addressCountry": "NL"
+          },
+          {
+            "@type": "PostalAddress",
+            "streetAddress": "Karlsplatz 3",
+            "addressLocality": "München",
+            "postalCode": "80335",
+            "addressCountry": "DE"
+          }
+        ],
+        "areaServed": [
+          {
+            "@type": "Country",
+            "name": "Australia",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/australia"
+          },
+          {
+            "@type": "Country",
+            "name": "Austria",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/austria"
+          },
+          {
+            "@type": "Country",
+            "name": "Belgium",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/belgium"
+          },
+          {
+            "@type": "Country",
+            "name": "Brazil",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/brazil"
+          },
+          {
+            "@type": "Country",
+            "name": "Bulgaria",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/bulgaria"
+          },
+          {
+            "@type": "Country",
+            "name": "Canada",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/canada"
+          },
+          {
+            "@type": "Country",
+            "name": "Croatia",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/croatia"
+          },
+          {
+            "@type": "Country",
+            "name": "Czech Republic",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/czech-republic"
+          },
+          {
+            "@type": "Country",
+            "name": "Denmark",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/denmark"
+          },
+          {
+            "@type": "Country",
+            "name": "Egypt",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/egypt"
+          },
+          {
+            "@type": "Country",
+            "name": "Estonia",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/estonia"
+          },
+          {
+            "@type": "Country",
+            "name": "Finland",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/finland"
+          },
+          {
+            "@type": "Country",
+            "name": "France",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/france"
+          },
+          {
+            "@type": "Country",
+            "name": "Germany",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/germany"
+          },
+          {
+            "@type": "Country",
+            "name": "Greece",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/greece"
+          },
+          {
+            "@type": "Country",
+            "name": "Hungary",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/hungary"
+          },
+          {
+            "@type": "Country",
+            "name": "India",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/india"
+          },
+          {
+            "@type": "Country",
+            "name": "Indonesia",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/indonesia"
+          },
+          {
+            "@type": "Country",
+            "name": "Ireland",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/ireland"
+          },
+          {
+            "@type": "Country",
+            "name": "Israel",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/israel"
+          },
+          {
+            "@type": "Country",
+            "name": "Italy",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/italy"
+          },
+          {
+            "@type": "Country",
+            "name": "Japan",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/japan"
+          },
+          {
+            "@type": "Country",
+            "name": "Latvia",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/latvia"
+          },
+          {
+            "@type": "Country",
+            "name": "Lithuania",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/lithuania"
+          },
+          {
+            "@type": "Country",
+            "name": "Luxembourg",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/luxembourg"
+          },
+          {
+            "@type": "Country",
+            "name": "Malta",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/malta"
+          },
+          {
+            "@type": "Country",
+            "name": "Mexico",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/mexico"
+          },
+          {
+            "@type": "Country",
+            "name": "Netherlands",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/netherlands"
+          },
+          {
+            "@type": "Country",
+            "name": "New Zealand",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/new-zealand"
+          },
+          {
+            "@type": "Country",
+            "name": "Norway",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/norway"
+          },
+          {
+            "@type": "Country",
+            "name": "Philippines",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/philippines"
+          },
+          {
+            "@type": "Country",
+            "name": "Poland",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/poland"
+          },
+          {
+            "@type": "Country",
+            "name": "Portugal",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/portugal"
+          },
+          {
+            "@type": "Country",
+            "name": "Romania",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/romania"
+          },
+          {
+            "@type": "Country",
+            "name": "Saudi Arabia",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/saudi-arabia"
+          },
+          {
+            "@type": "Country",
+            "name": "Singapore",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/singapore"
+          },
+          {
+            "@type": "Country",
+            "name": "Slovenia",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/slovenia"
+          },
+          {
+            "@type": "Country",
+            "name": "South Africa",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/south-africa"
+          },
+          {
+            "@type": "Country",
+            "name": "Spain",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/spain"
+          },
+          {
+            "@type": "Country",
+            "name": "Sweden",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/sweden"
+          },
+          {
+            "@type": "Country",
+            "name": "Switzerland",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/switzerland"
+          },
+          {
+            "@type": "Country",
+            "name": "Turkey",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/turkey"
+          },
+          {
+            "@type": "Country",
+            "name": "United Arab Emirates",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/united-arab-emirates"
+          },
+          {
+            "@type": "Country",
+            "name": "United Kingdom",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/united-kingdom"
+          },
+          {
+            "@type": "Country",
+            "name": "United States of America",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/united-states-of-america"
+          }
+        ],
+        "knowsAbout": [
+          {
+            "@type": "Thing",
+            "name": "Immigration law",
+            "sameAs": "https://en.wikipedia.org/wiki/Immigration_law"
+          },
+          {
+            "@type": "Thing",
+            "name": "Travel visa",
+            "sameAs": "https://en.wikipedia.org/wiki/Travel_visa"
+          },
+          {
+            "@type": "Thing",
+            "name": "Work permit",
+            "sameAs": "https://en.wikipedia.org/wiki/Work_permit"
+          },
+          {
+            "@type": "Thing",
+            "name": "EU Blue Card",
+            "sameAs": "https://en.wikipedia.org/wiki/Blue_Card_(European_Union)"
+          },
+          {
+            "@type": "Thing",
+            "name": "Relocation service",
+            "sameAs": "https://en.wikipedia.org/wiki/Relocation_service"
+          },
+          {
+            "@type": "Thing",
+            "name": "Expatriate",
+            "sameAs": "https://en.wikipedia.org/wiki/Expatriate"
+          },
+          "Visa and Immigration Support",
+          "immigration consultants",
+          "immigration consultancy",
+          "global mobility immigration",
+          "relocation services",
+          "immigration advisory service",
+          "immigration consulting firm",
+          "experts immigration consultancy",
+          "Apoyo para visas e inmigración",
+          "Consultores de inmigración",
+          "Consultoría de inmigración",
+          "Movilidad internacional en inmigración",
+          "Servicios de reubicación",
+          "Asesoría en inmigración",
+          "Consultoría especializada en inmigración",
+          "Assistance visa et immigration",
+          "Consultants en immigration",
+          "Cabinet de conseil en immigration",
+          "Immigration et mobilité internationale",
+          "Services de relocalisation",
+          "Service de conseil en immigration",
+          "Experts en conseil en immigration",
+          "Visa- und Einwanderungsunterstützung",
+          "Einwanderungsberater",
+          "Einwanderungsberatung",
+          "Globale Mobilitätseinwanderung",
+          "Umzugsdienste",
+          "Einwanderungsberatungsfirma",
+          "Experten für Einwanderungsberatung",
+          "Apoio para Vistos e Imigração",
+          "consultores de imigração",
+          "consultoria em imigração",
+          "imigração de mobilidade global",
+          "serviços de recolocação",
+          "serviço de consultoria em matéria de imigração",
+          "empresa de consultoria em imigração",
+          "consultoria especializada em imigração"
+        ],
+        "award": [
+          "EY Estonia Entrepreneur of the Year 2024, finalist",
+          "Europe's 10 Most Exciting Technology SMEs, 2018",
+          "Relocate Awards 2018, finalist, Best Technological Innovation - Corporate Support"
+        ],
+        "memberOf": {
+          "@type": "Organization",
+          "name": "EURA (European Relocation Association)",
+          "url": "https://www.eura-relocation.com/"
+        }
+      }
+    },
+    {
+      "id": "https://www.jobbatical.com/authors/karoli-hindriks#main-author",
+      "types": [
+        "Person"
+      ],
+      "inSource": true,
+      "inRendered": true,
+      "addedBy": "server",
+      "blocks": [
+        "0:head (nested)"
+      ],
+      "summary": {
+        "name": "Karoli Hindriks",
+        "url": "https://www.jobbatical.com/authors/karoli-hindriks"
+      },
+      "props": {
+        "name": "Karoli Hindriks",
+        "url": "https://www.jobbatical.com/authors/karoli-hindriks",
+        "sameAs": [
+          "https://en.wikipedia.org/wiki/Karoli_Hindriks",
+          "https://www.linkedin.com/in/karolihindriks"
+        ]
+      }
+    },
+    {
+      "id": "https://www.jobbatical.com/#website",
+      "types": [
+        "WebSite"
+      ],
+      "inSource": true,
+      "inRendered": true,
+      "addedBy": "server",
+      "blocks": [
+        "0:head",
+        "5:shadow-root (nested)"
+      ],
+      "summary": {
+        "name": "Jobbatical",
+        "url": "https://www.jobbatical.com/",
+        "publisher": "https://www.jobbatical.com/#organization"
+      },
+      "props": {
+        "url": "https://www.jobbatical.com/",
+        "name": "Jobbatical",
+        "alternateName": "Jobbatical OÜ",
+        "inLanguage": [
+          "en",
+          "es",
+          "de",
+          "fr"
+        ],
+        "publisher": {
+          "@id": "https://www.jobbatical.com/#organization"
+        }
+      }
+    },
+    {
+      "id": "https://www.jobbatical.com/services/germany-eu-blue-card#faq",
+      "types": [
+        "FAQPage"
+      ],
+      "inSource": true,
+      "inRendered": true,
+      "addedBy": "server + javascript",
+      "blocks": [
+        "1:head",
+        "4:body"
+      ],
+      "summary": {
+        "name": "FAQ for Germany EU Blue Card: Hire Skilled Professionals",
+        "url": "https://www.jobbatical.com/services/germany-eu-blue-card",
+        "isPartOf": "https://www.jobbatical.com/services/germany-eu-blue-card#webpage",
+        "mainEntity": [
+          "What is the minimum salary for the Germany EU Blue Card (Blaue Karte EU Mindestgehalt) in 2026?",
+          "How long does the Germany EU Blue Card application take and can we use the beschleunigtes Fachkräfteverfahren to speed it up?",
+          "What does my company need to provide to start a Germany EU Blue Card case?",
+          "Can our employee bring their family to Germany on a Blue Card — and do spouses get work rights?",
+          "What happens if our employee wants to change jobs — how does the Blaue Karte EU Arbeitgeberwechsel process work?",
+          "How quickly can our employee apply for permanent residence (Niederlassungserlaubnis) on a Germany EU Blue Card?"
+        ],
+        "questions": 6
+      },
+      "props": {
+        "name": "FAQ for Germany EU Blue Card: Hire Skilled Professionals",
+        "url": "https://www.jobbatical.com/services/germany-eu-blue-card",
+        "inLanguage": "en",
+        "isPartOf": {
+          "@id": "https://www.jobbatical.com/services/germany-eu-blue-card#webpage"
+        },
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is the minimum salary for the Germany EU Blue Card (Blaue Karte EU Mindestgehalt) in 2026?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Blaue Karte EU Mindestgehalt 2026 is €50,700 gross per year for standard occupations, and €45,934.20 gross per year for shortage occupations (Mangelberufe), recent graduates (degree obtained within the last three years), and qualifying IT specialists without a formal degree. Only fixed gross salary counts — bonuses are excluded. Always verify with the relevant Ausländerbehörde before submitting your employee's application. (Source: BAMF / make-it-in-germany.com, effective 1 January 2026.)"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How long does the Germany EU Blue Card application take and can we use the beschleunigtes Fachkräfteverfahren to speed it up?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Standard processing typically takes 6–12 weeks for the entry D-visa (or 3–5 months end-to-end including post-arrival residence permit issuance). For eligible cases, your company can activate the beschleunigtes Fachkräfteverfahren (§81a AufenthG) — the employer-initiated fast-track procedure — for a fee of €411 paid to the Ausländerbehörde. The beschleunigtes Fachkräfteverfahren (§81a AufenthG) compresses pre-approval and D-visa processing to roughly 4–8 weeks by setting legally binding deadlines on each authority (excluding ZAB degree recognition, if needed). Jobbatical initiates and coordinates the beschleunigtes Fachkräfteverfahren on behalf of your company."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What does my company need to provide to start a Germany EU Blue Card case?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "To start a Germany EU Blue Card (Blaue Karte EU Beantragen) case, your company needs to provide a signed employment contract showing the agreed fixed gross salary meets the 2026 Mindestgehalt, an Erklärung zum Beschäftigungsverhältnis (declaration of employment), proof of company registration, and a job description confirming role alignment with the employee's qualifications. Jobbatical reviews all employer documents, guides completion of the Erklärung form, and coordinates Federal Employment Agency (BA) approval where required — for shortage occupations, recent graduates with foreign degrees, and the IT specialist route. For regulated professions (e.g., doctors, nurses), proof of a professional practice licence (Berufsausübungserlaubnis) and German health insurance are also required."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can our employee bring their family to Germany on a Blue Card — and do spouses get work rights?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Familiennachzug (family reunification) is one of the key EU Blue Card Germany benefits. Spouses and minor children of a Germany EU Blue Card holder can join them in Germany through family reunification. Spouses receive immediate and unrestricted work authorisation in Germany without needing to demonstrate German language skills beforehand, a significantly more favourable condition than most standard German work visa family routes. Children can obtain residence permits and live in Germany with the Blue Card holder. Jobbatical supports Familiennachzug applications as part of our end-to-end service."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What happens if our employee wants to change jobs — how does the Blaue Karte EU Arbeitgeberwechsel process work?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Blaue Karte EU Arbeitgeberwechsel (employer change) process depends on how long the employee has held the Blue Card. In the first 12 months, switching to a new employer does not require prior approval, but you must notify the Ausländerbehörde of the change; the authority may suspend the change for up to 30 days to verify that the new role meets the 2026 Mindestgehalt and qualification requirements. After 12 months, you can change employers without notifying the Ausländerbehörde, provided the new role remains a qualifying position. If the employee loses their job, they have a grace period of 3 months (under 2 years' Blue Card holding) or 6 months (2 years or more) to find a new qualifying role. Jobbatical manages employer-change notifications and compliance checks."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How quickly can our employee apply for permanent residence (Niederlassungserlaubnis) on a Germany EU Blue Card?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Germany EU Blue Card offers one of the fastest paths to permanent residence (Niederlassungserlaubnis) in Europe. EU Blue Card holders can apply for a settlement permit after 21 months of employment if they hold German language level B1, or after 27 months with A1. Both routes require continuous qualifying employment and pension contributions. This compares favourably to the standard 5-year route for most other German work permits — making the EU Blue Card Germany one of the most attractive options for employers looking to retain international talent long-term. Jobbatical tracks settlement permit eligibility and alerts your HR team when your employees qualify."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "https://www.jobbatical.com/services/germany-eu-blue-card#experts",
+      "types": [
+        "ItemList"
+      ],
+      "inSource": false,
+      "inRendered": true,
+      "addedBy": "javascript",
+      "blocks": [
+        "2:head"
+      ],
+      "summary": {
+        "name": "Top Experts",
+        "items": 5
+      },
+      "props": {
+        "name": "Top Experts",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+              "@type": "Person",
+              "@id": "https://www.jobbatical.com/authors/georgiy-serdiukov#main-author",
+              "name": "Georgiy Serdiukov",
+              "jobTitle": "Immigration Expert",
+              "worksFor": {
+                "@type": "Organization",
+                "@id": "https://www.jobbatical.com/#organization"
+              },
+              "url": "https://www.jobbatical.com/authors/georgiy-serdiukov",
+              "image": "https://cdn.prod.website-files.com/63d7d217c3ede6e7696b3fc1/67bf0cd9b1f1760bfcf3c94d_profile-georgiy.avif"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+              "@type": "Person",
+              "@id": "https://www.jobbatical.com/authors/margalida#main-author",
+              "name": "Margalida",
+              "jobTitle": "Immigration Expert",
+              "worksFor": {
+                "@type": "Organization",
+                "@id": "https://www.jobbatical.com/#organization"
+              },
+              "url": "https://www.jobbatical.com/authors/margalida",
+              "image": "https://cdn.prod.website-files.com/63d7d217c3ede6e7696b3fc1/69d35143d79a0d15046f3c13_margalida-authors.avif"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "item": {
+              "@type": "Person",
+              "@id": "https://www.jobbatical.com/authors/carolin-urich#main-author",
+              "name": "Carolin Urich",
+              "jobTitle": "Immigration Expert",
+              "worksFor": {
+                "@type": "Organization",
+                "@id": "https://www.jobbatical.com/#organization"
+              },
+              "url": "https://www.jobbatical.com/authors/carolin-urich",
+              "image": "https://cdn.prod.website-files.com/63d7d217c3ede6e7696b3fc1/67bf0f22470a684383a6e442_profile-carolin-urich.avif"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "item": {
+              "@type": "Person",
+              "@id": "https://www.jobbatical.com/authors/kritika-mirchandani#main-author",
+              "name": "Kritika Mirchandani",
+              "jobTitle": "Immigration Expert",
+              "worksFor": {
+                "@type": "Organization",
+                "@id": "https://www.jobbatical.com/#organization"
+              },
+              "url": "https://www.jobbatical.com/authors/kritika-mirchandani",
+              "image": "https://cdn.prod.website-files.com/63d7d217c3ede6e7696b3fc1/6a1962abb13b5bf33b501d4f_Kritika_11zon.avif"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "item": {
+              "@type": "Person",
+              "@id": "https://www.jobbatical.com/authors/vrinda-sachdev#main-author",
+              "name": "Vrinda Sachdev",
+              "jobTitle": "Immigration Expert",
+              "worksFor": {
+                "@type": "Organization",
+                "@id": "https://www.jobbatical.com/#organization"
+              },
+              "url": "https://www.jobbatical.com/authors/vrinda-sachdev",
+              "image": "https://cdn.prod.website-files.com/63d7d217c3ede6e7696b3fc1/6a19610cad98202359fedb04_Vrinda.avif"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "https://www.jobbatical.com/authors/georgiy-serdiukov#main-author",
+      "types": [
+        "Person"
+      ],
+      "inSource": false,
+      "inRendered": true,
+      "addedBy": "javascript",
+      "blocks": [
+        "2:head (nested)"
+      ],
+      "summary": {
+        "name": "Georgiy Serdiukov",
+        "url": "https://www.jobbatical.com/authors/georgiy-serdiukov"
+      },
+      "props": {
+        "name": "Georgiy Serdiukov",
+        "jobTitle": "Immigration Expert",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://www.jobbatical.com/#organization"
+        },
+        "url": "https://www.jobbatical.com/authors/georgiy-serdiukov",
+        "image": "https://cdn.prod.website-files.com/63d7d217c3ede6e7696b3fc1/67bf0cd9b1f1760bfcf3c94d_profile-georgiy.avif"
+      }
+    },
+    {
+      "id": "https://www.jobbatical.com/authors/margalida#main-author",
+      "types": [
+        "Person"
+      ],
+      "inSource": false,
+      "inRendered": true,
+      "addedBy": "javascript",
+      "blocks": [
+        "2:head (nested)"
+      ],
+      "summary": {
+        "name": "Margalida",
+        "url": "https://www.jobbatical.com/authors/margalida"
+      },
+      "props": {
+        "name": "Margalida",
+        "jobTitle": "Immigration Expert",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://www.jobbatical.com/#organization"
+        },
+        "url": "https://www.jobbatical.com/authors/margalida",
+        "image": "https://cdn.prod.website-files.com/63d7d217c3ede6e7696b3fc1/69d35143d79a0d15046f3c13_margalida-authors.avif"
+      }
+    },
+    {
+      "id": "https://www.jobbatical.com/authors/carolin-urich#main-author",
+      "types": [
+        "Person"
+      ],
+      "inSource": true,
+      "inRendered": true,
+      "addedBy": "server + javascript",
+      "blocks": [
+        "2:head (nested)",
+        "5:shadow-root (nested)"
+      ],
+      "summary": {
+        "name": "Carolin Urich",
+        "url": "https://www.jobbatical.com/authors/carolin-urich"
+      },
+      "props": {
+        "name": "Carolin Urich",
+        "jobTitle": "Immigration Expert",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://www.jobbatical.com/#organization"
+        },
+        "url": "https://www.jobbatical.com/authors/carolin-urich",
+        "image": "https://cdn.prod.website-files.com/63d7d217c3ede6e7696b3fc1/67bf0f22470a684383a6e442_profile-carolin-urich.avif"
+      }
+    },
+    {
+      "id": "https://www.jobbatical.com/authors/kritika-mirchandani#main-author",
+      "types": [
+        "Person"
+      ],
+      "inSource": false,
+      "inRendered": true,
+      "addedBy": "javascript",
+      "blocks": [
+        "2:head (nested)"
+      ],
+      "summary": {
+        "name": "Kritika Mirchandani",
+        "url": "https://www.jobbatical.com/authors/kritika-mirchandani"
+      },
+      "props": {
+        "name": "Kritika Mirchandani",
+        "jobTitle": "Immigration Expert",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://www.jobbatical.com/#organization"
+        },
+        "url": "https://www.jobbatical.com/authors/kritika-mirchandani",
+        "image": "https://cdn.prod.website-files.com/63d7d217c3ede6e7696b3fc1/6a1962abb13b5bf33b501d4f_Kritika_11zon.avif"
+      }
+    },
+    {
+      "id": "https://www.jobbatical.com/authors/vrinda-sachdev#main-author",
+      "types": [
+        "Person"
+      ],
+      "inSource": false,
+      "inRendered": true,
+      "addedBy": "javascript",
+      "blocks": [
+        "2:head (nested)"
+      ],
+      "summary": {
+        "name": "Vrinda Sachdev",
+        "url": "https://www.jobbatical.com/authors/vrinda-sachdev"
+      },
+      "props": {
+        "name": "Vrinda Sachdev",
+        "jobTitle": "Immigration Expert",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://www.jobbatical.com/#organization"
+        },
+        "url": "https://www.jobbatical.com/authors/vrinda-sachdev",
+        "image": "https://cdn.prod.website-files.com/63d7d217c3ede6e7696b3fc1/6a19610cad98202359fedb04_Vrinda.avif"
+      }
+    },
+    {
+      "id": "https://www.jobbatical.com/services/germany-eu-blue-card#product",
+      "types": [
+        "Product"
+      ],
+      "inSource": false,
+      "inRendered": true,
+      "addedBy": "javascript",
+      "blocks": [
+        "3:head"
+      ],
+      "summary": {
+        "name": "Germany EU Blue Card: Hire Skilled Professionals",
+        "url": "https://www.jobbatical.com/services/germany-eu-blue-card"
+      },
+      "props": {
+        "name": "Germany EU Blue Card: Hire Skilled Professionals",
+        "description": "Jobbatical provides end-to-end Germany Skilled Worker Visa (Qualified Employment Permit) management for employers, covering eligibility assessment, qualification recognition coordination, Beschleunigtes Fachkräfteverfahren filing, permit application submission, and ongoing compliance tracking under the Fachkräfteeinwanderungsgesetz.",
+        "url": "https://www.jobbatical.com/services/germany-eu-blue-card",
+        "image": "https://cdn.prod.website-files.com/63d7d217c3ede6e7696b3fc1/6a9ac5e4a6116750cad258e1_germany-eu-blue-card.avif",
+        "brand": {
+          "@type": "Organization",
+          "@id": "https://www.jobbatical.com/#organization"
+        },
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "5.0",
+          "ratingCount": 6,
+          "bestRating": "5",
+          "worstRating": "1"
+        },
+        "review": [
+          {
+            "@type": "Review",
+            "@id": "https://www.jobbatical.com/reviews#review-anas-zeyad",
+            "author": {
+              "@type": "Person",
+              "name": "Anas Zeyad"
+            },
+            "reviewBody": "I can only say \"Trust JOBBATICAL.\" They're super professional and know their stuff.",
+            "reviewRating": {
+              "@type": "Rating",
+              "ratingValue": 5,
+              "bestRating": 5,
+              "worstRating": 1
+            },
+            "datePublished": "2026-08-06",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Google"
+            }
+          },
+          {
+            "@type": "Review",
+            "@id": "https://www.jobbatical.com/reviews#review-oleksiy-h",
+            "author": {
+              "@type": "Person",
+              "name": "Oleksiy H"
+            },
+            "reviewBody": "Highly professional team, who helped to obtain work permit. Supported through the process, facilitated everything so my experience in this complex process is very positive.",
+            "reviewRating": {
+              "@type": "Rating",
+              "ratingValue": 5,
+              "bestRating": 5,
+              "worstRating": 1
+            },
+            "datePublished": "2026-05-19",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Google"
+            }
+          },
+          {
+            "@type": "Review",
+            "@id": "https://www.jobbatical.com/reviews#review-mahsan-ghasemi",
+            "author": {
+              "@type": "Person",
+              "name": "Mahsan Ghasemi"
+            },
+            "reviewBody": "They made my immigration process easier than I expected. :)",
+            "reviewRating": {
+              "@type": "Rating",
+              "ratingValue": 5,
+              "bestRating": 5,
+              "worstRating": 1
+            },
+            "datePublished": "2026-05-21",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Google"
+            }
+          },
+          {
+            "@type": "Review",
+            "@id": "https://www.jobbatical.com/reviews#review-imported-item-175",
+            "author": {
+              "@type": "Person",
+              "name": "Case for South Africa national to Germany"
+            },
+            "reviewBody": "Mari-Liis has been excellent; always friendly and helpful.",
+            "reviewRating": {
+              "@type": "Rating",
+              "ratingValue": 5,
+              "bestRating": 5,
+              "worstRating": 1
+            },
+            "datePublished": "2023-10-12"
+          },
+          {
+            "@type": "Review",
+            "@id": "https://www.jobbatical.com/reviews#review-imported-item-141",
+            "author": {
+              "@type": "Person",
+              "name": "Case for Lebanon national to Germany"
+            },
+            "reviewBody": "The service was super smooth and really great! I had assistance that was always fast and detailed, I always had the information needed with the least amount of stress on me. Thank you!",
+            "reviewRating": {
+              "@type": "Rating",
+              "ratingValue": 5,
+              "bestRating": 5,
+              "worstRating": 1
+            },
+            "datePublished": "2024-04-09"
+          },
+          {
+            "@type": "Review",
+            "@id": "https://www.jobbatical.com/reviews#review-imported-item-126",
+            "author": {
+              "@type": "Person",
+              "name": "Immigration case for Morocco national to Germany"
+            },
+            "reviewBody": "Sure, thank you for your interest! In my profile, I've noticed some new improvements in the user interface and browsing experience, along with some additional features added to enhance the overall user experience. Thank you for your hard work in developing the platform!",
+            "reviewRating": {
+              "@type": "Rating",
+              "ratingValue": 5,
+              "bestRating": 5,
+              "worstRating": 1
+            },
+            "datePublished": "2024-05-13"
+          }
+        ]
+      }
+    },
+    {
+      "id": "https://www.jobbatical.com/reviews#review-anas-zeyad",
+      "types": [
+        "Review"
+      ],
+      "inSource": false,
+      "inRendered": true,
+      "addedBy": "javascript",
+      "blocks": [
+        "3:head (nested)"
+      ],
+      "summary": {
+        "datePublished": "2026-08-06",
+        "author": "Anas Zeyad",
+        "publisher": "Google"
+      },
+      "props": {
+        "author": {
+          "@type": "Person",
+          "name": "Anas Zeyad"
+        },
+        "reviewBody": "I can only say \"Trust JOBBATICAL.\" They're super professional and know their stuff.",
+        "reviewRating": {
+          "@type": "Rating",
+          "ratingValue": 5,
+          "bestRating": 5,
+          "worstRating": 1
+        },
+        "datePublished": "2026-08-06",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Google"
+        }
+      }
+    },
+    {
+      "id": "https://www.jobbatical.com/reviews#review-oleksiy-h",
+      "types": [
+        "Review"
+      ],
+      "inSource": false,
+      "inRendered": true,
+      "addedBy": "javascript",
+      "blocks": [
+        "3:head (nested)"
+      ],
+      "summary": {
+        "datePublished": "2026-05-19",
+        "author": "Oleksiy H",
+        "publisher": "Google"
+      },
+      "props": {
+        "author": {
+          "@type": "Person",
+          "name": "Oleksiy H"
+        },
+        "reviewBody": "Highly professional team, who helped to obtain work permit. Supported through the process, facilitated everything so my experience in this complex process is very positive.",
+        "reviewRating": {
+          "@type": "Rating",
+          "ratingValue": 5,
+          "bestRating": 5,
+          "worstRating": 1
+        },
+        "datePublished": "2026-05-19",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Google"
+        }
+      }
+    },
+    {
+      "id": "https://www.jobbatical.com/reviews#review-mahsan-ghasemi",
+      "types": [
+        "Review"
+      ],
+      "inSource": false,
+      "inRendered": true,
+      "addedBy": "javascript",
+      "blocks": [
+        "3:head (nested)"
+      ],
+      "summary": {
+        "datePublished": "2026-05-21",
+        "author": "Mahsan Ghasemi",
+        "publisher": "Google"
+      },
+      "props": {
+        "author": {
+          "@type": "Person",
+          "name": "Mahsan Ghasemi"
+        },
+        "reviewBody": "They made my immigration process easier than I expected. :)",
+        "reviewRating": {
+          "@type": "Rating",
+          "ratingValue": 5,
+          "bestRating": 5,
+          "worstRating": 1
+        },
+        "datePublished": "2026-05-21",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Google"
+        }
+      }
+    },
+    {
+      "id": "https://www.jobbatical.com/reviews#review-imported-item-175",
+      "types": [
+        "Review"
+      ],
+      "inSource": false,
+      "inRendered": true,
+      "addedBy": "javascript",
+      "blocks": [
+        "3:head (nested)"
+      ],
+      "summary": {
+        "datePublished": "2023-10-12",
+        "author": "Case for South Africa national to Germany"
+      },
+      "props": {
+        "author": {
+          "@type": "Person",
+          "name": "Case for South Africa national to Germany"
+        },
+        "reviewBody": "Mari-Liis has been excellent; always friendly and helpful.",
+        "reviewRating": {
+          "@type": "Rating",
+          "ratingValue": 5,
+          "bestRating": 5,
+          "worstRating": 1
+        },
+        "datePublished": "2023-10-12"
+      }
+    },
+    {
+      "id": "https://www.jobbatical.com/reviews#review-imported-item-141",
+      "types": [
+        "Review"
+      ],
+      "inSource": false,
+      "inRendered": true,
+      "addedBy": "javascript",
+      "blocks": [
+        "3:head (nested)"
+      ],
+      "summary": {
+        "datePublished": "2024-04-09",
+        "author": "Case for Lebanon national to Germany"
+      },
+      "props": {
+        "author": {
+          "@type": "Person",
+          "name": "Case for Lebanon national to Germany"
+        },
+        "reviewBody": "The service was super smooth and really great! I had assistance that was always fast and detailed, I always had the information needed with the least amount of stress on me. Thank you!",
+        "reviewRating": {
+          "@type": "Rating",
+          "ratingValue": 5,
+          "bestRating": 5,
+          "worstRating": 1
+        },
+        "datePublished": "2024-04-09"
+      }
+    },
+    {
+      "id": "https://www.jobbatical.com/reviews#review-imported-item-126",
+      "types": [
+        "Review"
+      ],
+      "inSource": false,
+      "inRendered": true,
+      "addedBy": "javascript",
+      "blocks": [
+        "3:head (nested)"
+      ],
+      "summary": {
+        "datePublished": "2024-05-13",
+        "author": "Immigration case for Morocco national to Germany"
+      },
+      "props": {
+        "author": {
+          "@type": "Person",
+          "name": "Immigration case for Morocco national to Germany"
+        },
+        "reviewBody": "Sure, thank you for your interest! In my profile, I've noticed some new improvements in the user interface and browsing experience, along with some additional features added to enhance the overall user experience. Thank you for your hard work in developing the platform!",
+        "reviewRating": {
+          "@type": "Rating",
+          "ratingValue": 5,
+          "bestRating": 5,
+          "worstRating": 1
+        },
+        "datePublished": "2024-05-13"
+      }
+    },
+    {
+      "id": "https://www.jobbatical.com/services/germany-eu-blue-card#webpage",
+      "types": [
+        "WebPage"
+      ],
+      "inSource": true,
+      "inRendered": true,
+      "addedBy": "server",
+      "blocks": [
+        "5:shadow-root"
+      ],
+      "summary": {
+        "name": "Apply for EU Blue Card Germany Services - Best Services",
+        "headline": "Germany EU Blue Card: Hire Skilled Professionals",
+        "url": "https://www.jobbatical.com/services/germany-eu-blue-card",
+        "datePublished": "2025-04-24T00:00:00Z",
+        "dateModified": "2026-12-01T00:00:00Z",
+        "reviewedBy": "https://www.jobbatical.com/authors/carolin-urich#main-author",
+        "publisher": "https://www.jobbatical.com/#organization",
+        "isPartOf": "https://www.jobbatical.com/#website",
+        "mainEntity": "https://www.jobbatical.com/services/germany-eu-blue-card#service",
+        "about": "https://www.jobbatical.com/services/germany-eu-blue-card#service",
+        "breadcrumb": "https://www.jobbatical.com/services/germany-eu-blue-card#breadcrumb"
+      },
+      "props": {
+        "url": "https://www.jobbatical.com/services/germany-eu-blue-card",
+        "name": "Apply for EU Blue Card Germany Services - Best Services",
+        "headline": "Germany EU Blue Card: Hire Skilled Professionals",
+        "description": "Hiring non-EU talent in Germany? Let the best blue card agency in Germany, Jobbatical, manage your Germany EU Blue Card applications with fast visa processing, full compliance support, and end-to-end immigration services for highly skilled professionals. Contact us today!",
+        "inLanguage": "en",
+        "isPartOf": {
+          "@type": "WebSite",
+          "@id": "https://www.jobbatical.com/#website",
+          "url": "https://www.jobbatical.com/",
+          "name": "Jobbatical",
+          "publisher": {
+            "@id": "https://www.jobbatical.com/#organization"
+          }
+        },
+        "publisher": {
+          "@type": "Organization",
+          "@id": "https://www.jobbatical.com/#organization"
+        },
+        "about": {
+          "@id": "https://www.jobbatical.com/services/germany-eu-blue-card#service"
+        },
+        "mainEntity": {
+          "@id": "https://www.jobbatical.com/services/germany-eu-blue-card#service"
+        },
+        "breadcrumb": {
+          "@id": "https://www.jobbatical.com/services/germany-eu-blue-card#breadcrumb"
+        },
+        "primaryImageOfPage": {
+          "@type": "ImageObject",
+          "url": "https://cdn.prod.website-files.com/63d7d217c3ede6e7696b3fc1/69d67f0a3ea0d0d27d79f3ef_germany-hero-country.avif"
+        },
+        "datePublished": "2025-04-24T00:00:00Z",
+        "dateModified": "2026-12-01T00:00:00Z",
+        "keywords": "EU Blue Card Germany for companies, corporate immigration Germany EU Blue Card, HR guide EU Blue Card Germany, Germany Blue Card requirements for businesses, EU Blue Card application Germany for employers",
+        "reviewedBy": {
+          "@type": "Person",
+          "@id": "https://www.jobbatical.com/authors/carolin-urich#main-author",
+          "name": "Carolin Urich",
+          "url": "https://www.jobbatical.com/authors/carolin-urich",
+          "image": "https://cdn.prod.website-files.com/63d7d217c3ede6e7696b3fc1/67bf0f22470a684383a6e442_profile-carolin-urich.avif",
+          "jobTitle": "Immigration Expert",
+          "worksFor": {
+            "@id": "https://www.jobbatical.com/#organization"
+          }
+        },
+        "lastReviewed": "2026-12-01T00:00:00Z"
+      }
+    },
+    {
+      "id": "https://www.jobbatical.com/services/germany-eu-blue-card#service",
+      "types": [
+        "Service"
+      ],
+      "inSource": true,
+      "inRendered": true,
+      "addedBy": "server",
+      "blocks": [
+        "5:shadow-root"
+      ],
+      "summary": {
+        "name": "Germany EU Blue Card: Hire Skilled Professionals",
+        "url": "https://www.jobbatical.com/services/germany-eu-blue-card",
+        "provider": "https://www.jobbatical.com/#organization",
+        "areaServed": "Germany",
+        "isRelatedTo": [
+          "Germany Work Visas",
+          "Germany Family Reunification Visa",
+          "Germany Residence Permit Renewal",
+          "Germany Residence service"
+        ]
+      },
+      "props": {
+        "name": "Germany EU Blue Card: Hire Skilled Professionals",
+        "alternateName": [
+          "EU Blue Card Germany",
+          "Germany Blue Card Service",
+          "Germany Qualified Work Permit"
+        ],
+        "url": "https://www.jobbatical.com/services/germany-eu-blue-card",
+        "description": "Jobbatical provides end-to-end Germany Skilled Worker Visa (Qualified Employment Permit) management for employers, covering eligibility assessment, qualification recognition coordination, Beschleunigtes Fachkräfteverfahren filing, permit application submission, and ongoing compliance tracking under the Fachkräfteeinwanderungsgesetz.",
+        "image": "https://cdn.prod.website-files.com/63d7d217c3ede6e7696b3fc1/69d67f0a3ea0d0d27d79f3ef_germany-hero-country.avif",
+        "mainEntityOfPage": {
+          "@id": "https://www.jobbatical.com/services/germany-eu-blue-card#webpage"
+        },
+        "category": {
+          "@type": "DefinedTerm",
+          "name": "Immigration Services",
+          "sameAs": "https://en.wikipedia.org/wiki/Immigration"
+        },
+        "provider": {
+          "@type": "Organization",
+          "@id": "https://www.jobbatical.com/#organization"
+        },
+        "areaServed": {
+          "@type": "Country",
+          "name": "Germany",
+          "sameAs": "https://en.wikipedia.org/wiki/Germany"
+        },
+        "audience": {
+          "@type": "Audience",
+          "name": [
+            "HR Teams",
+            "Global Mobility Managers",
+            "Highly Qualified Non-EU Professionals",
+            "Employers Hiring International Talent"
+          ],
+          "sameAs": [
+            "https://en.wikipedia.org/wiki/Human_resources",
+            "https://en.wikipedia.org/wiki/Employee_relocation",
+            "https://en.wikipedia.org/wiki/Expatriate",
+            "https://en.wikipedia.org/wiki/Recruitment"
+          ]
+        },
+        "hasCertification": [
+          {
+            "@type": "Certification",
+            "name": "ISO27001 Certification for delivery and platform"
+          },
+          {
+            "@type": "Certification",
+            "name": "EURA member"
+          },
+          {
+            "@type": "Certification",
+            "name": "GDPR compliant"
+          }
+        ],
+        "isSimilarTo": [
+          {
+            "@type": "Service",
+            "name": "Portugal EU Blue Card",
+            "url": "https://www.jobbatical.com/services/portugal-eu-blue-card"
+          },
+          {
+            "@type": "Service",
+            "name": "Spain EU Blue Card",
+            "url": "https://www.jobbatical.com/services/spain-eu-blue-card"
+          }
+        ],
+        "isRelatedTo": [
+          {
+            "@type": "Service",
+            "name": "Germany Work Visas",
+            "url": "https://www.jobbatical.com/services/germany-qualified-employment-permit-work-visa"
+          },
+          {
+            "@type": "Service",
+            "name": "Germany Family Reunification Visa",
+            "url": "https://www.jobbatical.com/services/germany-family-immigration"
+          },
+          {
+            "@type": "Service",
+            "name": "Germany Residence Permit Renewal",
+            "url": "https://www.jobbatical.com/services/germany-work-visa-qualified-employment-permit-renewals"
+          },
+          {
+            "@type": "Service",
+            "name": "Germany Residence service",
+            "url": "https://www.jobbatical.com/services/germany-residence-permit-long-term-stay"
+          }
+        ],
+        "offers": {
+          "@type": "Offer",
+          "name": "Get a Quote",
+          "url": "https://www.jobbatical.com/services/germany-eu-blue-card",
+          "availability": "https://schema.org/InStock",
+          "seller": {
+            "@type": "Organization",
+            "@id": "https://www.jobbatical.com/#organization"
+          },
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "priceCurrency": "EUR",
+            "description": "Custom quote based on employee relocation and immigration requirements"
+          }
+        },
+        "serviceOutput": [
+          {
+            "@type": "Thing",
+            "name": "Germany EU Blue Card (Blaue Karte) approval"
+          },
+          {
+            "@type": "Thing",
+            "name": "Residence and Work Permit"
+          },
+          {
+            "@type": "Thing",
+            "name": "Eligibility Assessment Report"
+          },
+          {
+            "@type": "Thing",
+            "name": "Personalized Document Checklist"
+          }
+        ],
+        "potentialAction": [
+          {
+            "@type": "CommunicateAction",
+            "name": "Request a Quote",
+            "target": {
+              "@type": "EntryPoint",
+              "urlTemplate": "https://www.jobbatical.com/services/germany-eu-blue-card"
+            }
+          }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Germany EU Blue Card (Blaue Karte) services",
+          "itemListElement": [
+            {
+              "@type": "Service",
+              "name": "Eligibility Assessment",
+              "description": "Assessment of candidate qualifications, salary threshold, and job offer eligibility for the Germany EU Blue Card (Blaue Karte)."
+            },
+            {
+              "@type": "Service",
+              "name": "Document Preparation",
+              "description": "Preparation and review of passports, contracts, qualifications, translations, and legalised documents."
+            },
+            {
+              "@type": "Service",
+              "name": "Application Submission Support",
+              "description": "Guidance on filing the Germany EU Blue Card (Blaue Karte) application with immigration authorities."
+            },
+            {
+              "@type": "Service",
+              "name": "Family Reunification Assistance",
+              "description": "Support for spouse and dependent applications under family reunification rules."
+            },
+            {
+              "@type": "Service",
+              "name": "Residence Permit Renewal",
+              "description": "Renewal and compliance support for maintaining status."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "https://www.jobbatical.com/services/germany-eu-blue-card#breadcrumb",
+      "types": [
+        "BreadcrumbList"
+      ],
+      "inSource": true,
+      "inRendered": true,
+      "addedBy": "server",
+      "blocks": [
+        "5:shadow-root"
+      ],
+      "summary": {
+        "name": "Site breadcrumbs",
+        "items": 4
+      },
+      "props": {
+        "name": "Site breadcrumbs",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://www.jobbatical.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Countries we relocate to",
+            "item": "https://www.jobbatical.com/countries-we-relocate-to"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Germany",
+            "item": "https://www.jobbatical.com/countries-we-relocate-to/germany"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Germany EU Blue Card (Blaue Karte)",
+            "item": "https://www.jobbatical.com/services/germany-eu-blue-card"
+          }
+        ]
+      }
+    }
+  ],
+  "anonymousNodes": [],
+  "blocks": {
+    "source": [
+      {
+        "index": 0,
+        "location": "head",
+        "parseError": null,
+        "types": [
+          "Organization",
+          "WebSite"
+        ]
+      },
+      {
+        "index": 1,
+        "location": "shadow-template",
+        "parseError": null,
+        "types": [
+          "WebPage",
+          "Service",
+          "BreadcrumbList"
+        ]
+      },
+      {
+        "index": 2,
+        "location": "body",
+        "parseError": null,
+        "types": [
+          "FAQPage"
+        ]
+      }
+    ],
+    "rendered": [
+      {
+        "index": 0,
+        "location": "head",
+        "addedBy": "server",
+        "parseError": null,
+        "types": [
+          "Organization",
+          "WebSite"
+        ]
+      },
+      {
+        "index": 1,
+        "location": "head",
+        "addedBy": "javascript",
+        "parseError": null,
+        "types": [
+          "FAQPage"
+        ]
+      },
+      {
+        "index": 2,
+        "location": "head",
+        "addedBy": "javascript",
+        "parseError": null,
+        "types": [
+          "ItemList"
+        ]
+      },
+      {
+        "index": 3,
+        "location": "head",
+        "addedBy": "javascript",
+        "parseError": null,
+        "types": [
+          "Product"
+        ]
+      },
+      {
+        "index": 4,
+        "location": "body",
+        "addedBy": "server",
+        "parseError": null,
+        "types": [
+          "FAQPage"
+        ]
+      },
+      {
+        "index": 5,
+        "location": "shadow-root",
+        "addedBy": "server",
+        "parseError": null,
+        "types": [
+          "WebPage",
+          "Service",
+          "BreadcrumbList"
+        ]
+      }
+    ]
+  }
+}

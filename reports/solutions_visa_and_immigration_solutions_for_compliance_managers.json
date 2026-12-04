@@ -1,0 +1,688 @@
+{
+  "input": "https://www.jobbatical.com/solutions/visa-and-immigration-solutions-for-compliance-managers",
+  "pageUrl": "https://www.jobbatical.com/solutions/visa-and-immigration-solutions-for-compliance-managers",
+  "pageType": "Solution page",
+  "checkedAt": "2026-12-04T07:43:50.224Z",
+  "httpStatus": 200,
+  "status": "fail",
+  "counts": {
+    "error": 3,
+    "warn": 0,
+    "info": 0
+  },
+  "whoSeesWhat": {
+    "bingAndLlmCrawlers": {
+      "reads": "raw HTML, no JavaScript",
+      "types": [
+        "Organization",
+        "Person",
+        "WebSite"
+      ],
+      "allTypes": [
+        "ContactPoint",
+        "Country",
+        "Organization",
+        "Person",
+        "PostalAddress",
+        "Thing",
+        "WebSite"
+      ],
+      "nodes": [
+        "Organization /#organization",
+        "Person /authors/karoli-hindriks#main-author",
+        "WebSite /#website"
+      ]
+    },
+    "google": {
+      "reads": "rendered DOM after JavaScript",
+      "types": [
+        "Organization",
+        "Person",
+        "WebSite"
+      ],
+      "allTypes": [
+        "ContactPoint",
+        "Country",
+        "Organization",
+        "Person",
+        "PostalAddress",
+        "Thing",
+        "WebSite"
+      ],
+      "nodes": [
+        "Organization /#organization",
+        "Person /authors/karoli-hindriks#main-author",
+        "WebSite /#website"
+      ]
+    },
+    "richResultsTest": {
+      "reads": "rendered DOM, reports Google rich result features only",
+      "features": [
+        {
+          "feature": "Organization",
+          "count": 1,
+          "ids": [
+            "https://www.jobbatical.com/#organization"
+          ]
+        }
+      ],
+      "notShown": [
+        "Person",
+        "WebSite"
+      ],
+      "notes": []
+    },
+    "schemaOrgValidator": {
+      "reads": "every item and type, no rich result rules",
+      "items": 3
+    }
+  },
+  "expected": [
+    {
+      "type": "Organization",
+      "id": "https://www.jobbatical.com/#organization",
+      "need": "source",
+      "optional": false,
+      "inSource": true,
+      "inRendered": true,
+      "status": "ok"
+    },
+    {
+      "type": "WebSite",
+      "id": "https://www.jobbatical.com/#website",
+      "need": "source",
+      "optional": false,
+      "inSource": true,
+      "inRendered": true,
+      "status": "ok"
+    },
+    {
+      "type": "WebPage",
+      "id": "https://www.jobbatical.com/solutions/visa-and-immigration-solutions-for-compliance-managers#webpage",
+      "need": "source",
+      "optional": false,
+      "inSource": false,
+      "inRendered": false,
+      "status": "missing"
+    },
+    {
+      "type": "Service",
+      "id": "https://www.jobbatical.com/solutions/visa-and-immigration-solutions-for-compliance-managers#service",
+      "need": "source",
+      "optional": false,
+      "inSource": false,
+      "inRendered": false,
+      "status": "missing"
+    },
+    {
+      "type": "BreadcrumbList",
+      "id": "https://www.jobbatical.com/solutions/visa-and-immigration-solutions-for-compliance-managers#breadcrumb",
+      "need": "source",
+      "optional": false,
+      "inSource": false,
+      "inRendered": false,
+      "status": "missing"
+    },
+    {
+      "type": "FAQPage",
+      "id": "https://www.jobbatical.com/solutions/visa-and-immigration-solutions-for-compliance-managers#faq",
+      "need": "source",
+      "optional": true,
+      "inSource": false,
+      "inRendered": false,
+      "status": "absent-optional"
+    }
+  ],
+  "issues": [
+    {
+      "level": "error",
+      "code": "expected-missing",
+      "message": "WebPage /solutions/visa-and-immigration-solutions-for-compliance-managers#webpage is missing",
+      "node": "https://www.jobbatical.com/solutions/visa-and-immigration-solutions-for-compliance-managers#webpage"
+    },
+    {
+      "level": "error",
+      "code": "expected-missing",
+      "message": "Service /solutions/visa-and-immigration-solutions-for-compliance-managers#service is missing",
+      "node": "https://www.jobbatical.com/solutions/visa-and-immigration-solutions-for-compliance-managers#service"
+    },
+    {
+      "level": "error",
+      "code": "expected-missing",
+      "message": "BreadcrumbList /solutions/visa-and-immigration-solutions-for-compliance-managers#breadcrumb is missing",
+      "node": "https://www.jobbatical.com/solutions/visa-and-immigration-solutions-for-compliance-managers#breadcrumb"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "https://www.jobbatical.com/#organization",
+      "types": [
+        "Organization"
+      ],
+      "inSource": true,
+      "inRendered": true,
+      "addedBy": "server",
+      "blocks": [
+        "0:head"
+      ],
+      "summary": {
+        "name": "Jobbatical",
+        "url": "https://www.jobbatical.com/",
+        "areaServed": [
+          "Australia",
+          "Austria",
+          "Belgium",
+          "Brazil",
+          "Bulgaria",
+          "Canada",
+          "Croatia",
+          "Czech Republic",
+          "Denmark",
+          "Egypt",
+          "Estonia",
+          "Finland",
+          "France",
+          "Germany",
+          "Greece",
+          "Hungary",
+          "India",
+          "Indonesia",
+          "Ireland",
+          "Israel",
+          "Italy",
+          "Japan",
+          "Latvia",
+          "Lithuania",
+          "Luxembourg",
+          "Malta",
+          "Mexico",
+          "Netherlands",
+          "New Zealand",
+          "Norway",
+          "Philippines",
+          "Poland",
+          "Portugal",
+          "Romania",
+          "Saudi Arabia",
+          "Singapore",
+          "Slovenia",
+          "South Africa",
+          "Spain",
+          "Sweden",
+          "Switzerland",
+          "Turkey",
+          "United Arab Emirates",
+          "United Kingdom",
+          "United States of America"
+        ]
+      },
+      "props": {
+        "name": "Jobbatical",
+        "legalName": "Jobbatical OÜ",
+        "url": "https://www.jobbatical.com/",
+        "logo": "https://cdn.prod.website-files.com/63d7d217c3ede67b816b3fd7/63d7d217c3ede640556b4035_Logo.svg",
+        "description": "Jobbatical is an expert visa and immigration services provider for businesses worldwide. Make global mobility simpler, reduce manual work, and ensure relocation compliance with customized support. Headquartered in Tallinn, Estonia.",
+        "foundingDate": "2014",
+        "founder": {
+          "@type": "Person",
+          "@id": "https://www.jobbatical.com/authors/karoli-hindriks#main-author",
+          "name": "Karoli Hindriks",
+          "url": "https://www.jobbatical.com/authors/karoli-hindriks",
+          "sameAs": [
+            "https://en.wikipedia.org/wiki/Karoli_Hindriks",
+            "https://www.linkedin.com/in/karolihindriks"
+          ]
+        },
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "contactType": "customer support",
+            "email": "info@jobbatical.com",
+            "availableLanguage": [
+              "en",
+              "et",
+              "de",
+              "fr",
+              "es",
+              "nl"
+            ]
+          }
+        ],
+        "sameAs": [
+          "https://www.facebook.com/jobbatical",
+          "https://x.com/jobbatical",
+          "https://www.linkedin.com/company/jobbatical/",
+          "https://www.youtube.com/channel/UCqNFC5fUvKrEiWwRZJ_td0Q",
+          "https://www.crunchbase.com/organization/jobbatical",
+          "https://www.trustpilot.com/review/jobbatical.com",
+          "https://www.g2.com/sellers/jobbatical",
+          "https://www.google.com/maps?cid=6013512515529688609"
+        ],
+        "address": [
+          {
+            "@type": "PostalAddress",
+            "streetAddress": "Narva str. 7B",
+            "addressLocality": "Tallinn",
+            "postalCode": "10117",
+            "addressCountry": "EE"
+          },
+          {
+            "@type": "PostalAddress",
+            "streetAddress": "Carrer de Muntaner, 239",
+            "addressLocality": "Barcelona",
+            "postalCode": "08021",
+            "addressCountry": "ES"
+          },
+          {
+            "@type": "PostalAddress",
+            "streetAddress": "65 London Wall",
+            "addressLocality": "London",
+            "postalCode": "EC2M 5TU",
+            "addressCountry": "GB"
+          },
+          {
+            "@type": "PostalAddress",
+            "streetAddress": "Rokin 92 5th floor Register 29",
+            "addressLocality": "Amsterdam",
+            "postalCode": "1012KZ",
+            "addressCountry": "NL"
+          },
+          {
+            "@type": "PostalAddress",
+            "streetAddress": "Karlsplatz 3",
+            "addressLocality": "München",
+            "postalCode": "80335",
+            "addressCountry": "DE"
+          }
+        ],
+        "areaServed": [
+          {
+            "@type": "Country",
+            "name": "Australia",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/australia"
+          },
+          {
+            "@type": "Country",
+            "name": "Austria",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/austria"
+          },
+          {
+            "@type": "Country",
+            "name": "Belgium",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/belgium"
+          },
+          {
+            "@type": "Country",
+            "name": "Brazil",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/brazil"
+          },
+          {
+            "@type": "Country",
+            "name": "Bulgaria",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/bulgaria"
+          },
+          {
+            "@type": "Country",
+            "name": "Canada",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/canada"
+          },
+          {
+            "@type": "Country",
+            "name": "Croatia",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/croatia"
+          },
+          {
+            "@type": "Country",
+            "name": "Czech Republic",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/czech-republic"
+          },
+          {
+            "@type": "Country",
+            "name": "Denmark",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/denmark"
+          },
+          {
+            "@type": "Country",
+            "name": "Egypt",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/egypt"
+          },
+          {
+            "@type": "Country",
+            "name": "Estonia",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/estonia"
+          },
+          {
+            "@type": "Country",
+            "name": "Finland",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/finland"
+          },
+          {
+            "@type": "Country",
+            "name": "France",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/france"
+          },
+          {
+            "@type": "Country",
+            "name": "Germany",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/germany"
+          },
+          {
+            "@type": "Country",
+            "name": "Greece",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/greece"
+          },
+          {
+            "@type": "Country",
+            "name": "Hungary",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/hungary"
+          },
+          {
+            "@type": "Country",
+            "name": "India",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/india"
+          },
+          {
+            "@type": "Country",
+            "name": "Indonesia",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/indonesia"
+          },
+          {
+            "@type": "Country",
+            "name": "Ireland",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/ireland"
+          },
+          {
+            "@type": "Country",
+            "name": "Israel",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/israel"
+          },
+          {
+            "@type": "Country",
+            "name": "Italy",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/italy"
+          },
+          {
+            "@type": "Country",
+            "name": "Japan",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/japan"
+          },
+          {
+            "@type": "Country",
+            "name": "Latvia",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/latvia"
+          },
+          {
+            "@type": "Country",
+            "name": "Lithuania",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/lithuania"
+          },
+          {
+            "@type": "Country",
+            "name": "Luxembourg",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/luxembourg"
+          },
+          {
+            "@type": "Country",
+            "name": "Malta",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/malta"
+          },
+          {
+            "@type": "Country",
+            "name": "Mexico",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/mexico"
+          },
+          {
+            "@type": "Country",
+            "name": "Netherlands",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/netherlands"
+          },
+          {
+            "@type": "Country",
+            "name": "New Zealand",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/new-zealand"
+          },
+          {
+            "@type": "Country",
+            "name": "Norway",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/norway"
+          },
+          {
+            "@type": "Country",
+            "name": "Philippines",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/philippines"
+          },
+          {
+            "@type": "Country",
+            "name": "Poland",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/poland"
+          },
+          {
+            "@type": "Country",
+            "name": "Portugal",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/portugal"
+          },
+          {
+            "@type": "Country",
+            "name": "Romania",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/romania"
+          },
+          {
+            "@type": "Country",
+            "name": "Saudi Arabia",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/saudi-arabia"
+          },
+          {
+            "@type": "Country",
+            "name": "Singapore",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/singapore"
+          },
+          {
+            "@type": "Country",
+            "name": "Slovenia",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/slovenia"
+          },
+          {
+            "@type": "Country",
+            "name": "South Africa",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/south-africa"
+          },
+          {
+            "@type": "Country",
+            "name": "Spain",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/spain"
+          },
+          {
+            "@type": "Country",
+            "name": "Sweden",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/sweden"
+          },
+          {
+            "@type": "Country",
+            "name": "Switzerland",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/switzerland"
+          },
+          {
+            "@type": "Country",
+            "name": "Turkey",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/turkey"
+          },
+          {
+            "@type": "Country",
+            "name": "United Arab Emirates",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/united-arab-emirates"
+          },
+          {
+            "@type": "Country",
+            "name": "United Kingdom",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/united-kingdom"
+          },
+          {
+            "@type": "Country",
+            "name": "United States of America",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/united-states-of-america"
+          }
+        ],
+        "knowsAbout": [
+          {
+            "@type": "Thing",
+            "name": "Immigration law",
+            "sameAs": "https://en.wikipedia.org/wiki/Immigration_law"
+          },
+          {
+            "@type": "Thing",
+            "name": "Travel visa",
+            "sameAs": "https://en.wikipedia.org/wiki/Travel_visa"
+          },
+          {
+            "@type": "Thing",
+            "name": "Work permit",
+            "sameAs": "https://en.wikipedia.org/wiki/Work_permit"
+          },
+          {
+            "@type": "Thing",
+            "name": "EU Blue Card",
+            "sameAs": "https://en.wikipedia.org/wiki/Blue_Card_(European_Union)"
+          },
+          {
+            "@type": "Thing",
+            "name": "Relocation service",
+            "sameAs": "https://en.wikipedia.org/wiki/Relocation_service"
+          },
+          {
+            "@type": "Thing",
+            "name": "Expatriate",
+            "sameAs": "https://en.wikipedia.org/wiki/Expatriate"
+          },
+          "Visa and Immigration Support",
+          "immigration consultants",
+          "immigration consultancy",
+          "global mobility immigration",
+          "relocation services",
+          "immigration advisory service",
+          "immigration consulting firm",
+          "experts immigration consultancy",
+          "Apoyo para visas e inmigración",
+          "Consultores de inmigración",
+          "Consultoría de inmigración",
+          "Movilidad internacional en inmigración",
+          "Servicios de reubicación",
+          "Asesoría en inmigración",
+          "Consultoría especializada en inmigración",
+          "Assistance visa et immigration",
+          "Consultants en immigration",
+          "Cabinet de conseil en immigration",
+          "Immigration et mobilité internationale",
+          "Services de relocalisation",
+          "Service de conseil en immigration",
+          "Experts en conseil en immigration",
+          "Visa- und Einwanderungsunterstützung",
+          "Einwanderungsberater",
+          "Einwanderungsberatung",
+          "Globale Mobilitätseinwanderung",
+          "Umzugsdienste",
+          "Einwanderungsberatungsfirma",
+          "Experten für Einwanderungsberatung",
+          "Apoio para Vistos e Imigração",
+          "consultores de imigração",
+          "consultoria em imigração",
+          "imigração de mobilidade global",
+          "serviços de recolocação",
+          "serviço de consultoria em matéria de imigração",
+          "empresa de consultoria em imigração",
+          "consultoria especializada em imigração"
+        ],
+        "award": [
+          "EY Estonia Entrepreneur of the Year 2024, finalist",
+          "Europe's 10 Most Exciting Technology SMEs, 2018",
+          "Relocate Awards 2018, finalist, Best Technological Innovation - Corporate Support"
+        ],
+        "memberOf": {
+          "@type": "Organization",
+          "name": "EURA (European Relocation Association)",
+          "url": "https://www.eura-relocation.com/"
+        }
+      }
+    },
+    {
+      "id": "https://www.jobbatical.com/authors/karoli-hindriks#main-author",
+      "types": [
+        "Person"
+      ],
+      "inSource": true,
+      "inRendered": true,
+      "addedBy": "server",
+      "blocks": [
+        "0:head (nested)"
+      ],
+      "summary": {
+        "name": "Karoli Hindriks",
+        "url": "https://www.jobbatical.com/authors/karoli-hindriks"
+      },
+      "props": {
+        "name": "Karoli Hindriks",
+        "url": "https://www.jobbatical.com/authors/karoli-hindriks",
+        "sameAs": [
+          "https://en.wikipedia.org/wiki/Karoli_Hindriks",
+          "https://www.linkedin.com/in/karolihindriks"
+        ]
+      }
+    },
+    {
+      "id": "https://www.jobbatical.com/#website",
+      "types": [
+        "WebSite"
+      ],
+      "inSource": true,
+      "inRendered": true,
+      "addedBy": "server",
+      "blocks": [
+        "0:head"
+      ],
+      "summary": {
+        "name": "Jobbatical",
+        "url": "https://www.jobbatical.com/",
+        "publisher": "https://www.jobbatical.com/#organization"
+      },
+      "props": {
+        "url": "https://www.jobbatical.com/",
+        "name": "Jobbatical",
+        "alternateName": "Jobbatical OÜ",
+        "inLanguage": [
+          "en",
+          "es",
+          "de",
+          "fr"
+        ],
+        "publisher": {
+          "@id": "https://www.jobbatical.com/#organization"
+        }
+      }
+    }
+  ],
+  "anonymousNodes": [],
+  "blocks": {
+    "source": [
+      {
+        "index": 0,
+        "location": "head",
+        "parseError": null,
+        "types": [
+          "Organization",
+          "WebSite"
+        ]
+      }
+    ],
+    "rendered": [
+      {
+        "index": 0,
+        "location": "head",
+        "addedBy": "server",
+        "parseError": null,
+        "types": [
+          "Organization",
+          "WebSite"
+        ]
+      }
+    ]
+  }
+}

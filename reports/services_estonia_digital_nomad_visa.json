@@ -1,0 +1,1469 @@
+{
+  "input": "https://www.jobbatical.com/services/estonia-digital-nomad-visa",
+  "pageUrl": "https://www.jobbatical.com/services/estonia-digital-nomad-visa",
+  "pageType": "Service page",
+  "checkedAt": "2026-12-04T07:43:41.081Z",
+  "httpStatus": 200,
+  "status": "pass",
+  "counts": {
+    "error": 0,
+    "warn": 0,
+    "info": 2
+  },
+  "whoSeesWhat": {
+    "bingAndLlmCrawlers": {
+      "reads": "raw HTML, no JavaScript",
+      "types": [
+        "BreadcrumbList",
+        "Organization",
+        "Person",
+        "Service",
+        "WebPage",
+        "WebSite"
+      ],
+      "allTypes": [
+        "Audience",
+        "BreadcrumbList",
+        "Certification",
+        "CommunicateAction",
+        "ContactPoint",
+        "Country",
+        "DefinedTerm",
+        "EntryPoint",
+        "ImageObject",
+        "ListItem",
+        "Offer",
+        "OfferCatalog",
+        "Organization",
+        "Person",
+        "PostalAddress",
+        "PriceSpecification",
+        "Service",
+        "Thing",
+        "WebPage",
+        "WebSite"
+      ],
+      "nodes": [
+        "Organization /#organization",
+        "Person /authors/karoli-hindriks#main-author",
+        "WebSite /#website",
+        "WebPage /services/estonia-digital-nomad-visa#webpage",
+        "Person /authors/mari-liis-schimanski#main-author",
+        "Service /services/estonia-digital-nomad-visa#service",
+        "BreadcrumbList /services/estonia-digital-nomad-visa#breadcrumb"
+      ]
+    },
+    "google": {
+      "reads": "rendered DOM after JavaScript",
+      "types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "ItemList",
+        "Organization",
+        "Person",
+        "Service",
+        "WebPage",
+        "WebSite"
+      ],
+      "allTypes": [
+        "Answer",
+        "Audience",
+        "BreadcrumbList",
+        "Certification",
+        "CommunicateAction",
+        "ContactPoint",
+        "Country",
+        "DefinedTerm",
+        "EntryPoint",
+        "FAQPage",
+        "ImageObject",
+        "ItemList",
+        "ListItem",
+        "Offer",
+        "OfferCatalog",
+        "Organization",
+        "Person",
+        "PostalAddress",
+        "PriceSpecification",
+        "Question",
+        "Service",
+        "Thing",
+        "WebPage",
+        "WebSite"
+      ],
+      "nodes": [
+        "Organization /#organization",
+        "Person /authors/karoli-hindriks#main-author",
+        "WebSite /#website",
+        "FAQPage /services/estonia-digital-nomad-visa#faq",
+        "ItemList /services/estonia-digital-nomad-visa#experts",
+        "Person /authors/lisette-kampus#main-author",
+        "Person /authors/kristin-reichardt#main-author",
+        "WebPage /services/estonia-digital-nomad-visa#webpage",
+        "Person /authors/mari-liis-schimanski#main-author",
+        "Service /services/estonia-digital-nomad-visa#service",
+        "BreadcrumbList /services/estonia-digital-nomad-visa#breadcrumb"
+      ]
+    },
+    "richResultsTest": {
+      "reads": "rendered DOM, reports Google rich result features only",
+      "features": [
+        {
+          "feature": "Breadcrumbs",
+          "count": 1,
+          "ids": [
+            "https://www.jobbatical.com/services/estonia-digital-nomad-visa#breadcrumb"
+          ]
+        },
+        {
+          "feature": "FAQ",
+          "count": 1,
+          "ids": [
+            "https://www.jobbatical.com/services/estonia-digital-nomad-visa#faq"
+          ],
+          "note": "Validated, but Google shows FAQ results only for well-known government and health sites"
+        },
+        {
+          "feature": "Organization",
+          "count": 1,
+          "ids": [
+            "https://www.jobbatical.com/#organization"
+          ]
+        }
+      ],
+      "notShown": [
+        "ItemList",
+        "Person",
+        "Service",
+        "WebPage",
+        "WebSite"
+      ],
+      "notes": []
+    },
+    "schemaOrgValidator": {
+      "reads": "every item and type, no rich result rules",
+      "items": 11
+    }
+  },
+  "expected": [
+    {
+      "type": "Organization",
+      "id": "https://www.jobbatical.com/#organization",
+      "need": "source",
+      "optional": false,
+      "inSource": true,
+      "inRendered": true,
+      "status": "ok"
+    },
+    {
+      "type": "WebSite",
+      "id": "https://www.jobbatical.com/#website",
+      "need": "source",
+      "optional": false,
+      "inSource": true,
+      "inRendered": true,
+      "status": "ok"
+    },
+    {
+      "type": "WebPage",
+      "id": "https://www.jobbatical.com/services/estonia-digital-nomad-visa#webpage",
+      "need": "source",
+      "optional": false,
+      "inSource": true,
+      "inRendered": true,
+      "status": "ok"
+    },
+    {
+      "type": "Service",
+      "id": "https://www.jobbatical.com/services/estonia-digital-nomad-visa#service",
+      "need": "source",
+      "optional": false,
+      "inSource": true,
+      "inRendered": true,
+      "status": "ok"
+    },
+    {
+      "type": "BreadcrumbList",
+      "id": "https://www.jobbatical.com/services/estonia-digital-nomad-visa#breadcrumb",
+      "need": "source",
+      "optional": false,
+      "inSource": true,
+      "inRendered": true,
+      "status": "ok"
+    },
+    {
+      "type": "FAQPage",
+      "id": "https://www.jobbatical.com/services/estonia-digital-nomad-visa#faq",
+      "need": "rendered",
+      "optional": true,
+      "inSource": false,
+      "inRendered": true,
+      "status": "ok"
+    },
+    {
+      "type": "Product",
+      "id": "https://www.jobbatical.com/services/estonia-digital-nomad-visa#product",
+      "need": "rendered",
+      "optional": true,
+      "inSource": false,
+      "inRendered": false,
+      "status": "absent-optional"
+    },
+    {
+      "type": "ItemList",
+      "id": "https://www.jobbatical.com/services/estonia-digital-nomad-visa#experts",
+      "need": "rendered",
+      "optional": true,
+      "inSource": false,
+      "inRendered": true,
+      "status": "ok"
+    }
+  ],
+  "issues": [
+    {
+      "level": "info",
+      "code": "js-only-nodes",
+      "message": "Added by JavaScript (Google only, not Bing/LLMs): FAQPage /services/estonia-digital-nomad-visa#faq; ItemList /services/estonia-digital-nomad-visa#experts; Person /authors/lisette-kampus#main-author; Person /authors/kristin-reichardt#main-author",
+      "node": null
+    },
+    {
+      "level": "info",
+      "code": "shadow-template",
+      "message": "1 block(s) sit inside <template shadowrootmode> (code component output). Google and validator.schema.org read them; confirm Bing in Webmaster Tools URL Inspection",
+      "node": null
+    }
+  ],
+  "nodes": [
+    {
+      "id": "https://www.jobbatical.com/#organization",
+      "types": [
+        "Organization"
+      ],
+      "inSource": true,
+      "inRendered": true,
+      "addedBy": "server",
+      "blocks": [
+        "0:head"
+      ],
+      "summary": {
+        "name": "Jobbatical",
+        "url": "https://www.jobbatical.com/",
+        "areaServed": [
+          "Australia",
+          "Austria",
+          "Belgium",
+          "Brazil",
+          "Bulgaria",
+          "Canada",
+          "Croatia",
+          "Czech Republic",
+          "Denmark",
+          "Egypt",
+          "Estonia",
+          "Finland",
+          "France",
+          "Germany",
+          "Greece",
+          "Hungary",
+          "India",
+          "Indonesia",
+          "Ireland",
+          "Israel",
+          "Italy",
+          "Japan",
+          "Latvia",
+          "Lithuania",
+          "Luxembourg",
+          "Malta",
+          "Mexico",
+          "Netherlands",
+          "New Zealand",
+          "Norway",
+          "Philippines",
+          "Poland",
+          "Portugal",
+          "Romania",
+          "Saudi Arabia",
+          "Singapore",
+          "Slovenia",
+          "South Africa",
+          "Spain",
+          "Sweden",
+          "Switzerland",
+          "Turkey",
+          "United Arab Emirates",
+          "United Kingdom",
+          "United States of America"
+        ]
+      },
+      "props": {
+        "name": "Jobbatical",
+        "legalName": "Jobbatical OÜ",
+        "url": "https://www.jobbatical.com/",
+        "logo": "https://cdn.prod.website-files.com/63d7d217c3ede67b816b3fd7/63d7d217c3ede640556b4035_Logo.svg",
+        "description": "Jobbatical is an expert visa and immigration services provider for businesses worldwide. Make global mobility simpler, reduce manual work, and ensure relocation compliance with customized support. Headquartered in Tallinn, Estonia.",
+        "foundingDate": "2014",
+        "founder": {
+          "@type": "Person",
+          "@id": "https://www.jobbatical.com/authors/karoli-hindriks#main-author",
+          "name": "Karoli Hindriks",
+          "url": "https://www.jobbatical.com/authors/karoli-hindriks",
+          "sameAs": [
+            "https://en.wikipedia.org/wiki/Karoli_Hindriks",
+            "https://www.linkedin.com/in/karolihindriks"
+          ]
+        },
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "contactType": "customer support",
+            "email": "info@jobbatical.com",
+            "availableLanguage": [
+              "en",
+              "et",
+              "de",
+              "fr",
+              "es",
+              "nl"
+            ]
+          }
+        ],
+        "sameAs": [
+          "https://www.facebook.com/jobbatical",
+          "https://x.com/jobbatical",
+          "https://www.linkedin.com/company/jobbatical/",
+          "https://www.youtube.com/channel/UCqNFC5fUvKrEiWwRZJ_td0Q",
+          "https://www.crunchbase.com/organization/jobbatical",
+          "https://www.trustpilot.com/review/jobbatical.com",
+          "https://www.g2.com/sellers/jobbatical",
+          "https://www.google.com/maps?cid=6013512515529688609"
+        ],
+        "address": [
+          {
+            "@type": "PostalAddress",
+            "streetAddress": "Narva str. 7B",
+            "addressLocality": "Tallinn",
+            "postalCode": "10117",
+            "addressCountry": "EE"
+          },
+          {
+            "@type": "PostalAddress",
+            "streetAddress": "Carrer de Muntaner, 239",
+            "addressLocality": "Barcelona",
+            "postalCode": "08021",
+            "addressCountry": "ES"
+          },
+          {
+            "@type": "PostalAddress",
+            "streetAddress": "65 London Wall",
+            "addressLocality": "London",
+            "postalCode": "EC2M 5TU",
+            "addressCountry": "GB"
+          },
+          {
+            "@type": "PostalAddress",
+            "streetAddress": "Rokin 92 5th floor Register 29",
+            "addressLocality": "Amsterdam",
+            "postalCode": "1012KZ",
+            "addressCountry": "NL"
+          },
+          {
+            "@type": "PostalAddress",
+            "streetAddress": "Karlsplatz 3",
+            "addressLocality": "München",
+            "postalCode": "80335",
+            "addressCountry": "DE"
+          }
+        ],
+        "areaServed": [
+          {
+            "@type": "Country",
+            "name": "Australia",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/australia"
+          },
+          {
+            "@type": "Country",
+            "name": "Austria",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/austria"
+          },
+          {
+            "@type": "Country",
+            "name": "Belgium",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/belgium"
+          },
+          {
+            "@type": "Country",
+            "name": "Brazil",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/brazil"
+          },
+          {
+            "@type": "Country",
+            "name": "Bulgaria",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/bulgaria"
+          },
+          {
+            "@type": "Country",
+            "name": "Canada",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/canada"
+          },
+          {
+            "@type": "Country",
+            "name": "Croatia",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/croatia"
+          },
+          {
+            "@type": "Country",
+            "name": "Czech Republic",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/czech-republic"
+          },
+          {
+            "@type": "Country",
+            "name": "Denmark",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/denmark"
+          },
+          {
+            "@type": "Country",
+            "name": "Egypt",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/egypt"
+          },
+          {
+            "@type": "Country",
+            "name": "Estonia",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/estonia"
+          },
+          {
+            "@type": "Country",
+            "name": "Finland",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/finland"
+          },
+          {
+            "@type": "Country",
+            "name": "France",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/france"
+          },
+          {
+            "@type": "Country",
+            "name": "Germany",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/germany"
+          },
+          {
+            "@type": "Country",
+            "name": "Greece",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/greece"
+          },
+          {
+            "@type": "Country",
+            "name": "Hungary",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/hungary"
+          },
+          {
+            "@type": "Country",
+            "name": "India",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/india"
+          },
+          {
+            "@type": "Country",
+            "name": "Indonesia",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/indonesia"
+          },
+          {
+            "@type": "Country",
+            "name": "Ireland",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/ireland"
+          },
+          {
+            "@type": "Country",
+            "name": "Israel",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/israel"
+          },
+          {
+            "@type": "Country",
+            "name": "Italy",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/italy"
+          },
+          {
+            "@type": "Country",
+            "name": "Japan",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/japan"
+          },
+          {
+            "@type": "Country",
+            "name": "Latvia",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/latvia"
+          },
+          {
+            "@type": "Country",
+            "name": "Lithuania",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/lithuania"
+          },
+          {
+            "@type": "Country",
+            "name": "Luxembourg",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/luxembourg"
+          },
+          {
+            "@type": "Country",
+            "name": "Malta",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/malta"
+          },
+          {
+            "@type": "Country",
+            "name": "Mexico",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/mexico"
+          },
+          {
+            "@type": "Country",
+            "name": "Netherlands",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/netherlands"
+          },
+          {
+            "@type": "Country",
+            "name": "New Zealand",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/new-zealand"
+          },
+          {
+            "@type": "Country",
+            "name": "Norway",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/norway"
+          },
+          {
+            "@type": "Country",
+            "name": "Philippines",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/philippines"
+          },
+          {
+            "@type": "Country",
+            "name": "Poland",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/poland"
+          },
+          {
+            "@type": "Country",
+            "name": "Portugal",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/portugal"
+          },
+          {
+            "@type": "Country",
+            "name": "Romania",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/romania"
+          },
+          {
+            "@type": "Country",
+            "name": "Saudi Arabia",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/saudi-arabia"
+          },
+          {
+            "@type": "Country",
+            "name": "Singapore",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/singapore"
+          },
+          {
+            "@type": "Country",
+            "name": "Slovenia",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/slovenia"
+          },
+          {
+            "@type": "Country",
+            "name": "South Africa",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/south-africa"
+          },
+          {
+            "@type": "Country",
+            "name": "Spain",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/spain"
+          },
+          {
+            "@type": "Country",
+            "name": "Sweden",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/sweden"
+          },
+          {
+            "@type": "Country",
+            "name": "Switzerland",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/switzerland"
+          },
+          {
+            "@type": "Country",
+            "name": "Turkey",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/turkey"
+          },
+          {
+            "@type": "Country",
+            "name": "United Arab Emirates",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/united-arab-emirates"
+          },
+          {
+            "@type": "Country",
+            "name": "United Kingdom",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/united-kingdom"
+          },
+          {
+            "@type": "Country",
+            "name": "United States of America",
+            "url": "https://www.jobbatical.com/countries-we-relocate-to/united-states-of-america"
+          }
+        ],
+        "knowsAbout": [
+          {
+            "@type": "Thing",
+            "name": "Immigration law",
+            "sameAs": "https://en.wikipedia.org/wiki/Immigration_law"
+          },
+          {
+            "@type": "Thing",
+            "name": "Travel visa",
+            "sameAs": "https://en.wikipedia.org/wiki/Travel_visa"
+          },
+          {
+            "@type": "Thing",
+            "name": "Work permit",
+            "sameAs": "https://en.wikipedia.org/wiki/Work_permit"
+          },
+          {
+            "@type": "Thing",
+            "name": "EU Blue Card",
+            "sameAs": "https://en.wikipedia.org/wiki/Blue_Card_(European_Union)"
+          },
+          {
+            "@type": "Thing",
+            "name": "Relocation service",
+            "sameAs": "https://en.wikipedia.org/wiki/Relocation_service"
+          },
+          {
+            "@type": "Thing",
+            "name": "Expatriate",
+            "sameAs": "https://en.wikipedia.org/wiki/Expatriate"
+          },
+          "Visa and Immigration Support",
+          "immigration consultants",
+          "immigration consultancy",
+          "global mobility immigration",
+          "relocation services",
+          "immigration advisory service",
+          "immigration consulting firm",
+          "experts immigration consultancy",
+          "Apoyo para visas e inmigración",
+          "Consultores de inmigración",
+          "Consultoría de inmigración",
+          "Movilidad internacional en inmigración",
+          "Servicios de reubicación",
+          "Asesoría en inmigración",
+          "Consultoría especializada en inmigración",
+          "Assistance visa et immigration",
+          "Consultants en immigration",
+          "Cabinet de conseil en immigration",
+          "Immigration et mobilité internationale",
+          "Services de relocalisation",
+          "Service de conseil en immigration",
+          "Experts en conseil en immigration",
+          "Visa- und Einwanderungsunterstützung",
+          "Einwanderungsberater",
+          "Einwanderungsberatung",
+          "Globale Mobilitätseinwanderung",
+          "Umzugsdienste",
+          "Einwanderungsberatungsfirma",
+          "Experten für Einwanderungsberatung",
+          "Apoio para Vistos e Imigração",
+          "consultores de imigração",
+          "consultoria em imigração",
+          "imigração de mobilidade global",
+          "serviços de recolocação",
+          "serviço de consultoria em matéria de imigração",
+          "empresa de consultoria em imigração",
+          "consultoria especializada em imigração"
+        ],
+        "award": [
+          "EY Estonia Entrepreneur of the Year 2024, finalist",
+          "Europe's 10 Most Exciting Technology SMEs, 2018",
+          "Relocate Awards 2018, finalist, Best Technological Innovation - Corporate Support"
+        ],
+        "memberOf": {
+          "@type": "Organization",
+          "name": "EURA (European Relocation Association)",
+          "url": "https://www.eura-relocation.com/"
+        }
+      }
+    },
+    {
+      "id": "https://www.jobbatical.com/authors/karoli-hindriks#main-author",
+      "types": [
+        "Person"
+      ],
+      "inSource": true,
+      "inRendered": true,
+      "addedBy": "server",
+      "blocks": [
+        "0:head (nested)"
+      ],
+      "summary": {
+        "name": "Karoli Hindriks",
+        "url": "https://www.jobbatical.com/authors/karoli-hindriks"
+      },
+      "props": {
+        "name": "Karoli Hindriks",
+        "url": "https://www.jobbatical.com/authors/karoli-hindriks",
+        "sameAs": [
+          "https://en.wikipedia.org/wiki/Karoli_Hindriks",
+          "https://www.linkedin.com/in/karolihindriks"
+        ]
+      }
+    },
+    {
+      "id": "https://www.jobbatical.com/#website",
+      "types": [
+        "WebSite"
+      ],
+      "inSource": true,
+      "inRendered": true,
+      "addedBy": "server",
+      "blocks": [
+        "0:head",
+        "3:shadow-root (nested)"
+      ],
+      "summary": {
+        "name": "Jobbatical",
+        "url": "https://www.jobbatical.com/",
+        "publisher": "https://www.jobbatical.com/#organization"
+      },
+      "props": {
+        "url": "https://www.jobbatical.com/",
+        "name": "Jobbatical",
+        "alternateName": "Jobbatical OÜ",
+        "inLanguage": [
+          "en",
+          "es",
+          "de",
+          "fr"
+        ],
+        "publisher": {
+          "@id": "https://www.jobbatical.com/#organization"
+        }
+      }
+    },
+    {
+      "id": "https://www.jobbatical.com/services/estonia-digital-nomad-visa#faq",
+      "types": [
+        "FAQPage"
+      ],
+      "inSource": false,
+      "inRendered": true,
+      "addedBy": "javascript",
+      "blocks": [
+        "1:head"
+      ],
+      "summary": {
+        "name": "FAQ for Estonia Digital Nomad Visa: HR Guide",
+        "url": "https://www.jobbatical.com/services/estonia-digital-nomad-visa",
+        "isPartOf": "https://www.jobbatical.com/services/estonia-digital-nomad-visa#webpage",
+        "mainEntity": [
+          "What is the Estonia Digital Nomad Visa and who can apply?",
+          "How long does Estonia Digital Nomad Visa processing take?",
+          "What are the tax implications of Estonia Digital Nomad Visa?",
+          "Can I convert Estonia Digital Nomad Visa to permanent residency?",
+          "Can I extend my Estonia Digital Nomad Visa?",
+          "How much does Estonia Digital Nomad Visa cost?",
+          "Where can I apply for Estonia Digital Nomad Visa?",
+          "How long is the Estonia Digital Nomad Visa valid?",
+          "Can I apply for Estonia Digital Nomad Visa online?",
+          "Can freelancers apply for Estonia Digital Nomad Visa?",
+          "Can I bring my family with Estonia Digital Nomad Visa?",
+          "Can I study in Estonia while on a Digital Nomad Visa?",
+          "Do I need health insurance for Estonia Digital Nomad Visa?",
+          "Do I need to speak Estonian to get a Digital Nomad Visa?",
+          "Can I travel to other EU countries with Estonia Digital Nomad Visa?",
+          "Can I open a bank account in Estonia with a Digital Nomad Visa?",
+          "What are the income requirements for Estonia Digital Nomad Visa 2025?",
+          "What happens if my Estonia Digital Nomad Visa application is rejected?",
+          "What should I do if I lose my job while on Estonia Digital Nomad Visa?",
+          "Is Estonia Digital Nomad Visa worth it compared to other countries?",
+          "Can I work for Estonian companies with a Digital Nomad Visa?",
+          "What documents do I need for Estonia Digital Nomad Visa application?"
+        ],
+        "questions": 22
+      },
+      "props": {
+        "name": "FAQ for Estonia Digital Nomad Visa: HR Guide",
+        "url": "https://www.jobbatical.com/services/estonia-digital-nomad-visa",
+        "inLanguage": "en",
+        "isPartOf": {
+          "@id": "https://www.jobbatical.com/services/estonia-digital-nomad-visa#webpage"
+        },
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is the Estonia Digital Nomad Visa and who can apply?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Estonia Digital Nomad Visa is a temporary residence permit for non-EU/EEA citizens who work remotely for companies or clients outside Estonia. It's designed for remote employees, freelancers, and entrepreneurs who can work location-independently while living in Estonia for up to 12 months."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How long does Estonia Digital Nomad Visa processing take?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Standard processing time is 15-30 calendar days from submission. During peak seasons (summer and year-end), it can extend to 60 days. We recommend applying 8-12 weeks before your intended travel date."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What are the tax implications of Estonia Digital Nomad Visa?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Tax obligations depend on your residency status and income sources. Generally, if you spend more than 183 days in Estonia, you may become a tax resident. Consult Estonian Tax and Customs Board or a tax professional for specific advice."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I convert Estonia Digital Nomad Visa to permanent residency?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Digital Nomad Visa is temporary and doesn't directly lead to permanent residency. However, time spent in Estonia may count toward future residency applications under different categories if you meet specific requirements."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I extend my Estonia Digital Nomad Visa?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Extensions may be possible under specific circumstances. Applications for extension must be submitted before the current visa expires and meet the same eligibility criteria as the initial application."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How much does Estonia Digital Nomad Visa cost?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Visa fees range from €80-€100, plus consular service charges (€20-€50). Additional costs include document translation/legalization (€200-€500), health insurance (€50-€150 monthly), and travel expenses."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Where can I apply for Estonia Digital Nomad Visa?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Applications are submitted at Estonian embassies or consulates in your country of residence. Some countries offer online applications through the e-konsulaat portal. Those legally present in Estonia on other visas may apply through the Estonian Police and Border Guard Board."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How long is the Estonia Digital Nomad Visa valid?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Estonia Digital Nomad Visa is valid for up to 12 months initially, with possible extension options. The visa allows continuous residence in Estonia and travel within the Schengen Area during this period."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I apply for Estonia Digital Nomad Visa online?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Online applications are available in select countries through the Estonian Foreign Service e-konsulaat portal. Most applicants still need to attend embassy appointments for biometric data collection."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can freelancers apply for Estonia Digital Nomad Visa?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Absolutely. Freelancers can apply by providing client contracts, invoices, portfolio evidence, and proof of €3,500+ monthly income from clients primarily based outside Estonia."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I bring my family with Estonia Digital Nomad Visa?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Digital Nomad Visa is individual, but family members can apply for separate visas or permits. Spouses and children may be eligible for family reunification visas depending on circumstances."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I study in Estonia while on a Digital Nomad Visa?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The visa allows remote work, not formal education. If you want to pursue studies in Estonia, you'd need to apply for a student visa or permit, which may have different requirements and restrictions."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need health insurance for Estonia Digital Nomad Visa?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, comprehensive health insurance covering Estonia and the Schengen Area with minimum €30,000 medical coverage is mandatory. The insurance must be valid for your entire stay in Estonia."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need to speak Estonian to get a Digital Nomad Visa?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No, there's no Estonian language requirement for the Digital Nomad Visa. However, basic English is widely spoken in Estonia, making it easier for international remote workers to integrate."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I travel to other EU countries with Estonia Digital Nomad Visa?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, the visa allows travel within the Schengen Area for up to 90 days in any 180-day period. However, your primary residence must remain in Estonia, and you cannot work in other Schengen countries."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I open a bank account in Estonia with a Digital Nomad Visa?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, most Estonian banks allow Digital Nomad Visa holders to open accounts. Required documents typically include passport, visa, proof of address in Estonia, and income verification. Some banks offer digital account opening processes."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What are the income requirements for Estonia Digital Nomad Visa 2025?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Applicants must demonstrate a minimum monthly income of €3,500 gross (approximately €42,000 annually). This can be proven through employment contracts, client agreements, or business income statements from the past 6 months."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What happens if my Estonia Digital Nomad Visa application is rejected?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Rejected applicants receive detailed reasons for refusal and may have appeal options. Common rejection reasons include insufficient income proof, inadequate documentation, or failure to meet eligibility criteria. You can reapply after addressing the issues. Please contact Jobbatical.com experts to take care of all your needs around Estonia digital nomad visa."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What should I do if I lose my job while on Estonia Digital Nomad Visa?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "If you lose your remote employment, you must notify Estonian authorities as your visa conditions may no longer be met. You may need to find new qualifying employment, leave Estonia, or apply for a different visa category."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is Estonia Digital Nomad Visa worth it compared to other countries?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Estonia offers unique advantages: advanced digital infrastructure, e-Residency ecosystem, English-friendly environment, strategic EU location, vibrant startup scene, and relatively straightforward application process compared to other European digital nomad visas."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I work for Estonian companies with a Digital Nomad Visa?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No, the Estonia Digital Nomad Visa specifically requires that your work be for employers or clients outside Estonia. If you want to work for Estonian companies, you'll need a different type of work permit or visa."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What documents do I need for Estonia Digital Nomad Visa application?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Key documents include: valid passport, application form, employment/business proof, income statements, health insurance, accommodation proof, background check, cover letter, and financial guarantees. All foreign documents must be translated and legalized."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "https://www.jobbatical.com/services/estonia-digital-nomad-visa#experts",
+      "types": [
+        "ItemList"
+      ],
+      "inSource": false,
+      "inRendered": true,
+      "addedBy": "javascript",
+      "blocks": [
+        "2:head"
+      ],
+      "summary": {
+        "name": "Top Experts",
+        "items": 2
+      },
+      "props": {
+        "name": "Top Experts",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+              "@type": "Person",
+              "@id": "https://www.jobbatical.com/authors/lisette-kampus#main-author",
+              "name": "Lisette Kampus",
+              "jobTitle": "Immigration Expert",
+              "worksFor": {
+                "@type": "Organization",
+                "@id": "https://www.jobbatical.com/#organization"
+              },
+              "url": "https://www.jobbatical.com/authors/lisette-kampus",
+              "image": "https://cdn.prod.website-files.com/63d7d217c3ede6e7696b3fc1/68a69b48d22dd50cb42376b8_lisette.avif"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+              "@type": "Person",
+              "@id": "https://www.jobbatical.com/authors/kristin-reichardt#main-author",
+              "name": "Kristin Reichardt",
+              "jobTitle": "Immigration Expert",
+              "worksFor": {
+                "@type": "Organization",
+                "@id": "https://www.jobbatical.com/#organization"
+              },
+              "url": "https://www.jobbatical.com/authors/kristin-reichardt",
+              "image": "https://cdn.prod.website-files.com/63d7d217c3ede6e7696b3fc1/67bf1a53d1df7630706b5cfa_profile-kristin-reichardt.avif"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "https://www.jobbatical.com/authors/lisette-kampus#main-author",
+      "types": [
+        "Person"
+      ],
+      "inSource": false,
+      "inRendered": true,
+      "addedBy": "javascript",
+      "blocks": [
+        "2:head (nested)"
+      ],
+      "summary": {
+        "name": "Lisette Kampus",
+        "url": "https://www.jobbatical.com/authors/lisette-kampus"
+      },
+      "props": {
+        "name": "Lisette Kampus",
+        "jobTitle": "Immigration Expert",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://www.jobbatical.com/#organization"
+        },
+        "url": "https://www.jobbatical.com/authors/lisette-kampus",
+        "image": "https://cdn.prod.website-files.com/63d7d217c3ede6e7696b3fc1/68a69b48d22dd50cb42376b8_lisette.avif"
+      }
+    },
+    {
+      "id": "https://www.jobbatical.com/authors/kristin-reichardt#main-author",
+      "types": [
+        "Person"
+      ],
+      "inSource": false,
+      "inRendered": true,
+      "addedBy": "javascript",
+      "blocks": [
+        "2:head (nested)"
+      ],
+      "summary": {
+        "name": "Kristin Reichardt",
+        "url": "https://www.jobbatical.com/authors/kristin-reichardt"
+      },
+      "props": {
+        "name": "Kristin Reichardt",
+        "jobTitle": "Immigration Expert",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://www.jobbatical.com/#organization"
+        },
+        "url": "https://www.jobbatical.com/authors/kristin-reichardt",
+        "image": "https://cdn.prod.website-files.com/63d7d217c3ede6e7696b3fc1/67bf1a53d1df7630706b5cfa_profile-kristin-reichardt.avif"
+      }
+    },
+    {
+      "id": "https://www.jobbatical.com/services/estonia-digital-nomad-visa#webpage",
+      "types": [
+        "WebPage"
+      ],
+      "inSource": true,
+      "inRendered": true,
+      "addedBy": "server",
+      "blocks": [
+        "3:shadow-root"
+      ],
+      "summary": {
+        "name": "Estonia Digital Nomad Visa Services 2026: For Businesses",
+        "headline": "Estonia Digital Nomad Visa: HR Guide",
+        "url": "https://www.jobbatical.com/services/estonia-digital-nomad-visa",
+        "datePublished": "2025-08-25T00:00:00Z",
+        "dateModified": "2026-10-29T00:00:00Z",
+        "reviewedBy": "https://www.jobbatical.com/authors/mari-liis-schimanski#main-author",
+        "publisher": "https://www.jobbatical.com/#organization",
+        "isPartOf": "https://www.jobbatical.com/#website",
+        "mainEntity": "https://www.jobbatical.com/services/estonia-digital-nomad-visa#service",
+        "about": "https://www.jobbatical.com/services/estonia-digital-nomad-visa#service",
+        "breadcrumb": "https://www.jobbatical.com/services/estonia-digital-nomad-visa#breadcrumb"
+      },
+      "props": {
+        "url": "https://www.jobbatical.com/services/estonia-digital-nomad-visa",
+        "name": "Estonia Digital Nomad Visa Services 2026: For Businesses",
+        "headline": "Estonia Digital Nomad Visa: HR Guide",
+        "description": "Work remotely from Estonia with the Digital Nomad Visa. Jobbatical simplifies your application process with expert support, ensuring compliance and seamless relocation to Europe's digital hub.",
+        "inLanguage": "en",
+        "isPartOf": {
+          "@type": "WebSite",
+          "@id": "https://www.jobbatical.com/#website",
+          "url": "https://www.jobbatical.com/",
+          "name": "Jobbatical",
+          "publisher": {
+            "@id": "https://www.jobbatical.com/#organization"
+          }
+        },
+        "publisher": {
+          "@type": "Organization",
+          "@id": "https://www.jobbatical.com/#organization"
+        },
+        "about": {
+          "@id": "https://www.jobbatical.com/services/estonia-digital-nomad-visa#service"
+        },
+        "mainEntity": {
+          "@id": "https://www.jobbatical.com/services/estonia-digital-nomad-visa#service"
+        },
+        "breadcrumb": {
+          "@id": "https://www.jobbatical.com/services/estonia-digital-nomad-visa#breadcrumb"
+        },
+        "primaryImageOfPage": {
+          "@type": "ImageObject",
+          "url": "https://cdn.prod.website-files.com/63d7d217c3ede6e7696b3fc1/69d67d197faf57948be28a3a_estonia-hero-country.avif"
+        },
+        "datePublished": "2025-08-25T00:00:00Z",
+        "dateModified": "2026-10-29T00:00:00Z",
+        "keywords": "Estonia digital nomad visa for HR, Estonia immigration for global mobility, Estonia relocation services for companies, Estonia work permits for HR, Estonia visa requirements for businesses",
+        "reviewedBy": {
+          "@type": "Person",
+          "@id": "https://www.jobbatical.com/authors/mari-liis-schimanski#main-author",
+          "name": "Mari-Liis Schimanski",
+          "url": "https://www.jobbatical.com/authors/mari-liis-schimanski",
+          "image": "https://cdn.prod.website-files.com/63d7d217c3ede6e7696b3fc1/69d35255e104a710b62eb8ac_mari-liis-schimanski-authors.avif",
+          "jobTitle": "Immigration Expert",
+          "worksFor": {
+            "@id": "https://www.jobbatical.com/#organization"
+          }
+        },
+        "lastReviewed": "2026-10-29T00:00:00Z"
+      }
+    },
+    {
+      "id": "https://www.jobbatical.com/authors/mari-liis-schimanski#main-author",
+      "types": [
+        "Person"
+      ],
+      "inSource": true,
+      "inRendered": true,
+      "addedBy": "server",
+      "blocks": [
+        "3:shadow-root (nested)"
+      ],
+      "summary": {
+        "name": "Mari-Liis Schimanski",
+        "url": "https://www.jobbatical.com/authors/mari-liis-schimanski"
+      },
+      "props": {
+        "name": "Mari-Liis Schimanski",
+        "url": "https://www.jobbatical.com/authors/mari-liis-schimanski",
+        "image": "https://cdn.prod.website-files.com/63d7d217c3ede6e7696b3fc1/69d35255e104a710b62eb8ac_mari-liis-schimanski-authors.avif",
+        "jobTitle": "Immigration Expert",
+        "worksFor": {
+          "@id": "https://www.jobbatical.com/#organization"
+        }
+      }
+    },
+    {
+      "id": "https://www.jobbatical.com/services/estonia-digital-nomad-visa#service",
+      "types": [
+        "Service"
+      ],
+      "inSource": true,
+      "inRendered": true,
+      "addedBy": "server",
+      "blocks": [
+        "3:shadow-root"
+      ],
+      "summary": {
+        "name": "Estonia Digital Nomad Visa: HR Guide",
+        "url": "https://www.jobbatical.com/services/estonia-digital-nomad-visa",
+        "provider": "https://www.jobbatical.com/#organization",
+        "areaServed": "Estonia",
+        "isRelatedTo": [
+          "Estonia D-Visa (Long Stay)",
+          "Estonia Business Visa",
+          "Estonia Temporary Residence Permit"
+        ]
+      },
+      "props": {
+        "name": "Estonia Digital Nomad Visa: HR Guide",
+        "alternateName": [
+          "Estonia Digital Nomad Visa",
+          "Estonia Remote Work Visa",
+          "Digital Nomad Visa Estonia",
+          "Estonia DNV",
+          "Estonia Nomad Visa"
+        ],
+        "url": "https://www.jobbatical.com/services/estonia-digital-nomad-visa",
+        "description": "Jobbatical provides end-to-end Estonia Digital Nomad Visa support, covering remote-work eligibility assessment, income threshold verification, document preparation, D-visa application filing with the Police and Border Guard Board, and post-arrival registration guidance for remote professionals.",
+        "image": "https://cdn.prod.website-files.com/63d7d217c3ede6e7696b3fc1/69d67d197faf57948be28a3a_estonia-hero-country.avif",
+        "mainEntityOfPage": {
+          "@id": "https://www.jobbatical.com/services/estonia-digital-nomad-visa#webpage"
+        },
+        "category": {
+          "@type": "DefinedTerm",
+          "name": "Immigration Services",
+          "sameAs": "https://en.wikipedia.org/wiki/Immigration"
+        },
+        "provider": {
+          "@type": "Organization",
+          "@id": "https://www.jobbatical.com/#organization"
+        },
+        "areaServed": {
+          "@type": "Country",
+          "name": "Estonia",
+          "sameAs": "https://en.wikipedia.org/wiki/Estonia"
+        },
+        "audience": {
+          "@type": "Audience",
+          "name": [
+            "HR Teams",
+            "Global Mobility Managers",
+            "Highly Qualified Non-EU Professionals",
+            "Employers Hiring International Talent"
+          ],
+          "sameAs": [
+            "https://en.wikipedia.org/wiki/Human_resources",
+            "https://en.wikipedia.org/wiki/Employee_relocation",
+            "https://en.wikipedia.org/wiki/Expatriate",
+            "https://en.wikipedia.org/wiki/Recruitment"
+          ]
+        },
+        "hasCertification": [
+          {
+            "@type": "Certification",
+            "name": "ISO27001 Certification for delivery and platform"
+          },
+          {
+            "@type": "Certification",
+            "name": "EURA member"
+          },
+          {
+            "@type": "Certification",
+            "name": "GDPR compliant"
+          }
+        ],
+        "isSimilarTo": [
+          {
+            "@type": "Service",
+            "name": "Portugal Digital Nomad Visa",
+            "url": "https://www.jobbatical.com/services/portugal-digital-nomad-visa"
+          },
+          {
+            "@type": "Service",
+            "name": "Spain Digital Nomad Visa",
+            "url": "https://www.jobbatical.com/services/spain-digital-nomad-visa"
+          }
+        ],
+        "isRelatedTo": [
+          {
+            "@type": "Service",
+            "name": "Estonia D-Visa (Long Stay)",
+            "url": "https://www.jobbatical.com/services/estonia-d-visa-long-stay"
+          },
+          {
+            "@type": "Service",
+            "name": "Estonia Business Visa",
+            "url": "https://www.jobbatical.com/services/estonia-business-visa-services"
+          },
+          {
+            "@type": "Service",
+            "name": "Estonia Temporary Residence Permit",
+            "url": "https://www.jobbatical.com/services/estonia-temporary-residence-permit"
+          }
+        ],
+        "offers": {
+          "@type": "Offer",
+          "name": "Get a Quote",
+          "url": "https://www.jobbatical.com/services/estonia-digital-nomad-visa",
+          "availability": "https://schema.org/InStock",
+          "seller": {
+            "@type": "Organization",
+            "@id": "https://www.jobbatical.com/#organization"
+          },
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "priceCurrency": "EUR",
+            "description": "Custom quote based on employee relocation and immigration requirements"
+          }
+        },
+        "serviceOutput": [
+          {
+            "@type": "Thing",
+            "name": "Estonia Digital nomad visa approval"
+          },
+          {
+            "@type": "Thing",
+            "name": "Residence and Work Permit"
+          },
+          {
+            "@type": "Thing",
+            "name": "Eligibility Assessment Report"
+          },
+          {
+            "@type": "Thing",
+            "name": "Personalized Document Checklist"
+          }
+        ],
+        "potentialAction": [
+          {
+            "@type": "CommunicateAction",
+            "name": "Request a Quote",
+            "target": {
+              "@type": "EntryPoint",
+              "urlTemplate": "https://www.jobbatical.com/services/estonia-digital-nomad-visa"
+            }
+          }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Estonia Digital nomad visa services",
+          "itemListElement": [
+            {
+              "@type": "Service",
+              "name": "Eligibility Assessment",
+              "description": "Assessment of candidate qualifications, salary threshold, and job offer eligibility for the Estonia Digital nomad visa."
+            },
+            {
+              "@type": "Service",
+              "name": "Document Preparation",
+              "description": "Preparation and review of passports, contracts, qualifications, translations, and legalised documents."
+            },
+            {
+              "@type": "Service",
+              "name": "Application Submission Support",
+              "description": "Guidance on filing the Estonia Digital nomad visa application with immigration authorities."
+            },
+            {
+              "@type": "Service",
+              "name": "Family Reunification Assistance",
+              "description": "Support for spouse and dependent applications under family reunification rules."
+            },
+            {
+              "@type": "Service",
+              "name": "Residence Permit Renewal",
+              "description": "Renewal and compliance support for maintaining status."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "https://www.jobbatical.com/services/estonia-digital-nomad-visa#breadcrumb",
+      "types": [
+        "BreadcrumbList"
+      ],
+      "inSource": true,
+      "inRendered": true,
+      "addedBy": "server",
+      "blocks": [
+        "3:shadow-root"
+      ],
+      "summary": {
+        "name": "Site breadcrumbs",
+        "items": 4
+      },
+      "props": {
+        "name": "Site breadcrumbs",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://www.jobbatical.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Countries we relocate to",
+            "item": "https://www.jobbatical.com/countries-we-relocate-to"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Estonia",
+            "item": "https://www.jobbatical.com/countries-we-relocate-to/estonia"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Estonia Digital nomad visa",
+            "item": "https://www.jobbatical.com/services/estonia-digital-nomad-visa"
+          }
+        ]
+      }
+    }
+  ],
+  "anonymousNodes": [],
+  "blocks": {
+    "source": [
+      {
+        "index": 0,
+        "location": "head",
+        "parseError": null,
+        "types": [
+          "Organization",
+          "WebSite"
+        ]
+      },
+      {
+        "index": 1,
+        "location": "shadow-template",
+        "parseError": null,
+        "types": [
+          "WebPage",
+          "Service",
+          "BreadcrumbList"
+        ]
+      }
+    ],
+    "rendered": [
+      {
+        "index": 0,
+        "location": "head",
+        "addedBy": "server",
+        "parseError": null,
+        "types": [
+          "Organization",
+          "WebSite"
+        ]
+      },
+      {
+        "index": 1,
+        "location": "head",
+        "addedBy": "javascript",
+        "parseError": null,
+        "types": [
+          "FAQPage"
+        ]
+      },
+      {
+        "index": 2,
+        "location": "head",
+        "addedBy": "javascript",
+        "parseError": null,
+        "types": [
+          "ItemList"
+        ]
+      },
+      {
+        "index": 3,
+        "location": "shadow-root",
+        "addedBy": "server",
+        "parseError": null,
+        "types": [
+          "WebPage",
+          "Service",
+          "BreadcrumbList"
+        ]
+      }
+    ]
+  }
+}
